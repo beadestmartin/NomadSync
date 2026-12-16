@@ -8172,8 +8172,8 @@ let isLocked = isWildSpot && !isVipAdmin;
                // Récupération des textes traduits pour ce spot
         const spotData = getSpotTranslatedData(spot);
 
-        let popupContent = '<div style="font-family: sans-serif; max-width: 240px;">';
-        popupContent += '<h4 style="margin: 0 0 5px 0; color: #2A1A0E;">' + spotData.name + '</h4>';
+               let popupContent = '<div style="font-family: sans-serif; max-width: 240px;">';
+        popupContent += '<h4 style="margin: 0 0 5px 0; color: #2A1A0E;">' + (isLocked ? 'Dodo secret' : spotData.name) + '</h4>';
 
         if (localStorage.getItem('nomadsync_vip_admin') === 'true') {
             isLocked = false;
@@ -8184,6 +8184,7 @@ let isLocked = isWildSpot && !isVipAdmin;
             popupContent += '<p style="margin: 10px 0; font-size: 12px; color: #856404; background: #fff3cd; padding: 8px; border-radius: 4px; line-height: 1.4;"><strong>🌿 Espace Préservation & Discrétion</strong><br>Ce spot secret est restreint pour préserver la quiétude des lieux, éviter la surfréquentation et protéger la nature.</p>';
             popupContent += '<button onclick="alert(\'Passez membre VIP pour débloquer les coordonnées GPS et les infos complètes !\')" style="width: 100%; background: #145A32; color: white; border: none; padding: 6px; border-radius: 4px; cursor: pointer; font-weight: bold;">🔓 Débloquer ce spot</button>';
         } else {
+
             popupContent += '<span style="font-size: 0.85em; background: #eee; color: #333; padding: 2px 6px; border-radius: 4px;">' + (spot.category || spot.type || 'aire') + '</span><br>';
             popupContent += '<p style="margin: 5px 0; font-size: 12px; color: #666;">📍 ' + (spot.address || '') + '</p>';
             if (spotData.description) {
