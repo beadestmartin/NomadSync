@@ -7524,8 +7524,12 @@ const translations = {
         preservationText: "Ce spot secret est réservé aux membres VIP pour préserver sa tranquillité et l'environnement.",
         unlockBtn: "Débloquer l'accès VIP",
         vipAlert: "Accès VIP requis pour voir les coordonnées exactes de ce spot secret.",
-        defaultCategory: "aire"
-    },
+        defaultCategory: "aire",
+        priceLabel: "Prix :",
+        stayLabel: "Stationnement :",
+        exchangeLabel: "Échange :",
+        elecLabel: "Électricité :"
+ },
     en: {
         title: "NomadSync",
         subtitle: "Nomad Navigation",
@@ -7641,7 +7645,11 @@ const translations = {
         preservationText: "This secret spot is reserved for VIP members to preserve its peace and the environment.",
         unlockBtn: "Unlock VIP access",
         vipAlert: "VIP access is required to view the exact coordinates of this secret spot.",
-        defaultCategory: "area"
+        defaultCategory: "area",
+        priceLabel: "Price:",
+        stayLabel: "Parking:",
+        exchangeLabel: "Exchange:",
+        elecLabel: "Electricity:
     },
     es: {
         title: "NomadSync",
@@ -7758,7 +7766,11 @@ const translations = {
         preservationText: "Este lugar secreto está reservado para miembros VIP para preservar su tranquilidad y el entorno.",
         unlockBtn: "Desbloquear acceso VIP",
         vipAlert: "Se requiere acceso VIP para ver las coordenadas exactas de este lugar secreto.",
-        defaultCategory: "área"
+        defaultCategory: "área",
+         priceLabel: "Precio:",
+        stayLabel: "Estacionamiento:",
+        exchangeLabel: "Intercambio:",
+        elecLabel: "Electricidad:",
     },
     de: {
         title: "NomadSync",
@@ -7875,7 +7887,11 @@ const translations = {
         preservationText: "Dieser geheime Platz ist VIP-Mitgliedern vorbehalten, um Ruhe und Natur zu bewahren.",
         unlockBtn: "VIP-Zugang freischalten",
         vipAlert: "Für die genauen Koordinaten dieses geheimen Platzes ist ein VIP-Zugang erforderlich.",
-        defaultCategory: "Stellplatz"
+        defaultCategory: "Stellplatz",
+        priceLabel: "Preis:",
+        stayLabel: "Übernachtung:",
+        exchangeLabel: "Austausch:",
+        elecLabel: "Strom:",
     }
 };
 
@@ -8200,8 +8216,7 @@ let isLocked = isWildSpot && !isVipAdmin;
 
                // Récupération des textes traduits pour ce spot
         const spotData = getSpotTranslatedData(spot);
-
-                     let popupContent = '<div style="font-family: sans-serif; max-width: 240px;">';
+let popupContent = '<div style="font-family: sans-serif; max-width: 240px;">';
         popupContent += '<h4 style="margin: 0 0 5px 0; color: #2A1A0E;">' + (isLocked ? (t.secretSleepTitle || 'Dodo secret') : spotData.name) + '</h4>';
 
         if (localStorage.getItem('nomadsync_vip_admin') === 'true') {
@@ -8225,13 +8240,13 @@ let isLocked = isWildSpot && !isVipAdmin;
             if (spotData.description) {
                 popupContent += '<p style="margin: 5px 0; font-size: 12px; color: #333;">' + spotData.description + '</p>';
             }
-            popupContent += '<p style="margin: 3px 0; font-size: 12px;"><strong>' + t.priceLabel + '</strong> ' + priceDisplay + '</p>';
-            popupContent += '<p style="margin: 3px 0; font-size: 12px;"><strong>' + t.stayLabel + '</strong> ' + spotData.stay + '</p>';
+            popupContent += '<p style="margin: 3px 0; font-size: 12px;"><strong>' + (t.priceLabel || 'Prix :') + '</strong> ' + priceDisplay + '</p>';
+            popupContent += '<p style="margin: 3px 0; font-size: 12px;"><strong>' + (t.stayLabel || 'Stationnement :') + '</strong> ' + spotData.stay + '</p>';
             if (spotData.exchange) {
-                popupContent += '<p style="margin: 3px 0; font-size: 12px;"><strong>' + t.exchangeLabel + '</strong> ' + spotData.exchange + '</p>';
+                popupContent += '<p style="margin: 3px 0; font-size: 12px;"><strong>' + (t.exchangeLabel || 'Échange :') + '</strong> ' + spotData.exchange + '</p>';
             }
             if (spotData.electricity) {
-                popupContent += '<p style="margin: 3px 0; font-size: 12px;"><strong>' + t.elecLabel + '</strong> ' + spotData.electricity + '</p>';
+                popupContent += '<p style="margin: 3px 0; font-size: 12px;"><strong>' + (t.elecLabel || 'Électricité :') + '</strong> ' + spotData.electricity + '</p>';
             }
             popupContent += '<div style="margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap;">';
             popupContent += '<a href="' + gmapsUrl + '" target="_blank" style="background: #4285F4; color: white; padding: 5px 10px; border-radius: 4px; text-decoration: none; font-size: 0.9em;">🗺️ Google Maps</a>';
@@ -8245,6 +8260,7 @@ let isLocked = isWildSpot && !isVipAdmin;
     }
 
 }
+
 
 // Rétrocompatibilité
 function renderNomadSyncSpots() {
