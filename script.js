@@ -8405,6 +8405,7 @@ function toggleQrModal() {
 
 function handleVipLogin(e) {
     e.preventDefault();
+    localStorage.setItem('nomadsync_vip_admin', 'true');
     const msg = document.getElementById('loginMessage');
     if (msg) {
       msg.style.display = 'block';
