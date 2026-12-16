@@ -8247,7 +8247,7 @@ let isLocked = isWildSpot && !isVipAdmin;
             iconAnchor: [15, 15]
         });
 
-        const marker = L.marker([lat, lng], { icon: customIcon });
+       const marker = L.marker([lat, lng], { icon: customIcon });
 
         const gmapsUrl = 'https://www.google.com/maps/search/?api=1&query=' + lat + ',' + lng;
         const wazeUrl = 'https://www.waze.com/ul?ll=' + lat + ',' + lng + '&navigate=yes';
@@ -8256,7 +8256,9 @@ let isLocked = isWildSpot && !isVipAdmin;
 
                // Récupération des textes traduits pour ce spot
        const spotData = getSpotTranslatedData(spot);
-const displayPrice = (!priceDisplay || priceDisplay === 'undefined') ? (t.free || 'Gratuit') : priceDisplay;
+const rawPrice = (!priceDisplay || priceDisplay === 'undefined') ? (t.free || 'Gratuit') : priceDisplay;
+const activeLang = typeof currentLang !== 'undefined' ? currentLang : (typeof lang !== 'undefined' ? lang : 'fr');
+const displayPrice = typeof traduireBoutDeTexte === 'function' ? traduireBoutDeTexte(rawPrice, activeLang) : rawPrice;
 let popupContent = '<div style="font-family: sans-serif; max-width: 240px;">';
         popupContent += '<h4 style="margin: 0 0 5px 0; color: #2A1A0E;">' + (isLocked ? (t.secretSleepTitle || 'Dodo secret') : spotData.name) + '</h4>';
 
