@@ -8129,14 +8129,15 @@ function loadSpots() {
             if (!matches) continue;
         }
 
-        const isWildSpot = (spotCat === 'wild' || spot.vip === true);
-        let isLocked = isWildSpot && !userIsVip;
+       const isWildSpot = (spotCat === 'wild' || spot.vip === true);
+const isVipAdmin = localStorage.getItem('nomadsync_vip_admin') === 'true';
+let isLocked = isWildSpot && !isVipAdmin;
 
         let markerColor = '#D4621A';
         let emoji = spot.icon || '🚐';
 
-        if (isWildSpot) {
-            if (userIsVip) {
+                if (isWildSpot) {
+            if (isVipAdmin) {
                 markerColor = '#145A32';
                 emoji = '🏕️';
             } else {
@@ -8144,6 +8145,7 @@ function loadSpots() {
                 emoji = '🔒';
             }
         }
+
         else if (spotCat === 'fuel') { markerColor = '#FF4500'; emoji = '⛽'; }
         else if (spotCat === 'water') { markerColor = '#1E90FF'; emoji = '💧'; }
         else if (spotCat === 'drain') { markerColor = '#8B4513'; emoji = '🚰'; }
