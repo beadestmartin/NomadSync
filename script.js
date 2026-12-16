@@ -7649,7 +7649,7 @@ const translations = {
         priceLabel: "Price:",
         stayLabel: "Parking:",
         exchangeLabel: "Exchange:",
-        elecLabel: "Electricity:
+        elecLabel: "Electricity:"
     },
     es: {
         title: "NomadSync",
