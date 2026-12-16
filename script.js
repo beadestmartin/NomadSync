@@ -8099,8 +8099,29 @@ const PHRASE_TRANSLATIONS = {
         en: "Day parking only (No overnight stay)",
         es: "Solo estacionamiento diurno (Pernocta prohibida)",
         de: "Nur Tagparken (Übernachtung verboten)"
+    },
+    "vidange": {
+        en: "service point",
+        es: "área de servicios",
+        de: "Ver- und Entsorgungsstation"
+    },
+    "Gratuit (eau payante à la borne)": {
+        en: "Free (paid water at terminal)",
+        es: "Gratis (agua de pago en el borne)",
+        de: "Kostenlos (Wasser an der Säule kostenpflichtig)"
+    },
+    "Service uniquement": {
+        en: "Service only",
+        es: "Solo servicios",
+        de: "Nur Ver- und Entsorgung"
+    },
+    "Plateforme de vidange située à environ 100 m de l'aire de stationnement, de l'autre côté de la piscine intercommunale. Vidange des eaux usées et cassettes gratuite ; ravitaillement en eau potable payant via borne (3 €).": {
+        en: "Service point located about 100 m from the motorhome area, on the other side of the municipal swimming pool. Grey water and cassette disposal free; drinking water refill paid at terminal (€3).",
+        es: "Área de vaciado situada a unos 100 m del área de estacionamiento, al otro lado de la piscina intercomunal. Vaciado de aguas grises y cassettes gratuito; carga de agua potable de pago en el borne (3 €).",
+        de: "Ver- und Entsorgungsstation etwa 100 m vom Stellplatz entfernt, auf der anderen Seite des Schwimmbads. Grauwasser- und Kassettenentsorgung kostenlos; Frischwasser an der Säule kostenpflichtig (3 €)."
     }
 };
+
 
 function traduireBoutDeTexte(texte, lang) {
     if (!texte || lang === "fr") return texte;
