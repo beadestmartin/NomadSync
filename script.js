@@ -7949,8 +7949,8 @@ function getSpotCategory(spot) {
 
     const hasWater = Boolean(spot.services && spot.services.water === true);
     const hasWaste = Boolean(spot.services && spot.services.waste === true);
-    const isAire = combined.includes('aire');
-    const isParking = combined.includes('parking') || combined.includes('park');
+    const isAire = combined.includes('aire') || name.includes('aire');
+    const isParking = combined.includes('parking') || combined.includes('park') || name.includes('parking');
     const isAireOrParking = isAire || isParking;
 
     if (combined.includes('carburant') || combined.includes('fuel') || combined.includes('gpl')) {
@@ -7984,6 +7984,14 @@ function getSpotCategory(spot) {
         return 'farm';
     }
 
+    if (isAire) {
+        return 'aire';
+    }
+
+    if (isParking) {
+        return 'parking';
+    }
+
     if (
         combined.includes('sauvage') ||
         combined.includes('wild') ||
@@ -7996,14 +8004,6 @@ function getSpotCategory(spot) {
 
     if (combined.includes('nature')) {
         return 'nature';
-    }
-
-    if (isAire) {
-        return 'aire';
-    }
-
-    if (isParking) {
-        return 'parking';
     }
 
     return 'aire'; // Par défaut pour les aires de camping-car
