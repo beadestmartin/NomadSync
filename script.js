@@ -8092,25 +8092,43 @@ const SPOT_TRANSLATIONS = {
     }
 };
 
+const PHRASE_TRANSLATIONS = {
+    "parking": { en: "parking", es: "aparcamiento", de: "Parkplatz" },
+    "aire": { en: "motorhome area", es: "área de autocaravanas", de: "Wohnmobilstellplatz" },
+    "Stationnement de jour uniquement (Nuitée interdite)": {
+        en: "Day parking only (No overnight stay)",
+        es: "Solo estacionamiento diurno (Pernocta prohibida)",
+        de: "Nur Tagparken (Übernachtung verboten)"
+    }
+};
+
+function traduireBoutDeTexte(texte, lang) {
+    if (!texte || lang === "fr") return texte;
+    const propre = String(texte).trim();
+    return (PHRASE_TRANSLATIONS[propre] && PHRASE_TRANSLATIONS[propre][lang]) || texte;
+}
+
 function getSpotTranslatedData(spot) {
-    const select = document.getElementById('langSelect');
-    const lang = (typeof currentLang !== 'undefined' && currentLang)
+    const select = document.getElementById("langSelect");
+    const lang = (typeof currentLang !== "undefined" && currentLang)
         || (select && select.value)
-        || localStorage.getItem('nomadsync_lang')
-        || 'fr';
+        || localStorage.getItem("nomadsync_lang")
+        || "fr";
 
     const spotKey = spot.id || spot.name;
-    const entry = spotKey ? SPOT_TRANSLATIONS[spotKey] : null;
+    const entry = (typeof SPOT_TRANSLATIONS !== "undefined" && spotKey) ? SPOT_TRANSLATIONS[spotKey] : null;
     const localized = entry ? (entry[lang] || entry.fr || Object.values(entry)[0]) : {};
 
     return {
-        name: localized.name || localized.title || spot.name || spot.title || 'Lieu',
-        description: localized.description || localized.desc || spot.description || spot.desc || '',
-        stay: localized.stay || spot.stay || 'N/A',
-        exchange: localized.exchange || spot.exchange || '',
-        electricity: localized.electricity || spot.electricity || ''
+        name: localized.name || localized.title || traduireBoutDeTexte(spot.name || spot.title || "Lieu", lang),
+        description: localized.description || localized.desc || traduireBoutDeTexte(spot.description || spot.desc || "", lang),
+        stay: localized.stay || traduireBoutDeTexte(spot.stay || "N/A", lang),
+        exchange: localized.exchange || traduireBoutDeTexte(spot.exchange || "", lang),
+        electricity: localized.electricity || traduireBoutDeTexte(spot.electricity || "", lang),
+        category: traduireBoutDeTexte(localized.category || spot.category || spot.type || "", lang)
     };
 }
+
 
 function loadSpots() {
     if (!leafletMap) return;
@@ -8212,10 +8230,12 @@ let isLocked = isWildSpot && !isVipAdmin;
 
         const gmapsUrl = 'https://www.google.com/maps/search/?api=1&query=' + lat + ',' + lng;
         const wazeUrl = 'https://www.waze.com/ul?ll=' + lat + ',' + lng + '&navigate=yes';
-        const priceDisplay = (!spot.price || spot.price.toLowerCase() === 'gratuit') ? t.free : spot.price;
+        const priceDisplay = (!spot.price || spot.price.toLowerCase() === 'gratuit') ? (t.free || 'Gratuit') : spot.price;
+
 
                // Récupération des textes traduits pour ce spot
-        const spotData = getSpotTranslatedData(spot);
+       const spotData = getSpotTranslatedData(spot);
+const displayPrice = (!priceDisplay || priceDisplay === 'undefined') ? (t.free || 'Gratuit') : priceDisplay;
 let popupContent = '<div style="font-family: sans-serif; max-width: 240px;">';
         popupContent += '<h4 style="margin: 0 0 5px 0; color: #2A1A0E;">' + (isLocked ? (t.secretSleepTitle || 'Dodo secret') : spotData.name) + '</h4>';
 
@@ -8235,12 +8255,12 @@ let popupContent = '<div style="font-family: sans-serif; max-width: 240px;">';
             popupContent += '<button onclick="alert(\'' + vipAlert.replace(/'/g, "\\'") + '\')" style="width: 100%; background: #145A32; color: white; border: none; padding: 6px; border-radius: 4px; cursor: pointer; font-weight: bold;">' + unlockBtn + '</button>';
         } else {
 
-            popupContent += '<span style="font-size: 0.85em; background: #eee; color: #333; padding: 2px 6px; border-radius: 4px;">' + (spot.category || spot.type || t.defaultCategory || 'aire') + '</span><br>';
+            popupContent += '<span style="font-size: 0.85em; background: #eee; color: #333; padding: 2px 6px; border-radius: 4px;">' + (spotData.category || t.defaultCategory || 'aire') + '</span><br>';
             popupContent += '<p style="margin: 5px 0; font-size: 12px; color: #666;">📍 ' + (spot.address || '') + '</p>';
             if (spotData.description) {
                 popupContent += '<p style="margin: 5px 0; font-size: 12px; color: #333;">' + spotData.description + '</p>';
             }
-            popupContent += '<p style="margin: 3px 0; font-size: 12px;"><strong>' + (t.priceLabel || 'Prix :') + '</strong> ' + priceDisplay + '</p>';
+            popupContent += '<p style="margin: 3px 0; font-size: 12px;"><strong>' + (t.priceLabel || 'Prix :') + '</strong> ' + displayPrice + '</p>';
             popupContent += '<p style="margin: 3px 0; font-size: 12px;"><strong>' + (t.stayLabel || 'Stationnement :') + '</strong> ' + spotData.stay + '</p>';
             if (spotData.exchange) {
                 popupContent += '<p style="margin: 3px 0; font-size: 12px;"><strong>' + (t.exchangeLabel || 'Échange :') + '</strong> ' + spotData.exchange + '</p>';
@@ -8258,6 +8278,7 @@ let popupContent = '<div style="font-family: sans-serif; max-width: 240px;">';
         marker.bindPopup(popupContent);
         markersGroup.addLayer(marker);
     }
+
 
 }
 
