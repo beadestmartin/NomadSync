@@ -8129,7 +8129,7 @@ function loadSpots() {
             if (!matches) continue;
         }
 
-       const isWildSpot = (spotCat === 'wild' || spot.vip === true);
+      const isWildSpot = (spotCat === 'wild') || (spot.vip === true && spotCat !== 'parking' && spotCat !== 'aire');
 const isVipAdmin = localStorage.getItem('nomadsync_vip_admin') === 'true';
 let isLocked = isWildSpot && !isVipAdmin;
 
