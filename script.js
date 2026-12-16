@@ -7517,7 +7517,14 @@ const translations = {
         vipLoginTitle: "🔐 Connexion / Accès Membre VIP :",
         emailPlaceholder: "Votre adresse email",
         passPlaceholder: "Mot de passe",
-        loginBtn: "Se connecter"
+        loginBtn: "Se connecter",
+        secretSleepTitle: "🔒 Dodo secret",
+        vipBadge: "⭐ Membre VIP",
+        preservationTitle: "Préservation du lieu :",
+        preservationText: "Ce spot secret est réservé aux membres VIP pour préserver sa tranquillité et l'environnement.",
+        unlockBtn: "Débloquer l'accès VIP",
+        vipAlert: "Accès VIP requis pour voir les coordonnées exactes de ce spot secret.",
+        defaultCategory: "aire"
     },
     en: {
         title: "NomadSync",
@@ -7627,7 +7634,14 @@ const translations = {
         vipLoginTitle: "🔐 Login / VIP Member Access:",
         emailPlaceholder: "Your email address",
         passPlaceholder: "Password",
-        loginBtn: "Log in"
+        loginBtn: "Log in",
+        secretSleepTitle: "🔒 Secret spot",
+        vipBadge: "⭐ VIP Member",
+        preservationTitle: "Spot preservation:",
+        preservationText: "This secret spot is reserved for VIP members to preserve its peace and the environment.",
+        unlockBtn: "Unlock VIP access",
+        vipAlert: "VIP access is required to view the exact coordinates of this secret spot.",
+        defaultCategory: "area"
     },
     es: {
         title: "NomadSync",
@@ -7737,7 +7751,14 @@ const translations = {
         vipLoginTitle: "🔐 Iniciar sesión / Acceso VIP:",
         emailPlaceholder: "Tu correo electrónico",
         passPlaceholder: "Contraseña",
-        loginBtn: "Entrar"
+        loginBtn: "Entrar",
+        secretSleepTitle: "🔒 Lugar secreto",
+        vipBadge: "⭐ Miembro VIP",
+        preservationTitle: "Conservación del lugar:",
+        preservationText: "Este lugar secreto está reservado para miembros VIP para preservar su tranquilidad y el entorno.",
+        unlockBtn: "Desbloquear acceso VIP",
+        vipAlert: "Se requiere acceso VIP para ver las coordenadas exactas de este lugar secreto.",
+        defaultCategory: "área"
     },
     de: {
         title: "NomadSync",
@@ -7847,9 +7868,17 @@ const translations = {
         vipLoginTitle: "🔐 Anmelden / VIP-Mitgliederbereich:",
         emailPlaceholder: "Ihre E-Mail-Adresse",
         passPlaceholder: "Passwort",
-        loginBtn: "Anmelden"
+        loginBtn: "Anmelden",
+        secretSleepTitle: "🔒 Geheimer Stellplatz",
+        vipBadge: "⭐ VIP-Mitglied",
+        preservationTitle: "Schutz des Platzes:",
+        preservationText: "Dieser geheime Platz ist VIP-Mitgliedern vorbehalten, um Ruhe und Natur zu bewahren.",
+        unlockBtn: "VIP-Zugang freischalten",
+        vipAlert: "Für die genauen Koordinaten dieses geheimen Platzes ist ein VIP-Zugang erforderlich.",
+        defaultCategory: "Stellplatz"
     }
 };
+
 
  currentLang = 'fr';
 
@@ -8172,20 +8201,26 @@ let isLocked = isWildSpot && !isVipAdmin;
                // Récupération des textes traduits pour ce spot
         const spotData = getSpotTranslatedData(spot);
 
-               let popupContent = '<div style="font-family: sans-serif; max-width: 240px;">';
-        popupContent += '<h4 style="margin: 0 0 5px 0; color: #2A1A0E;">' + (isLocked ? 'Dodo secret' : spotData.name) + '</h4>';
+                     let popupContent = '<div style="font-family: sans-serif; max-width: 240px;">';
+        popupContent += '<h4 style="margin: 0 0 5px 0; color: #2A1A0E;">' + (isLocked ? (t.secretSleepTitle || 'Dodo secret') : spotData.name) + '</h4>';
 
         if (localStorage.getItem('nomadsync_vip_admin') === 'true') {
             isLocked = false;
         }
 
         if (isLocked) {
-            popupContent += '<span style="font-size: 0.85em; background: #ffeeba; color: #856404; padding: 2px 6px; border-radius: 4px;">🔒 Dodo secret — Réservé VIP</span><br>';
-            popupContent += '<p style="margin: 10px 0; font-size: 12px; color: #856404; background: #fff3cd; padding: 8px; border-radius: 4px; line-height: 1.4;"><strong>🌿 Espace Préservation & Discrétion</strong><br>Ce spot secret est restreint pour préserver la quiétude des lieux, éviter la surfréquentation et protéger la nature.</p>';
-            popupContent += '<button onclick="alert(\'Passez membre VIP pour débloquer les coordonnées GPS et les infos complètes !\')" style="width: 100%; background: #145A32; color: white; border: none; padding: 6px; border-radius: 4px; cursor: pointer; font-weight: bold;">🔓 Débloquer ce spot</button>';
+            const vipBadge = t.vipBadge || '🔒 Dodo secret — Réservé VIP';
+            const preservationTitle = t.preservationTitle || '🌿 Espace Préservation & Discrétion';
+            const preservationText = t.preservationText || 'Ce spot secret est restreint pour préserver la quiétude des lieux, éviter la surfréquentation et protéger la nature.';
+            const unlockBtn = t.unlockBtn || '🔓 Débloquer ce spot';
+            const vipAlert = t.vipAlert || 'Passez membre VIP pour débloquer les coordonnées GPS et les infos complètes !';
+
+            popupContent += '<span style="font-size: 0.85em; background: #ffeeba; color: #856404; padding: 2px 6px; border-radius: 4px;">' + vipBadge + '</span><br>';
+            popupContent += '<p style="margin: 10px 0; font-size: 12px; color: #856404; background: #fff3cd; padding: 8px; border-radius: 4px; line-height: 1.4;"><strong>' + preservationTitle + '</strong><br>' + preservationText + '</p>';
+            popupContent += '<button onclick="alert(\'' + vipAlert.replace(/'/g, "\\'") + '\')" style="width: 100%; background: #145A32; color: white; border: none; padding: 6px; border-radius: 4px; cursor: pointer; font-weight: bold;">' + unlockBtn + '</button>';
         } else {
 
-            popupContent += '<span style="font-size: 0.85em; background: #eee; color: #333; padding: 2px 6px; border-radius: 4px;">' + (spot.category || spot.type || 'aire') + '</span><br>';
+            popupContent += '<span style="font-size: 0.85em; background: #eee; color: #333; padding: 2px 6px; border-radius: 4px;">' + (spot.category || spot.type || t.defaultCategory || 'aire') + '</span><br>';
             popupContent += '<p style="margin: 5px 0; font-size: 12px; color: #666;">📍 ' + (spot.address || '') + '</p>';
             if (spotData.description) {
                 popupContent += '<p style="margin: 5px 0; font-size: 12px; color: #333;">' + spotData.description + '</p>';
@@ -8214,6 +8249,7 @@ let isLocked = isWildSpot && !isVipAdmin;
 // Rétrocompatibilité
 function renderNomadSyncSpots() {
     loadSpots();
+
 }
 // ==========================================
 // ITINÉRAIRES ET RECHERCHE
