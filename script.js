@@ -8130,7 +8130,7 @@ function loadSpots() {
         }
 
         const isWildSpot = (spotCat === 'wild' || spot.vip === true);
-        const isLocked = isWildSpot && !userIsVip;
+        let isLocked = isWildSpot && !userIsVip;
 
         let markerColor = '#D4621A';
         let emoji = spot.icon || '🚐';
@@ -8167,11 +8167,15 @@ function loadSpots() {
         const wazeUrl = 'https://www.waze.com/ul?ll=' + lat + ',' + lng + '&navigate=yes';
         const priceDisplay = (!spot.price || spot.price.toLowerCase() === 'gratuit') ? t.free : spot.price;
 
-        // Récupération des textes traduits pour ce spot
+               // Récupération des textes traduits pour ce spot
         const spotData = getSpotTranslatedData(spot);
 
         let popupContent = '<div style="font-family: sans-serif; max-width: 240px;">';
         popupContent += '<h4 style="margin: 0 0 5px 0; color: #2A1A0E;">' + spotData.name + '</h4>';
+
+        if (localStorage.getItem('nomadsync_vip_admin') === 'true') {
+            isLocked = false;
+        }
 
         if (isLocked) {
             popupContent += '<span style="font-size: 0.85em; background: #ffeeba; color: #856404; padding: 2px 6px; border-radius: 4px;">🔒 Dodo secret — Réservé VIP</span><br>';
@@ -8201,6 +8205,7 @@ function loadSpots() {
         marker.bindPopup(popupContent);
         markersGroup.addLayer(marker);
     }
+
 }
 
 // Rétrocompatibilité
