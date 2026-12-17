@@ -17211,6 +17211,27 @@ function getSpotTranslatedData(spot) {
         category: traduireBoutDeTexte(localized.category || spot.category || spot.type || "", lang)
     };
 }
+function getTranslatedSpot(spot, langue = 'fr') {
+  if (!spot) return spot;
+  if (langue === 'fr') return spot;
+
+  const custom = SPOT_TRANSLATIONS?.[spot.name]?.[langue] || {};
+  const traduire = (val) => {
+    if (!val) return '';
+    return typeof traduireBoutDeTexte === 'function'
+      ? traduireBoutDeTexte(val, langue)
+      : val;
+  };
+
+  return {
+    ...spot,
+    name: custom.name || spot.name,
+    price: custom.price || traduire(spot.price),
+    stay: custom.stay || traduire(spot.stay),
+    ground: custom.ground || traduire(spot.ground),
+    description: custom.description || spot.description || ''
+  };
+}
 
 
 function loadSpots() {
