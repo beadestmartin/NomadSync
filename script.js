@@ -8072,24 +8072,9086 @@ filteredWaterPoints = rawWaterPoints.filter(spot => {
 });
 
 const SPOT_TRANSLATIONS = {
-    "Pen Bé - Aire de la Marche au Bœuf (Assérac)": {
-        fr: {
-            description: "Aire de stationnement située à Pen Bé près d'Assérac. Emplacement calme à proximité de la côte.",
-            stay: "48 heures max"
-        },
-        en: {
-            description: "Motorhome parking area located at Pen Bé near Assérac. Quiet spot close to the coast.",
-            stay: "48 hours max"
-        },
-        es: {
-            description: "Área de estacionamiento situada en Pen Bé, cerca de Assérac. Lugar tranquilo cerca de la costa.",
-            stay: "48 horas máx."
-        },
-        de: {
-            description: "Wohnmobilstellplatz in Pen Bé bei Assérac. Ruhiger Platz nahe der Küste.",
-            stay: "Max. 48 Stunden"
-        }
+      'Pen Bé - Aire de la Marche au Bœuf (Assérac)': {
+    en: {
+      name: 'Pen Bé - Aire de la Marche au Bœuf (Assérac)',
+      price: 'Free',
+      stay: '48 hours max',
+      ground: 'Dirt / Asphalt',
+      description: 'Parking area located in Pen Bé near Assérac. Quiet spot close to the coast.'
+    },
+    es: {
+      name: 'Pen Bé - Aire de la Marche au Bœuf (Assérac)',
+      price: 'Gratis',
+      stay: '48 horas máx.',
+      ground: 'Tierra / Asfalto',
+      description: 'Área de estacionamiento situada en Pen Bé cerca de Assérac. Lugar tranquilo cerca de la costa.'
+    },
+    de: {
+      name: 'Pen Bé - Aire de la Marche au Bœuf (Assérac)',
+      price: 'Kostenlos',
+      stay: 'Max. 48 Stunden',
+      ground: 'Erde / Asphalt',
+      description: 'Stellplatz in Pen Bé bei Assérac. Ruhiger Platz in Küstennähe.'
     }
+  },
+  'Combourg (Aire de repos D795)': {
+    en: {
+      name: 'Combourg (D795 Rest Area)',
+      price: 'Free',
+      stay: '24h / Overnight stop',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Rest area located along the D795 in Combourg. Convenient for a stopover or short-term parking.'
+    },
+    es: {
+      name: 'Combourg (Área de descanso D795)',
+      price: 'Gratis',
+      stay: '24h / Parada nocturna',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Área de descanso situada junto a la D795 en Combourg. Práctica para una parada o estacionamiento de corta duración.'
+    },
+    de: {
+      name: 'Combourg (Rastplatz D795)',
+      price: 'Kostenlos',
+      stay: '24 Std. / Übernachtungsstopp',
+      ground: 'Asphalt / Schotter',
+      description: 'Rastplatz entlang der D795 in Combourg. Praktisch für eine Pause oder kurzzeitiges Parken.'
+    }
+  },
+  'Parking des Sables Menus - Le Croisic': {
+    en: {
+      name: 'Parking des Sables Menus - Le Croisic',
+      price: 'Free',
+      stay: 'Overnight tolerated (Absolute discretion)',
+      ground: 'Dirt / Asphalt / Seaside',
+      description: 'WARNING: Spot strictly reserved for discreet vans and small campervans. Access and maneuvering very difficult for large motorhomes. No strict physical height barrier, but heavily monitored coastal area. Overnight tolerated with zero setup (no leveling blocks, awnings, or outdoor furniture). No services.'
+    },
+    es: {
+      name: 'Parking des Sables Menus - Le Croisic',
+      price: 'Gratis',
+      stay: 'Pernocta tolerada (Discreción absoluta)',
+      ground: 'Tierra / Asfalto / Costa',
+      description: 'ATENCIÓN: Lugar estrictamente reservado para furgonetas y campers pequeñas y discretas. Acceso y maniobras muy difíciles para autocaravanas grandes. Sin barrera de altura física estricta, pero zona costera muy vigilada. Pernocta tolerada sin despliegue (sin calzos, toldo ni mobiliario exterior). Sin servicios.'
+    },
+    de: {
+      name: 'Parking des Sables Menus - Le Croisic',
+      price: 'Kostenlos',
+      stay: 'Übernachtung toleriert (Absolute Diskretion)',
+      ground: 'Erde / Asphalt / Küste',
+      description: 'ACHTUNG: Platz streng reserviert für diskrete Vans und kleine Kastenwagen. Zufahrt und Rangieren für große Wohnmobile sehr schwierig. Keine strenge physische Höhenbeschränkung, aber stark überwachtes Küstengebiet. Übernachtung ohne Campingverhalten toleriert (keine Keile, Markise oder Außenmöbel). Keine Versorgung.'
+    }
+  },
+  'Parking de la place du 8 Mai - Le Croisic': {
+    en: {
+      name: 'Place du 8 Mai Parking - Le Croisic',
+      price: 'Free',
+      stay: 'Daytime only (Overnight prohibited by municipal decree)',
+      ground: 'Asphalt / Large port parking',
+      description: 'Large free parking lot at the port. No height barrier, but access restricted by entry bollards/chicanes (narrow passage, maneuvering required for large motorhomes). Ideal parking to visit the port during the day. Overnight stay strictly prohibited for habitable vehicles throughout the municipality. No services.'
+    },
+    es: {
+      name: 'Parking de la place du 8 Mai - Le Croisic',
+      price: 'Gratis',
+      stay: 'Solo de día (Pernocta prohibida por ordenanza municipal)',
+      ground: 'Asfalto / Gran parking del puerto',
+      description: 'Gran aparcamiento gratuito en el puerto. Sin barrera de altura, pero acceso restringido entre bolardos/chicanas de entrada (paso estrecho, maniobra prevista para autocaravanas grandes). Estacionamiento ideal para visitar el puerto de día. Pernocta estrictamente prohibida para vehículos habitables en todo el municipio. Sin servicios.'
+    },
+    de: {
+      name: 'Parking de la place du 8 Mai - Le Croisic',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber (Übernachtung per Verordnung verboten)',
+      ground: 'Asphalt / Großer Hafenparkplatz',
+      description: 'Großer kostenloser Parkplatz am Hafen. Keine Höhenbeschränkung, aber Zufahrt durch Poller/Schikanen eingeschränkt (enge Durchfahrt, Rangieren für große Wohnmobile nötig). Idealer Parkplatz für einen Hafenbesuch tagsüber. Übernachtung für Wohnfahrzeuge in der gesamten Gemeinde streng verboten. Keine Versorgung.'
+    }
+  },
+  'Aire de camping-car Mareuil-sur-Lay - Stationnement': {
+    en: {
+      name: 'Mareuil-sur-Lay Motorhome Area - Parking',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free parking area for motorhomes, next to a zone open to larger vehicles (trucks). No height barrier, very easy access. Pleasant setting near the market hall and the river.'
+    },
+    es: {
+      name: 'Área de autocaravanas Mareuil-sur-Lay - Estacionamiento',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Área de estacionamiento gratuita para autocaravanas, junto a una zona abierta a vehículos más grandes (camiones). Sin barrera de altura, acceso muy fácil. Entorno agradable cerca del mercado cubierto y del río.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz Mareuil-sur-Lay - Parken',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenloser Stellplatz für Wohnmobile neben einem Bereich für größere Fahrzeuge (Lkw). Keine Höhenbeschränkung, sehr einfache Zufahrt. Angenehme Umgebung nahe der Markthalle und dem Fluss.'
+    }
+  },
+  'Parking D730 - Mortagne-sur-Gironde': {
+    en: {
+      name: 'Parking D730 - Mortagne-sur-Gironde',
+      price: 'Free',
+      stay: 'Overnight tolerated (noisy)',
+      ground: 'Compacted gravel',
+      description: 'Small compact parking area (capacity 3 to 4 vehicles max), located directly along the D730. Convenient for a quick stop or overnight stay, but be aware: very noisy setting due to road traffic. No services.'
+    },
+    es: {
+      name: 'Parking D730 - Mortagne-sur-Gironde',
+      price: 'Gratis',
+      stay: 'Pernocta tolerada (ruidoso)',
+      ground: 'Estabilizado',
+      description: 'Pequeña área de estacionamiento compacta (capacidad 3 a 4 vehículos máx.), situada directamente junto a la D730. Práctica para una parada rápida o pernocta, pero atención: entorno muy ruidoso debido al tráfico. Sin servicios.'
+    },
+    de: {
+      name: 'Parkplatz D730 - Mortagne-sur-Gironde',
+      price: 'Kostenlos',
+      stay: 'Übernachtung toleriert (laut)',
+      ground: 'Schotter',
+      description: 'Kleiner, kompakter Parkplatz (Kapazität max. 3 bis 4 Fahrzeuge) direkt an der D730. Praktisch für einen schnellen Stopp oder eine Übernachtung, aber Achtung: sehr laut durch Straßenverkehr. Keine Versorgung.'
+    }
+  },
+  'Aire municipale - Aulnay': {
+    en: {
+      name: 'Municipal Area - Aulnay',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Grass',
+      description: 'Very pleasant and green municipal area. Parking, water, and waste disposal completely free. No height barrier, easy access.'
+    },
+    es: {
+      name: 'Área municipal - Aulnay',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Hierba',
+      description: 'Área municipal muy agradable y verde. Estacionamiento, agua y vaciados totalmente gratuitos. Sin barrera de altura, fácil acceso.'
+    },
+    de: {
+      name: 'Gemeinde-Stellplatz - Aulnay',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Gras',
+      description: 'Sehr angenehmer und grüner Gemeinde-Stellplatz. Parken, Wasser und Entsorgung komplett kostenlos. Keine Höhenbeschränkung, einfache Zufahrt.'
+    }
+  },
+  'Aire naturelle La Croix du Pont - Saint-Dyé-sur-Loire': {
+    en: {
+      name: 'La Croix du Pont Natural Area - Saint-Dyé-sur-Loire',
+      price: 'Free',
+      stay: 'Overnight allowed (48h tolerance)',
+      ground: 'Grass / Compacted gravel',
+      description: 'Superb free parking spot located by the water (La Croix du Pont), ideal for direct access to the Loire trails and the cycle path to Chambord. No height barrier, quiet and green setting. No services on site.'
+    },
+    es: {
+      name: 'Área natural La Croix du Pont - Saint-Dyé-sur-Loire',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (tolerancia 48h)',
+      ground: 'Hierba / Estabilizado',
+      description: 'Magnífico lugar de estacionamiento gratuito situado junto al agua (La Croix du Pont), ideal para acceso directo a los senderos del Loira y al carril bici hacia Chambord. Sin gálibo de altura, entorno tranquilo y verde. Sin servicios.'
+    },
+    de: {
+      name: 'Naturstellplatz La Croix du Pont - Saint-Dyé-sur-Loire',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (48 Std. Toleranz)',
+      ground: 'Gras / Schotter',
+      description: 'Wunderschöner kostenloser Stellplatz direkt am Wasser (La Croix du Pont), ideal für direkten Zugang zu den Loire-Wegen und dem Radweg nach Chambord. Keine Höhenbeschränkung, ruhige und grüne Umgebung. Keine Versorgung vor Ort.'
+    }
+  },
+  'Montmarault - Parking de transit (Route de Montluçon)': {
+    en: {
+      name: 'Montmarault - Transit Parking (Route de Montluçon)',
+      price: '0 € (Free)',
+      stay: 'Overnight stop / Transit (can be noisy)',
+      ground: 'Asphalt / Compacted gravel'
+    },
+    es: {
+      name: 'Montmarault - Parking de tránsito (Route de Montluçon)',
+      price: '0 € (Gratis)',
+      stay: 'Parada nocturna / Tránsito (puede ser ruidoso)',
+      ground: 'Asfalto / Estabilizado'
+    },
+    de: {
+      name: 'Montmarault - Transitparkplatz (Route de Montluçon)',
+      price: '0 € (Kostenlos)',
+      stay: 'Übernachtungsstopp / Transit (kann laut sein)',
+      ground: 'Asphalt / Schotter'
+    }
+  },
+  'Parking de l\'Étang du Moulin Neuf - Malansac': {
+    en: {
+      name: 'Étang du Moulin Neuf Parking - Malansac',
+      price: 'Free',
+      stay: 'Overnight tolerated',
+      ground: 'Compacted gravel / Asphalt',
+      description: 'Very pleasant parking located by the Étang du Moulin Neuf pond (section without height barrier). Quiet overnight stay tolerated. Ideal for swimming, walks, and reaching the listed village of Rochefort-en-Terre on foot in 20 minutes via the footpath. Public restrooms nearby.'
+    },
+    es: {
+      name: 'Parking del Étang du Moulin Neuf - Malansac',
+      price: 'Gratis',
+      stay: 'Pernocta tolerada',
+      ground: 'Estabilizado / Asfalto',
+      description: 'Parking muy agradable situado junto al estanque de Moulin Neuf (zona sin barrera de altura). Pernocta tolerada y tranquila. Ideal para bañarse, pasear y llegar a pie al pueblo catalogado de Rochefort-en-Terre en 20 minutos por el sendero peatonal. Aseos públicos cerca.'
+    },
+    de: {
+      name: 'Parkplatz Étang du Moulin Neuf - Malansac',
+      price: 'Kostenlos',
+      stay: 'Übernachtung toleriert',
+      ground: 'Schotter / Asphalt',
+      description: 'Sehr angenehmer Parkplatz am See Étang du Moulin Neuf (Bereich ohne Höhenbeschränkung). Ruhige Übernachtung toleriert. Ideal zum Schwimmen, Spazierengehen und um das denkmalgeschützte Dorf Rochefort-en-Terre zu Fuß in 20 Minuten zu erreichen. Öffentliche Toiletten in der Nähe.'
+    }
+  },
+  'Parking de l\'Étang du Moulin Neuf (Zone Libre) - Rochefort-en-Terre': {
+    en: {
+      name: 'Étang du Moulin Neuf Parking (Free Zone) - Rochefort-en-Terre',
+      price: 'Free',
+      stay: 'Overnight tolerated',
+      ground: 'Compacted gravel / Grass',
+      description: 'Free parking without height barrier, set in a green environment by the pond. Ideal to enjoy nature, swimming, and footpaths leading directly to the village of Rochefort-en-Terre. No services on site.'
+    },
+    es: {
+      name: 'Parking del Étang du Moulin Neuf (Zona Libre) - Rochefort-en-Terre',
+      price: 'Gratis',
+      stay: 'Pernocta tolerada',
+      ground: 'Estabilizado / Hierba',
+      description: 'Estacionamiento gratuito y sin barrera de altura, en un entorno verde junto al estanque. Ideal para disfrutar de la naturaleza, el baño y los senderos que llevan directamente al pueblo de Rochefort-en-Terre. Sin servicios.'
+    },
+    de: {
+      name: 'Parkplatz Étang du Moulin Neuf (Freie Zone) - Rochefort-en-Terre',
+      price: 'Kostenlos',
+      stay: 'Übernachtung toleriert',
+      ground: 'Schotter / Gras',
+      description: 'Kostenloser Parkplatz ohne Höhenbeschränkung in grüner Umgebung am See. Ideal für Natur, Baden und Fußwege direkt ins Dorf Rochefort-en-Terre. Keine Versorgung vor Ort.'
+    }
+  },
+  'Aire de stationnement de Léhon - Dinan': {
+    en: {
+      name: 'Léhon Parking Area - Dinan',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Free parking for motorhomes (a few car spaces with barriers in front, but free access for motorhomes). Very quiet and green setting near the tennis court, castle ruins, water, and the village of Léhon. Small market on Saturday mornings.'
+    },
+    es: {
+      name: 'Área de estacionamiento de Léhon - Dinan',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Aparcamiento gratuito para autocaravanas (algunas plazas de coche con barreras delante, pero acceso libre para autocaravanas). Entorno muy tranquilo y verde cerca de la pista de tenis, las ruinas del castillo, el agua y el pueblo de Léhon. Pequeño mercado los sábados por la mañana.'
+    },
+    de: {
+      name: 'Stellplatz Léhon - Dinan',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Kostenloser Park- und Stellplatz für Wohnmobile (einige Pkw-Plätze mit Schranken davor, aber freie Zufahrt für Wohnmobile). Sehr ruhige und grüne Umgebung nahe Tennisplatz, Burgruine, Wasser und dem Dorf Léhon. Kleiner Markt am Samstagmorgen.'
+    }
+  },
+  'Aire de Marboué - Stationnement': {
+    en: {
+      name: 'Marboué Area - Parking',
+      price: 'Free',
+      stay: 'Overnight tolerated',
+      ground: 'Compacted gravel',
+      description: 'Motorhome parking slightly set back from the main road. Some road traffic but a perfectly fine night. Bakery 150m away.'
+    },
+    es: {
+      name: 'Área de Marboué - Estacionamiento',
+      price: 'Gratis',
+      stay: 'Pernocta tolerada',
+      ground: 'Estabilizado',
+      description: 'Parking para autocaravanas ligeramente apartado de la carretera principal. Algo de tráfico pero noche muy correcta. Panadería a 150 m.'
+    },
+    de: {
+      name: 'Stellplatz Marboué - Parken',
+      price: 'Kostenlos',
+      stay: 'Übernachtung toleriert',
+      ground: 'Schotter',
+      description: 'Wohnmobilparkplatz etwas abseits der Hauptstraße. Etwas Verkehr, aber durchaus angenehme Nacht. Bäckerei 150 m entfernt.'
+    }
+  },
+  'Aire municipale de Saint-Denis-Lanneray - Stationnement': {
+    en: {
+      name: 'Saint-Denis-Lanneray Municipal Area - Parking',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Completely free municipal parking area. Quiet overnight stay allowed for motorhomes. No height barrier.'
+    },
+    es: {
+      name: 'Área municipal de Saint-Denis-Lanneray - Estacionamiento',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Área de estacionamiento municipal totalmente gratuita. Pernocta autorizada y tranquila para autocaravanas. Sin gálibo de altura.'
+    },
+    de: {
+      name: 'Gemeinde-Stellplatz Saint-Denis-Lanneray - Parken',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Komplett kostenloser Gemeinde-Stellplatz. Ruhige Übernachtung für Wohnmobile erlaubt. Keine Höhenbeschränkung.'
+    }
+  },
+  'Parking Rue du Canal - Josselin': {
+    en: {
+      name: 'Rue du Canal Parking - Josselin',
+      price: 'Free',
+      stay: 'Daytime parking',
+      ground: 'Compacted gravel / Grass',
+      description: 'Free parking ideally located along the Nantes-Brest canal with a lovely view of the castle. No height barrier. Ideal for a break, picnic, and walk along the towpath or up to the village. No services.'
+    },
+    es: {
+      name: 'Parking Rue du Canal - Josselin',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno',
+      ground: 'Estabilizado / Hierba',
+      description: 'Parking gratuito idealmente situado junto al canal de Nantes a Brest con muy buenas vistas al castillo. Sin gálibo de altura. Ideal para hacer una pausa, pícnic y pasear por el camino de sirga o subir al pueblo. Sin servicios.'
+    },
+    de: {
+      name: 'Parkplatz Rue du Canal - Josselin',
+      price: 'Kostenlos',
+      stay: 'Tagesparkplatz',
+      ground: 'Schotter / Gras',
+      description: 'Kostenloser Parkplatz ideal am Nantes-Brest-Kanal gelegen mit sehr schönem Blick auf das Schloss. Keine Höhenbeschränkung. Ideal für eine Pause, Picknick und Spaziergänge am Treidelpfad oder hinauf ins Dorf. Keine Versorgung.'
+    }
+  },
+  'Aire de camping-car de Saragosse (Zaragoza) - Stationnement': {
+    en: {
+      name: 'Zaragoza Motorhome Area - Parking',
+      price: 'Free',
+      stay: 'Overnight allowed (48h max)',
+      ground: 'Asphalt',
+      description: 'Free municipal area at the university campus. ACCESS WARNING: Entrance barely visible from Calle de Luciano Gracia. Keep well to the right when arriving along the campus so you do not miss the access ramp. No height barrier. Tram station right nearby to visit the center.'
+    },
+    es: {
+      name: 'Área de autocaravanas de Zaragoza - Estacionamiento',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (48h máx.)',
+      ground: 'Asfalto',
+      description: 'Área municipal gratuita en el campus universitario. ATENCIÓN ACCESO: Entrada poco visible desde la Calle de Luciano Gracia. Mantenerse bien a la derecha al llegar por el campus para no pasarse la rampa de acceso. Sin gálibo de altura. Parada de tranvía muy cerca para visitar el centro.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz Saragossa (Zaragoza) - Parken',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (max. 48 Std.)',
+      ground: 'Asphalt',
+      description: 'Kostenloser städtischer Stellplatz am Universitätscampus. ZUFAHRTSHINWEIS: Einfahrt von der Calle de Luciano Gracia aus kaum sichtbar. Bei der Anfahrt am Campus weit rechts halten, um die Rampe nicht zu verpassen. Keine Höhenbeschränkung. Straßenbahnhaltestelle direkt in der Nähe für den Zentrum-Besuch.'
+    }
+  },
+  'Parking Vallée de l\'Ourika (Aghbalou)': {
+    en: {
+      name: 'Ourika Valley Parking (Aghbalou)',
+      price: 'Paid (Local guardian ~10-20 DH)',
+      stay: 'Daytime stop / Overnight tolerated',
+      ground: 'Dirt / Compacted gravel',
+      description: 'Dirt parking space along the road in the valley. No height barrier, very easy access for all sizes. Guardian present during the day. Convenient for a stop or visiting the area, but close to road traffic. No services.'
+    },
+    es: {
+      name: 'Parking Valle del Ourika (Aghbalou)',
+      price: 'De pago (Guardián local ~10-20 DH)',
+      stay: 'Parada diurna / Pernocta tolerada',
+      ground: 'Tierra / Estabilizado',
+      description: 'Espacio de estacionamiento de tierra junto a la carretera en el valle. Sin gálibo de altura, acceso muy fácil para todo tamaño. Guardián presente de día. Práctico para una parada o visitar los alrededores, pero cerca del tráfico. Sin servicios.'
+    },
+    de: {
+      name: 'Parkplatz Ourika-Tal (Aghbalou)',
+      price: 'Kostenpflichtig (Örtlicher Wächter ~10-20 DH)',
+      stay: 'Tagesstopp / Übernachtung toleriert',
+      ground: 'Erde / Schotter',
+      description: 'Unbefestigter Parkplatz am Straßenrand im Tal. Keine Höhenbeschränkung, sehr einfache Zufahrt für alle Größen. Wächter tagsüber anwesend. Praktisch für eine Pause oder Ausflüge, aber nahe am Straßenverkehr. Keine Versorgung.'
+    }
+  },
+  'Malansac - Aire de Camping-Car (1 Rue Saint-Fiacre)': {
+    en: {
+      name: 'Malansac - Motorhome Area (1 Rue Saint-Fiacre)',
+      price: '0 € (Free)',
+      stay: '24h / Night',
+      ground: 'Grass / Compacted gravel'
+    },
+    es: {
+      name: 'Malansac - Área de Autocaravanas (1 Rue Saint-Fiacre)',
+      price: '0 € (Gratis)',
+      stay: '24h / Noche',
+      ground: 'Hierba / Estabilizado'
+    },
+    de: {
+      name: 'Malansac - Wohnmobilstellplatz (1 Rue Saint-Fiacre)',
+      price: '0 € (Kostenlos)',
+      stay: '24 Std. / Nacht',
+      ground: 'Rasen / Schotter'
+    }
+  },
+  'Le Guerno - Stationnement (9 Rue des Oiseaux)': {
+    en: {
+      name: 'Le Guerno - Parking (9 Rue des Oiseaux)',
+      price: '0 € (Free)',
+      stay: '24h / Night',
+      ground: 'Compacted gravel'
+    },
+    es: {
+      name: 'Le Guerno - Estacionamiento (9 Rue des Oiseaux)',
+      price: '0 € (Gratis)',
+      stay: '24h / Noche',
+      ground: 'Estabilizado'
+    },
+    de: {
+      name: 'Le Guerno - Parken (9 Rue des Oiseaux)',
+      price: '0 € (Kostenlos)',
+      stay: '24 Std. / Nacht',
+      ground: 'Schotter'
+    }
+  },
+  'Miranda do Corvo - Parque de Autocaravanes (R. do Po...)': {
+    en: {
+      name: 'Miranda do Corvo - Motorhome Park (R. do Po...)',
+      price: '0 € (Free)',
+      stay: '24h / Night',
+      ground: 'Compacted gravel'
+    },
+    es: {
+      name: 'Miranda do Corvo - Parque de Autocaravanas (R. do Po...)',
+      price: '0 € (Gratis)',
+      stay: '24h / Noche',
+      ground: 'Estabilizado'
+    },
+    de: {
+      name: 'Miranda do Corvo - Wohnmobilpark (R. do Po...)',
+      price: '0 € (Kostenlos)',
+      stay: '24 Std. / Nacht',
+      ground: 'Schotter'
+    }
+  },
+  'Réminiac - Aire gratuite': {
+    en: {
+      name: 'Réminiac - Free Area',
+      price: '0 € (Free)',
+      stay: '24h / Night',
+      ground: 'Compacted gravel / Lawn',
+      description: 'Large lawns with small dividing hedges. Nearby: a pond, a bar...'
+    },
+    es: {
+      name: 'Réminiac - Área gratuita',
+      price: '0 € (Gratis)',
+      stay: '24h / Noche',
+      ground: 'Estabilizado / Césped',
+      description: 'Grandes praderas con pequeños setos de separación. Cerca: un estanque, un bar...'
+    },
+    de: {
+      name: 'Réminiac - Kostenloser Stellplatz',
+      price: '0 € (Kostenlos)',
+      stay: '24 Std. / Nacht',
+      ground: 'Schotter / Rasen',
+      description: 'Große Rasenflächen mit kleinen Trennhecken. In der Nähe: ein Teich, eine Bar...'
+    }
+  },
+  'Tafraoute - La Palmeraie': {
+    en: {
+      name: 'Tafraoute - The Palm Grove',
+      price: '15 MAD (~€1.40) / 24h',
+      stay: '24h / Night',
+      ground: 'Dirt / Sand',
+      description: 'Magnificent setting in the palm grove with a guardian. Watch out for access depending on your vehicle. Street vendors on site (bread, water).'
+    },
+    es: {
+      name: 'Tafraoute - El Palmeral',
+      price: '15 MAD (~1,40 €) / 24h',
+      stay: '24h / Noche',
+      ground: 'Tierra / Arena',
+      description: 'Magnífico entorno en el palmeral con guardián. Atención a los accesos según el vehículo. Vendedores ambulantes en el lugar (pan, agua).'
+    },
+    de: {
+      name: 'Tafraoute - Der Palmenhain',
+      price: '15 MAD (~1,40 €) / 24 Std.',
+      stay: '24 Std. / Nacht',
+      ground: 'Erde / Sand',
+      description: 'Wunderschöne Lage im Palmenhain mit Wächter. Je nach Fahrzeug auf die Zufahrt achten. Straßenhändler vor Ort (Brot, Wasser).'
+    }
+  },
+  'Le Louroux-Béconnais - Parking du Plan d\'eau': {
+    en: {
+      name: 'Le Louroux-Béconnais - Lake Parking',
+      price: 'Free',
+      stay: 'Overnight allowed (6 to 7 spaces)',
+      ground: 'Asphalt / Flat',
+      description: 'Flat paved parking with a capacity of 6 to 7 spaces, ideal for a quiet night. Located next to a small lake, children\'s playground, and toilets. Close to town center and shops.'
+    },
+    es: {
+      name: 'Le Louroux-Béconnais - Parking del Lago',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (6 a 7 plazas)',
+      ground: 'Asfalto / Llano',
+      description: 'Parking llano y asfaltado con capacidad para 6 a 7 plazas, ideal para pasar una noche tranquila. Situado junto a un pequeño lago, parque infantil y aseos. Cerca del centro y comercios.'
+    },
+    de: {
+      name: 'Le Louroux-Béconnais - Parkplatz am See',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (6 bis 7 Plätze)',
+      ground: 'Asphalt / Eben',
+      description: 'Ebener, asphaltierter Parkplatz für 6 bis 7 Fahrzeuge, ideal für eine ruhige Nacht. Direkt neben einem kleinen See, Kinderspielplatz und Toiletten. Nahe Ortszentrum und Geschäften.'
+    }
+  },
+  'Ombrée d\'Anjou - Parking Route du Bourg d\'Iré': {
+    en: {
+      name: 'Ombrée d\'Anjou - Route du Bourg d\'Iré Parking',
+      price: 'Free',
+      stay: 'Parking',
+      ground: 'Grass / Asphalt',
+      description: 'Parking located along the Route du Bourg d\'Iré in Ombrée d\'Anjou, pleasant and right next to a lake.'
+    },
+    es: {
+      name: 'Ombrée d\'Anjou - Parking Route du Bourg d\'Iré',
+      price: 'Gratis',
+      stay: 'Estacionamiento',
+      ground: 'Hierba / Asfalto',
+      description: 'Parking situado junto a la Route du Bourg d\'Iré en Ombrée d\'Anjou, agradable y situado muy cerca de un lago.'
+    },
+    de: {
+      name: 'Ombrée d\'Anjou - Parkplatz Route du Bourg d\'Iré',
+      price: 'Kostenlos',
+      stay: 'Parken',
+      ground: 'Gras / Asphalt',
+      description: 'Parkplatz entlang der Route du Bourg d\'Iré in Ombrée d\'Anjou, angenehm und direkt in der Nähe eines Sees.'
+    }
+  },
+  'Place Pour Camping Car - Saint-Genest-Lerpt': {
+    en: {
+      name: 'Motorhome Spaces - Saint-Genest-Lerpt',
+      price: 'Free',
+      stay: 'Overnight allowed / Unlimited',
+      ground: 'Parking',
+      description: 'Around ten free parking spaces suitable for motorhomes for parking and overnight stays. Thanks to the municipality.'
+    },
+    es: {
+      name: 'Plazas para Autocaravanas - Saint-Genest-Lerpt',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada / Ilimitado',
+      ground: 'Parking',
+      description: 'Una decena de plazas de aparcamiento gratuitas adaptadas a autocaravanas para estacionar y pernoctar. Gracias al municipio.'
+    },
+    de: {
+      name: 'Wohnmobilstellplätze - Saint-Genest-Lerpt',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt / Unbegrenzt',
+      ground: 'Parkplatz',
+      description: 'Etwa zehn kostenlose, für Wohnmobile geeignete Parkplätze zum Parken und Übernachten. Vielen Dank an die Gemeinde.'
+    }
+  },
+  'Aire de Camping-Car - Combrée (Ombrée d\'Anjou)': {
+    en: {
+      name: 'Motorhome Area - Combrée (Ombrée d\'Anjou)',
+      price: 'Free',
+      stay: '5 to 6 motorhomes',
+      ground: 'Compacted gravel / Shaded',
+      description: 'Very pleasant area with services, free drinking water, toilets, shaded picnic tables, petanque court, close to shops and the greenway from Châteaubriant to Château-Gontier.'
+    },
+    es: {
+      name: 'Área de Autocaravanas - Combrée (Ombrée d\'Anjou)',
+      price: 'Gratis',
+      stay: '5 a 6 autocaravanas',
+      ground: 'Estabilizado / Sombreado',
+      description: 'Área muy agradable con servicios, agua potable gratuita, WC, mesas de pícnic a la sombra, pista de petanca, cerca de comercios y de la vía verde de Châteaubriant a Château-Gontier.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Combrée (Ombrée d\'Anjou)',
+      price: 'Kostenlos',
+      stay: '5 bis 6 Wohnmobile',
+      ground: 'Schotter / Schattig',
+      description: 'Sehr angenehmer Platz mit Versorgung, kostenlosem Trinkwasser, WC, schattigen Picknicktischen, Bouleplatz, nahe Geschäften und dem Radweg von Châteaubriant nach Château-Gontier.'
+    }
+  },
+  'Parking Camping Car - Saint-Genest-Malifaux': {
+    en: {
+      name: 'Motorhome Parking - Saint-Genest-Malifaux',
+      price: 'Free',
+      stay: 'Overnight parking / Hiking',
+      ground: 'Asphalt parking / Compacted gravel',
+      description: 'Quiet parking, perfect for the night, no noise, ideal for hiking departures. No services.'
+    },
+    es: {
+      name: 'Parking Autocaravanas - Saint-Genest-Malifaux',
+      price: 'Gratis',
+      stay: 'Estacionamiento nocturno / Senderismo',
+      ground: 'Parking asfaltado / Estabilizado',
+      description: 'Parking tranquilo, perfecto para la noche, sin ruido, ideal para salidas de senderismo. Sin servicios.'
+    },
+    de: {
+      name: 'Wohnmobilparkplatz - Saint-Genest-Malifaux',
+      price: 'Kostenlos',
+      stay: 'Übernachtungsparken / Wandern',
+      ground: 'Asphaltparkplatz / Schotter',
+      description: 'Ruhiger Parkplatz, perfekt für die Nacht, kein Lärm, ideal als Ausgangspunkt für Wanderungen. Keine Versorgung.'
+    }
+  },
+  'Parking Louis Blanc - Le Mans': {
+    en: {
+      name: 'Louis Blanc Parking - Le Mans',
+      price: 'Free',
+      stay: 'Overnight allowed / Large capacity',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Large urban parking located along the banks of the Sarthe in Le Mans, very popular with motorhomes and buses for parking and overnight stays. No services.'
+    },
+    es: {
+      name: 'Parking Louis Blanc - Le Mans',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada / Gran capacidad',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Gran parking urbano situado a orillas del Sarthe en Le Mans, muy frecuentado por autocaravanas y autobuses para estacionar y pernoctar. Sin servicios.'
+    },
+    de: {
+      name: 'Parkplatz Louis Blanc - Le Mans',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt / Große Kapazität',
+      ground: 'Asphalt / Schotter',
+      description: 'Großer städtischer Parkplatz am Ufer der Sarthe in Le Mans, sehr beliebt bei Wohnmobilen und Bussen zum Parken und Übernachten. Keine Versorgung.'
+    }
+  },
+  'Aire de Marolles-les-Braults - Stationnement & Services': {
+    en: {
+      name: 'Marolles-les-Braults Area - Parking & Services',
+      price: 'Paid water (€2)',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Small free municipal area for 4 to 5 motorhomes. Service terminal on site: paid drinking water (€2) and waste disposal available. Nearby shops: bakery, pastry shop, bar-tobacconist, newsagent, restaurant, and Super U Express with 24/7 laundromat.'
+    },
+    es: {
+      name: 'Área de Marolles-les-Braults - Estacionamiento y Servicios',
+      price: 'Agua de pago (2 €)',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Pequeña área municipal gratuita para 4 a 5 autocaravanas. Borne en el lugar: agua potable de pago (2 €) y vaciados disponibles. Comercios cerca: panadería, pastelería, bar-estanco, prensa, restaurante y Super U Express con lavandería 24/7.'
+    },
+    de: {
+      name: 'Stellplatz Marolles-les-Braults - Parken & Service',
+      price: 'Wasser kostenpflichtig (2 €)',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Kleiner kostenloser Gemeinde-Stellplatz für 4 bis 5 Wohnmobile. Versorgungssäule vor Ort: Trinkwasser kostenpflichtig (2 €) und Entsorgung verfügbar. Geschäfte in der Nähe: Bäckerei, Konditorei, Bar/Tabak, Presse, Restaurant und Super U Express mit 24/7-Waschsalon.'
+    }
+  },
+  'Parking Gratuit - Tétouan': {
+    en: {
+      name: 'Free Parking - Tetouan',
+      price: 'Free',
+      stay: 'Overnight allowed / Parking',
+      ground: 'Compacted gravel',
+      description: 'Free parking located in Tetouan, ideal for a stop or overnight stay. No specific services.'
+    },
+    es: {
+      name: 'Parking Gratuito - Tetuán',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada / Estacionamiento',
+      ground: 'Estabilizado',
+      description: 'Parking gratuito situado en Tetuán, ideal para una parada o pasar la noche. Sin servicios particulares.'
+    },
+    de: {
+      name: 'Kostenloser Parkplatz - Tétouan',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt / Parken',
+      ground: 'Schotter',
+      description: 'Kostenloser Parkplatz in Tétouan, ideal für einen Stopp oder eine Übernachtung. Keine besonderen Serviceleistungen.'
+    }
+  },
+  'Parking Côtier - Trégunc': {
+    en: {
+      name: 'Coastal Parking - Trégunc',
+      price: 'Free',
+      stay: 'Overnight allowed (48h max)',
+      ground: 'Dirt / Compacted gravel',
+      description: 'Superb free seaside parking without height barrier. Day and night parking tolerated (limited to 48h / 2 nights max). Ideal for direct access to the beach and GR34 trail. No services on site, camping setup prohibited.'
+    },
+    es: {
+      name: 'Parking Costero - Trégunc',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (48h máx.)',
+      ground: 'Tierra / Estabilizado',
+      description: 'Magnífico parking gratuito junto al mar sin barrera de altura. Estacionamiento diurno y nocturno tolerado (limitado a 48h / 2 noches máx.). Ideal para acceso directo a la playa y al GR34. Sin servicios, prohibido acampar.'
+    },
+    de: {
+      name: 'Küstenparkplatz - Trégunc',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (max. 48 Std.)',
+      ground: 'Erde / Schotter',
+      description: 'Wunderschöner kostenloser Parkplatz am Meer ohne Höhenbeschränkung. Tag- und Nachtparken toleriert (begrenzt auf max. 48 Std. / 2 Nächte). Ideal für direkten Zugang zum Strand und GR34. Keine Versorgung vor Ort, Campingverhalten verboten.'
+    }
+  },
+  'Aire de Thoard (La Chaunasse) - Stationnement': {
+    en: {
+      name: 'Thoard Area (La Chaunasse) - Parking',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Small, quiet, and completely free municipal area with a capacity of 4 to 6 spaces. No height barrier. Ideal for a stop or spending the night in the countryside.'
+    },
+    es: {
+      name: 'Área de Thoard (La Chaunasse) - Estacionamiento',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Pequeña área municipal tranquila y totalmente gratuita con capacidad para 4 a 6 plazas. Sin gálibo de altura. Ideal para una parada o pasar la noche en plena naturaleza.'
+    },
+    de: {
+      name: 'Stellplatz Thoard (La Chaunasse) - Parken',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Kleiner, ruhiger und komplett kostenloser Gemeinde-Stellplatz für 4 bis 6 Fahrzeuge. Keine Höhenbeschränkung. Ideal für eine Pause oder eine Nacht im Grünen.'
+    }
+  },
+  'Parking Público Los Cahorros': {
+    en: {
+      name: 'Los Cahorros Public Parking',
+      price: 'Free',
+      stay: 'Daytime parking only (night not recommended)',
+      ground: 'Dusty / Dirt',
+      description: 'Very dusty public parking, perfect to park your vehicle during a splendid hike on the Los Cahorros trails. Warning: overnight parking not tolerated for motorhomes. No services on site.'
+    },
+    es: {
+      name: 'Parking Público Los Cahorros',
+      price: 'Gratis',
+      stay: 'Solo estacionamiento diurno (noche desaconsejada)',
+      ground: 'Polvoriento / Tierra',
+      description: 'Parking público muy polvoriento, perfecto para aparcar durante una espléndida ruta por los senderos de Los Cahorros. Atención: pernocta no tolerada para autocaravanas. Sin servicios.'
+    },
+    de: {
+      name: 'Öffentlicher Parkplatz Los Cahorros',
+      price: 'Kostenlos',
+      stay: 'Nur Tagesparkplatz (Nacht nicht empfohlen)',
+      ground: 'Staubig / Erde',
+      description: 'Sehr staubiger öffentlicher Parkplatz, perfekt zum Parken während einer herrlichen Wanderung auf den Wegen von Los Cahorros. Achtung: Übernachtung für Wohnmobile nicht toleriert. Keine Versorgung vor Ort.'
+    }
+  },
+  'Parking Autocaravanas Sierra Nevada - Calle del Torcal': {
+    en: {
+      name: 'Sierra Nevada Motorhome Parking - Calle del Torcal',
+      price: 'Free',
+      stay: 'Overnight tolerated (outside ski season)',
+      ground: 'Asphalt',
+      description: 'Very clean parking laid out on 3 terraced levels, offering a magnificent unobstructed view of the Sierra Nevada mountains. Quiet spot, ideal for spending the night (tolerated outside ski season). No services on site.'
+    },
+    es: {
+      name: 'Parking Autocaravanas Sierra Nevada - Calle del Torcal',
+      price: 'Gratis',
+      stay: 'Pernocta tolerada (fuera de temporada de esquí)',
+      ground: 'Asfalto',
+      description: 'Parking muy limpio distribuido en 3 niveles en terrazas, con una magnífica vista despejada de las montañas de Sierra Nevada. Lugar tranquilo, ideal para pasar la noche (tolerada fuera de temporada de esquí). Sin servicios.'
+    },
+    de: {
+      name: 'Wohnmobilparkplatz Sierra Nevada - Calle del Torcal',
+      price: 'Kostenlos',
+      stay: 'Übernachtung toleriert (außerhalb der Skisaison)',
+      ground: 'Asphalt',
+      description: 'Sehr sauberer Parkplatz auf 3 Terrassenebenen mit herrlichem, freiem Blick auf die Berge der Sierra Nevada. Ruhiger Platz, ideal für eine Übernachtung (außerhalb der Skisaison toleriert). Keine Versorgung vor Ort.'
+    }
+  },
+  'Parking Relais Maison des Amicales - Le Grand-Quevilly': {
+    en: {
+      name: 'Maison des Amicales Park & Ride - Le Grand-Quevilly',
+      price: 'Free',
+      stay: 'Daytime parking only (Overnight prohibited)',
+      ground: 'Asphalt',
+      description: 'Free park & ride (60 spaces) located at the foot of the metro and buses to reach Rouen city center directly. Accessible during the day to visit the city. Overnight stay and camping prohibited on the P+R. No services.'
+    },
+    es: {
+      name: 'Parking Disuasorio Maison des Amicales - Le Grand-Quevilly',
+      price: 'Gratis',
+      stay: 'Solo estacionamiento diurno (Pernocta prohibida)',
+      ground: 'Asfalto',
+      description: 'Parking disuasorio gratuito (60 plazas) situado junto al metro y autobuses para llegar directamente al centro de Ruan. Accesible de día para visitar la ciudad. Pernocta y acampada prohibidas en el P+R. Sin servicios.'
+    },
+    de: {
+      name: 'P+R Maison des Amicales - Le Grand-Quevilly',
+      price: 'Kostenlos',
+      stay: 'Nur Tagesparkplatz (Übernachtung verboten)',
+      ground: 'Asphalt',
+      description: 'Kostenloser P+R-Parkplatz (60 Plätze) direkt an U-Bahn und Bussen ins Stadtzentrum von Rouen. Tagsüber zugänglich für Stadtbesichtigungen. Übernachtung und Camping auf dem P+R verboten. Keine Versorgung.'
+    }
+  },
+    'Parking Zeveneke - Bruges': {
+    en: {
+      name: 'Zeveneke Parking - Bruges',
+      price: 'Free',
+      stay: 'Daytime parking only (Overnight prohibited)',
+      ground: 'Compacted gravel / Asphalt',
+      description: 'Large free parking without height barrier, located near the Bruges police station. Ideal for a daytime stop to visit the city. Warning: overnight parking strictly prohibited for motorhomes. No services.'
+    },
+    es: {
+      name: 'Parking Zeveneke - Brujas',
+      price: 'Gratis',
+      stay: 'Solo estacionamiento diurno (Pernocta prohibida)',
+      ground: 'Estabilizado / Asfalto',
+      description: 'Gran parking gratuito sin barrera de altura, situado cerca de la comisaría de policía de Brujas. Ideal para una parada diurna y visitar la ciudad. Atención: pernocta estrictamente prohibida para autocaravanas. Sin servicios.'
+    },
+    de: {
+      name: 'Parkplatz Zeveneke - Brügge',
+      price: 'Kostenlos',
+      stay: 'Nur Tagesparkplatz (Übernachtung verboten)',
+      ground: 'Schotter / Asphalt',
+      description: 'Großer kostenloser Parkplatz ohne Höhenbeschränkung nahe der Polizeiwache von Brügge. Ideal für einen Tagesstopp zur Stadtbesichtigung. Achtung: Übernachtung für Wohnmobile streng verboten. Keine Versorgung.'
+    }
+  },
+  'P&R Boogschutterslaan - Bruges': {
+    en: {
+      name: 'P&R Boogschutterslaan - Bruges',
+      price: 'Paid / Park & Ride (P&R rate)',
+      stay: 'Daytime parking only (Overnight prohibited)',
+      ground: 'Asphalt',
+      description: 'Official Bruges park & ride accessible to larger vehicles (motorhomes during the day). Ideal for parking and reaching the city center by public transport. Warning: overnight parking and camping prohibited. No services on site.'
+    },
+    es: {
+      name: 'P&R Boogschutterslaan - Brujas',
+      price: 'De pago / Disuasorio (Tarifa P&R)',
+      stay: 'Solo estacionamiento diurno (Pernocta prohibida)',
+      ground: 'Asfalto',
+      description: 'Parking disuasorio oficial de Brujas accesible para vehículos de mayor tamaño (autocaravanas de día). Ideal para aparcar y llegar al centro en transporte público. Atención: pernocta y acampada prohibidas. Sin servicios.'
+    },
+    de: {
+      name: 'P&R Boogschutterslaan - Brügge',
+      price: 'Kostenpflichtig / P+R (P+R-Tarif)',
+      stay: 'Nur Tagesparkplatz (Übernachtung verboten)',
+      ground: 'Asphalt',
+      description: 'Offizieller P+R-Parkplatz in Brügge, zugänglich für größere Fahrzeuge (Wohnmobile tagsüber). Ideal zum Parken und für die Fahrt ins Stadtzentrum mit öffentlichen Verkehrsmitteln. Achtung: Übernachtung und Camping verboten. Keine Versorgung vor Ort.'
+    }
+  },
+  'Aire de Cormeilles - Stationnement et Services Payants': {
+    en: {
+      name: 'Cormeilles Area - Parking & Paid Services',
+      price: 'Free (Parking)',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Grass',
+      description: 'Municipal motorhome area offering free parking and allowed overnight stays in a green setting near the village. Access to water and electricity is paid (around €2 via the service terminal). Grey water and cassette disposal available on site.'
+    },
+    es: {
+      name: 'Área de Cormeilles - Estacionamiento y Servicios de Pago',
+      price: 'Gratis (Estacionamiento)',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Hierba',
+      description: 'Área municipal de autocaravanas con estacionamiento gratuito y pernocta autorizada en un entorno verde cerca del pueblo. El acceso al agua y la electricidad es de pago (unos 2 € mediante el borne de servicios). Vaciado de aguas grises y casetes disponible.'
+    },
+    de: {
+      name: 'Stellplatz Cormeilles - Parken & kostenpflichtiger Service',
+      price: 'Kostenlos (Parken)',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Gras',
+      description: 'Städtischer Wohnmobilstellplatz mit kostenlosem Parken und erlaubter Übernachtung im Grünen nahe dem Dorf. Wasser und Strom sind kostenpflichtig (ca. 2 € an der Versorgungssäule). Grauwasser- und Kassettenentsorgung vor Ort.'
+    }
+  },
+  'Aire Camping-Car Esquelbecq - Stationnement et Borne': {
+    en: {
+      name: 'Esquelbecq Motorhome Area - Parking & Terminal',
+      price: 'Free (Parking)',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Grass',
+      description: 'Lovely free motorhome area located a stone\'s throw from the town center, right next to the castle and a children\'s playground. Water and electricity are available via a paid service terminal (tokens).'
+    },
+    es: {
+      name: 'Área de Autocaravanas Esquelbecq - Estacionamiento y Borne',
+      price: 'Gratis (Estacionamiento)',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Hierba',
+      description: 'Bonita área gratuita de autocaravanas situada a un paso del centro, justo al lado del castillo y de un parque infantil. Agua y electricidad disponibles mediante un borne de servicios de pago (fichas).'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz Esquelbecq - Parken & Säule',
+      price: 'Kostenlos (Parken)',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Gras',
+      description: 'Schöner kostenloser Wohnmobilstellplatz nur wenige Schritte vom Zentrum entfernt, direkt neben dem Schloss und einem Kinderspielplatz. Wasser und Strom über eine kostenpflichtige Versorgungssäule (Jetons) verfügbar.'
+    }
+  },
+  'Parking Avenue Maurice Schumann - Dunkerque (Canal)': {
+    en: {
+      name: 'Avenue Maurice Schumann Parking - Dunkirk (Canal)',
+      price: 'Free',
+      stay: 'Daytime parking / Overnight tolerated',
+      ground: 'Asphalt',
+      description: 'Free public parking along the Bourbourg canal. No height barrier. Suitable for standard motorhomes and vans (< 3.5t). Strictly unsuitable for large vehicles (trucks, twin axle / 19t) due to maneuvering and weight restrictions.'
+    },
+    es: {
+      name: 'Parking Avenue Maurice Schumann - Dunkerque (Canal)',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno / Pernocta tolerada',
+      ground: 'Asfalto',
+      description: 'Parking público gratuito junto al canal de Bourbourg. Sin barrera de altura. Adecuado para autocaravanas y furgonetas estándar (< 3,5 t). Estrictamente inadecuado para grandes vehículos (camiones, doble eje / 19 t) por maniobras y restricciones de tonelaje.'
+    },
+    de: {
+      name: 'Parkplatz Avenue Maurice Schumann - Dünkirchen (Kanal)',
+      price: 'Kostenlos',
+      stay: 'Tagesparken / Übernachtung toleriert',
+      ground: 'Asphalt',
+      description: 'Kostenloser öffentlicher Parkplatz am Bourbourg-Kanal. Keine Höhenbeschränkung. Geeignet für Standard-Wohnmobile und Vans (< 3,5 t). Für große Fahrzeuge (Lkw, Doppelachse / 19 t) wegen Rangieren und Tonnagebeschränkungen ungeeignet.'
+    }
+  },
+  'Parking Avenue Maurice Schumann - Dunkerque (Diurne)': {
+    en: {
+      name: 'Avenue Maurice Schumann Parking - Dunkirk (Daytime)',
+      price: 'Free',
+      stay: 'Daytime parking (overnight not recommended)',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Parking located on Avenue Maurice Schumann in Dunkirk. Suitable for a daytime stop, but overnight motorhome stays are uncertain or prohibited by local regulations.'
+    },
+    es: {
+      name: 'Parking Avenue Maurice Schumann - Dunkerque (Diurno)',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno (pernocta no recomendada)',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Parking situado en la Avenue Maurice Schumann en Dunkerque. Adecuado para una parada de día, pero la pernocta en autocaravana es incierta o no autorizada por la normativa local.'
+    },
+    de: {
+      name: 'Parkplatz Avenue Maurice Schumann - Dünkirchen (Tagsüber)',
+      price: 'Kostenlos',
+      stay: 'Tagesparken (Übernachtung nicht empfohlen)',
+      ground: 'Asphalt / Schotter',
+      description: 'Parkplatz an der Avenue Maurice Schumann in Dünkirchen. Geeignet für einen Tagesstopp, aber Übernachtungen im Wohnmobil sind unsicher oder örtlich nicht erlaubt.'
+    }
+  },
+  'Aire Camping-Car - Grand-Fort-Philippe': {
+    en: {
+      name: 'Motorhome Area - Grand-Fort-Philippe',
+      price: 'Free (Parking)',
+      stay: 'Overnight allowed (72h max)',
+      ground: 'Compacted gravel / Pebbles',
+      description: 'Free motorhome parking area allowed for overnight stays (72h max). No direct services on site. Option to access the services of the municipal campsite right across the street (paid, around €6).'
+    },
+    es: {
+      name: 'Área de Autocaravanas - Grand-Fort-Philippe',
+      price: 'Gratis (Estacionamiento)',
+      stay: 'Pernocta autorizada (72h máx.)',
+      ground: 'Estabilizado / Grava',
+      description: 'Área de estacionamiento para autocaravanas gratuita y autorizada para pernoctar (72h máx.). Sin servicios directos. Posibilidad de usar los servicios del camping municipal justo enfrente (de pago, unos 6 €).'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Grand-Fort-Philippe',
+      price: 'Kostenlos (Parken)',
+      stay: 'Übernachtung erlaubt (max. 72 Std.)',
+      ground: 'Schotter / Kies',
+      description: 'Kostenloser Wohnmobilstellplatz mit erlaubter Übernachtung (max. 72 Std.). Keine direkte Versorgung vor Ort. Nutzung der Serviceleistungen des städtischen Campingplatzes direkt gegenüber möglich (kostenpflichtig, ca. 6 €).'
+    }
+  },
+  'Aparcamiento público - Güéjar Sierra': {
+    en: {
+      name: 'Public Parking - Güéjar Sierra',
+      price: 'Free',
+      stay: 'Overnight allowed / tolerated',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Completely free public parking in Güéjar Sierra, no height barrier. Fully accessible to motorhomes and vans. Ideal for parking, spending the night, visiting the village, or hiking. No services on site.'
+    },
+    es: {
+      name: 'Aparcamiento público - Güéjar Sierra',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada / tolerada',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Parking público totalmente gratuito situado en Güéjar Sierra, sin barrera de altura. Totalmente accesible para autocaravanas y furgonetas. Ideal para aparcar, pasar la noche, visitar el pueblo o salir de ruta. Sin servicios.'
+    },
+    de: {
+      name: 'Öffentlicher Parkplatz - Güéjar Sierra',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt / toleriert',
+      ground: 'Asphalt / Schotter',
+      description: 'Komplett kostenloser öffentlicher Parkplatz in Güéjar Sierra ohne Höhenbeschränkung. Voll zugänglich für Wohnmobile und Vans. Ideal zum Parken, Übernachten, Dorfbesuch oder Wandern. Keine Versorgung vor Ort.'
+    }
+  },
+  'Parking Casa de Campo - Madrid': {
+    en: {
+      name: 'Casa de Campo Parking - Madrid',
+      price: 'Free',
+      stay: 'Daytime parking only (Overnight prohibited)',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Large free parking in Casa de Campo park in Madrid, without height barrier and accessible to motorhomes during the day. Ideal for visiting the surroundings or the park. Warning: overnight stays and camping are strictly prohibited and monitored. No services on site.'
+    },
+    es: {
+      name: 'Parking Casa de Campo - Madrid',
+      price: 'Gratis',
+      stay: 'Solo estacionamiento diurno (Pernocta prohibida)',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Gran parking gratuito en el parque de la Casa de Campo en Madrid, sin barrera de altura y accesible a autocaravanas de día. Ideal para visitar la zona o el parque. Atención: pernocta y acampada estrictamente prohibidas y vigiladas. Sin servicios.'
+    },
+    de: {
+      name: 'Parkplatz Casa de Campo - Madrid',
+      price: 'Kostenlos',
+      stay: 'Nur Tagesparkplatz (Übernachtung verboten)',
+      ground: 'Asphalt / Schotter',
+      description: 'Großer kostenloser Parkplatz im Park Casa de Campo in Madrid, ohne Höhenbeschränkung und tagsüber für Wohnmobile zugänglich. Ideal für Park- oder Stadtbesuche. Achtung: Übernachtung und Camping sind streng verboten und überwacht. Keine Versorgung.'
+    }
+  },
+  'Aire communale - Cariñena': {
+    en: {
+      name: 'Municipal Area - Cariñena',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt',
+      description: 'Free municipal area with level pitches and a full service platform (drinking water and waste disposal). Little shade, but flat and functional spot for a stopover.'
+    },
+    es: {
+      name: 'Área municipal - Cariñena',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto',
+      description: 'Área municipal gratuita con plazas estabilizadas y plataforma de servicios completa (agua potable y vaciados). Poca sombra, pero lugar llano y funcional para hacer etapa.'
+    },
+    de: {
+      name: 'Gemeinde-Stellplatz - Cariñena',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt',
+      description: 'Kostenloser Gemeinde-Stellplatz mit befestigten Plätzen und kompletter Versorgungsstation (Trinkwasser und Entsorgung). Wenig Schatten, aber eben und funktional für einen Zwischenstopp.'
+    }
+  },
+  'Aire de l\'Étang - Chauvigny': {
+    en: {
+      name: 'Pond Area - Chauvigny',
+      price: 'Free',
+      stay: 'Overnight allowed (Noisy - Prohibited on Fridays, market day)',
+      ground: 'Compacted gravel / Grass',
+      description: 'Free municipal area by a pond near the center. Parking prohibited on Fridays due to the market. Pleasant setting by the water, but very noisy night due to heavy truck traffic on the adjacent road.'
+    },
+    es: {
+      name: 'Área del Estanque - Chauvigny',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (Ruidoso - Prohibido los viernes por mercado)',
+      ground: 'Estabilizado / Hierba',
+      description: 'Área municipal gratuita junto a un estanque cerca del centro. Estacionamiento prohibido los viernes por mercado. Entorno agradable con agua, pero noche muy ruidosa por el tráfico intenso de camiones en la carretera adyacente.'
+    },
+    de: {
+      name: 'Stellplatz am Teich - Chauvigny',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (Laut - Freitags wegen Markt verboten)',
+      ground: 'Schotter / Gras',
+      description: 'Kostenloser Gemeinde-Stellplatz an einem Teich nahe dem Zentrum. Parken freitags wegen Markt verboten. Schöne Umgebung am Wasser, aber nachts sehr laut durch starken Lkw-Verkehr auf der angrenzenden Straße.'
+    }
+  },
+  'Aparcamiento Gratuito - Potes': {
+    en: {
+      name: 'Free Parking - Potes',
+      price: 'Free',
+      stay: 'Parking allowed',
+      ground: 'Grass / Compacted gravel (Slight slope)',
+      description: 'Large free parking very convenient for motorhomes, located a 5-minute walk from Potes center and right across from a supermarket. Entrance with a small access ramp. Grass/gravel ground with a slight slope in places, but easy to find a nearly flat spot.'
+    },
+    es: {
+      name: 'Aparcamiento Gratuito - Potes',
+      price: 'Gratis',
+      stay: 'Estacionamiento autorizado',
+      ground: 'Hierba / Estabilizado (Ligera pendiente)',
+      description: 'Gran parking gratuito muy práctico para autocaravanas, a 5 minutos a pie del centro de Potes y justo enfrente de un supermercado. Entrada con pequeña rampa de acceso. Terreno de hierba/estabilizado con ligera pendiente por zonas, fácil encontrar sitio bastante llano.'
+    },
+    de: {
+      name: 'Kostenloser Parkplatz - Potes',
+      price: 'Kostenlos',
+      stay: 'Parken erlaubt',
+      ground: 'Gras / Schotter (Leichtes Gefälle)',
+      description: 'Großer kostenloser Parkplatz, sehr praktisch für Wohnmobile, 5 Gehminuten vom Zentrum von Potes entfernt und direkt gegenüber einem Supermarkt. Einfahrt mit kleiner Rampe. Gras-/Schotterboden mit stellenweise leichtem Gefälle, ebene Plätze leicht zu finden.'
+    }
+  },
+  'Área de Autocaravanas - Mora de Rubielos': {
+    en: {
+      name: 'Motorhome Area - Mora de Rubielos',
+      price: '0 € (Free)',
+      stay: 'Parking allowed',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free municipal motorhome area with water and waste disposal (grey and black water). No electricity.'
+    },
+    es: {
+      name: 'Área de Autocaravanas - Mora de Rubielos',
+      price: '0 € (Gratis)',
+      stay: 'Estacionamiento autorizado',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Área municipal gratuita para autocaravanas con agua y vaciados (aguas grises y negras). Sin electricidad.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Mora de Rubielos',
+      price: '0 € (Kostenlos)',
+      stay: 'Parken erlaubt',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenloser städtischer Wohnmobilstellplatz mit Wasser und Entsorgung (Grau- und Schwarzwasser). Kein Strom.'
+    }
+  },
+  'Parking Stade du Refuge - Uzès': {
+    en: {
+      name: 'Stade du Refuge Parking - Uzès',
+      price: 'Free',
+      stay: 'Parking and overnight allowed',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Large free parking, very accessible and convenient for motorhomes, located near the stadium and a few minutes\' walk from the historic center of Uzès. Overnight tolerated/allowed. No services (water/waste).'
+    },
+    es: {
+      name: 'Parking Stade du Refuge - Uzès',
+      price: 'Gratis',
+      stay: 'Estacionamiento y pernocta autorizados',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Gran parking gratuito muy accesible y práctico para autocaravanas, cerca del estadio y a pocos minutos a pie del centro histórico de Uzès. Pernocta tolerada/autorizada. Sin servicios (agua/vaciado).'
+    },
+    de: {
+      name: 'Parkplatz Stade du Refuge - Uzès',
+      price: 'Kostenlos',
+      stay: 'Parken und Übernachten erlaubt',
+      ground: 'Asphalt / Schotter',
+      description: 'Großer kostenloser Parkplatz, sehr gut zugänglich für Wohnmobile, nahe dem Stadion und wenige Gehminuten von der Altstadt von Uzès. Übernachtung toleriert/erlaubt. Keine Versorgung (Wasser/Entsorgung).'
+    }
+  },
+  'Parking du Dr Jean Forestier - Mèze': {
+    en: {
+      name: 'Dr Jean Forestier Parking - Mèze',
+      price: 'Free',
+      stay: 'Daytime only (Overnight prohibited)',
+      ground: 'Asphalt',
+      description: 'Free public parking without height barrier, ideal for stopping during the day and visiting Mèze center or the port on foot. Overnight parking strictly prohibited for motorhomes.'
+    },
+    es: {
+      name: 'Parking du Dr Jean Forestier - Mèze',
+      price: 'Gratis',
+      stay: 'Solo de día (Pernocta prohibida)',
+      ground: 'Asfalto',
+      description: 'Parking público gratuito sin barrera de altura, ideal para parar de día y visitar el centro de Mèze o el puerto a pie. Estacionamiento nocturno estrictamente prohibido para autocaravanas.'
+    },
+    de: {
+      name: 'Parkplatz Dr Jean Forestier - Mèze',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber (Übernachtung verboten)',
+      ground: 'Asphalt',
+      description: 'Kostenloser öffentlicher Parkplatz ohne Höhenbeschränkung, ideal für einen Tagesstopp zur Besichtigung des Zentrums oder des Hafens von Mèze zu Fuß. Übernachtung für Wohnmobile streng verboten.'
+    }
+  },
+  'Área de autocaravanas - Huesca': {
+    en: {
+      name: 'Motorhome Area - Huesca',
+      price: 'Free',
+      stay: 'Parking and overnight allowed',
+      ground: 'Compacted gravel / Shaded',
+      description: 'Very convenient and well-located free municipal area in Huesca. Close to a Mercadona supermarket and within walking distance of the city center.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Huesca',
+      price: 'Gratis',
+      stay: 'Estacionamiento y pernocta autorizados',
+      ground: 'Estabilizado / Sombreado',
+      description: 'Área municipal gratuita muy práctica y bien situada en Huesca. Cerca de un supermercado Mercadona y del centro a pie.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Huesca',
+      price: 'Kostenlos',
+      stay: 'Parken und Übernachten erlaubt',
+      ground: 'Schotter / Schattig',
+      description: 'Sehr praktischer und gut gelegener kostenloser Gemeinde-Stellplatz in Huesca. Nahe einem Mercadona-Supermarkt und fußläufig zum Stadtzentrum.'
+    }
+  },
+  'Aire de la Voie Verte - Fénery': {
+    en: {
+      name: 'Voie Verte Area - Fénery',
+      price: 'Free',
+      stay: 'Parking and overnight allowed',
+      ground: 'Compacted gravel / Grass',
+      description: 'Quiet and free parking area located along the Voie Verte at the old Fénery train station. Ideal for spending the night and going for walks. Water point and restrooms available on site, no waste disposal terminal.'
+    },
+    es: {
+      name: 'Área de la Vía Verde - Fénery',
+      price: 'Gratis',
+      stay: 'Estacionamiento y pernocta autorizados',
+      ground: 'Estabilizado / Hierba',
+      description: 'Área de estacionamiento tranquila y gratuita junto a la Vía Verde en la antigua estación de Fénery. Ideal para pernoctar y pasear. Punto de agua y aseos disponibles, sin borne de vaciado.'
+    },
+    de: {
+      name: 'Stellplatz an der Voie Verte - Fénery',
+      price: 'Kostenlos',
+      stay: 'Parken und Übernachten erlaubt',
+      ground: 'Schotter / Gras',
+      description: 'Ruhiger und kostenloser Stellplatz entlang der Voie Verte am alten Bahnhof von Fénery. Ideal zum Übernachten und Spazierengehen. Wasserstelle und Toiletten vor Ort, keine Entsorgungsstation.'
+    }
+  },
+  'Área de Autocaravanas - Torquemada': {
+    en: {
+      name: 'Motorhome Area - Torquemada',
+      price: 'Free',
+      stay: 'Parking and overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Free municipal motorhome area in Torquemada, ideal for a stopover and spending a quiet night.'
+    },
+    es: {
+      name: 'Área de Autocaravanas - Torquemada',
+      price: 'Gratis',
+      stay: 'Estacionamiento y pernocta autorizados',
+      ground: 'Estabilizado',
+      description: 'Área de autocaravanas municipal gratuita en Torquemada, ideal para hacer una parada y pasar la noche tranquila.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Torquemada',
+      price: 'Kostenlos',
+      stay: 'Parken und Übernachten erlaubt',
+      ground: 'Schotter',
+      description: 'Kostenloser städtischer Wohnmobilstellplatz in Torquemada, ideal für eine Pause und eine ruhige Übernachtung.'
+    }
+  },
+  'Esplanada del Pantà d\'Elx': {
+    en: {
+      name: 'Esplanada del Pantà d\'Elx',
+      price: 'Free',
+      stay: 'Parking and overnight allowed',
+      ground: 'Dirt / Terraced',
+      description: 'Large terraced dirt parking near the Elche dam lake. Ideal spot in the middle of nature to park, spend a quiet night, and access walking trails.'
+    },
+    es: {
+      name: 'Esplanada del Pantà d\'Elx',
+      price: 'Gratis',
+      stay: 'Estacionamiento y pernocta autorizados',
+      ground: 'Tierra / En bancales',
+      description: 'Gran parking de tierra distribuido en bancales cerca del pantano de Elche. Lugar ideal en plena naturaleza para aparcar, pernoctar tranquilo y acceder a senderos.'
+    },
+    de: {
+      name: 'Esplanada del Pantà d\'Elx',
+      price: 'Kostenlos',
+      stay: 'Parken und Übernachten erlaubt',
+      ground: 'Erde / Terrassiert',
+      description: 'Großer, terrassierter Schotter-/Erdparkplatz nahe dem Stausee von Elche. Idealer Ort mitten in der Natur zum Parken, ruhigen Übernachten und Wandern.'
+    }
+  },
+  'Parking de la Gaudinais': {
+    en: {
+      name: 'La Gaudinais Parking',
+      price: 'Free',
+      stay: 'Overnight tolerated',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free parking at the foot of the ramparts of Guérande. Very convenient for visiting the medieval town; day and night parking generally tolerated despite the lack of services.'
+    },
+    es: {
+      name: 'Parking de la Gaudinais',
+      price: 'Gratis',
+      stay: 'Pernocta tolerada',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Parking gratuito al pie de las murallas de Guérande. Muy práctico para visitar la ciudad medieval; estacionamiento diurno y nocturno generalmente tolerado pese a la falta de servicios.'
+    },
+    de: {
+      name: 'Parkplatz de la Gaudinais',
+      price: 'Kostenlos',
+      stay: 'Übernachtung toleriert',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenloser Parkplatz am Fuße der Stadtmauern von Guérande. Sehr praktisch für den Besuch der mittelalterlichen Stadt; Tag- und Nachtparken meist toleriert trotz fehlender Versorgung.'
+    }
+  },
+  'Aire de services et stationnement - Matha': {
+    en: {
+      name: 'Service and Parking Area - Matha',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Shaded',
+      description: 'Clean, well-located, and well-shaded municipal area. Free parking and overnight stay allowed.'
+    },
+    es: {
+      name: 'Área de servicios y estacionamiento - Matha',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Sombreado',
+      description: 'Área municipal limpia, bien situada y con buena sombra. Estacionamiento gratuito y pernocta autorizada.'
+    },
+    de: {
+      name: 'Ver- und Entsorgungs- sowie Stellplatz - Matha',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Schattig',
+      description: 'Sauberer, gut gelegener und gut beschatteter Gemeinde-Stellplatz. Kostenloses Parken und Übernachten erlaubt.'
+    }
+  },
+  'Aire de camping-car - Val-de-Cognac': {
+    en: {
+      name: 'Motorhome Area - Val-de-Cognac',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt (5 spaces)',
+      description: 'Free municipal area with 5 paved spaces. Free parking and water/waste services. Warning: drinking water is shut off for frost protection from November to mid-April by the town hall. Very basic electricity for emergency use only.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Val-de-Cognac',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto (5 plazas)',
+      description: 'Área municipal gratuita con 5 plazas asfaltadas. Estacionamiento y servicios de agua/vaciado gratuitos. Atención: el agua potable se corta por heladas de noviembre a mediados de abril. Electricidad muy básica solo para emergencias.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Val-de-Cognac',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt (5 Plätze)',
+      description: 'Kostenloser Gemeinde-Stellplatz mit 5 asphaltierten Plätzen. Kostenloses Parken sowie Wasser/Entsorgung. Achtung: Trinkwasser ist von November bis Mitte April aus Frostschutzgründen abgestellt. Sehr einfacher Stromanschluss nur für Notfälle.'
+    }
+  },
+  'Aire de camping-car - Astorga (Plaza de Toros)': {
+    en: {
+      name: 'Motorhome Area - Astorga (Bullring)',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Dirt (near bullring)',
+      description: 'Free municipal area located about a 15-20 min walk from the historic center (Cathedral and Gaudí Palace). About 15 spaces, quiet at night. Free services (waste and water), but note: no electricity, and the tap for toilet cassettes is sometimes out of order.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Astorga (Plaza de Toros)',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Tierra (junto a la plaza de toros)',
+      description: 'Área municipal gratuita situada a unos 15-20 min a pie del centro histórico (Catedral y Palacio de Gaudí). Unas 15 plazas, tranquila de noche. Servicios gratuitos (vaciado y agua), pero atención: sin electricidad y el grifo para casetes WC a veces está fuera de servicio.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Astorga (Stierkampfarena)',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Erde (nahe Stierkampfarena)',
+      description: 'Kostenloser städtischer Stellplatz ca. 15–20 Gehminuten vom historischen Zentrum (Kathedrale und Gaudí-Palast). Etwa 15 Plätze, nachts ruhig. Kostenlose Versorgung (Entsorgung und Wasser), aber Achtung: kein Strom, und der Wasserhahn für Toilettenkassetten ist manchmal außer Betrieb.'
+    }
+  },
+  'Parking Plage de la Paracou': {
+    en: {
+      name: 'Plage de la Paracou Parking',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Parking suitable for large vehicles near Paracou beach. Parking and overnight stay allowed.'
+    },
+    es: {
+      name: 'Parking Playa de la Paracou',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Parking apto para grandes vehículos cerca de la playa de la Paracou. Estacionamiento y pernocta autorizados.'
+    },
+    de: {
+      name: 'Parkplatz Plage de la Paracou',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Parkplatz für große Fahrzeuge nahe dem Strand von Paracou. Parken und Übernachten erlaubt.'
+    }
+  },
+  'Aire de Prinquiau': {
+    en: {
+      name: 'Prinquiau Area',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Prinquiau municipal area. Free parking and overnight stay for motorhomes.'
+    },
+    es: {
+      name: 'Área de Prinquiau',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Área municipal de Prinquiau. Estacionamiento y pernocta gratuitos para autocaravanas.'
+    },
+    de: {
+      name: 'Stellplatz Prinquiau',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Gemeinde-Stellplatz in Prinquiau. Kostenloses Parken und Übernachten für Wohnmobile.'
+    }
+  },
+  'Parking de la Cascade (Zone Camping-Car) - Saint-Gervais-les-Bains': {
+    en: {
+      name: 'Cascade Parking (Motorhome Zone) - Saint-Gervais-les-Bains',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Shared',
+      description: 'Free municipal parking shared with cars, featuring a dedicated area at the back for recreational vehicles. Convenient parking, though maneuvering may need anticipation depending on crowds. No guaranteed services on site.'
+    },
+    es: {
+      name: 'Parking de la Cascade (Zona Autocaravanas) - Saint-Gervais-les-Bains',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Compartido',
+      description: 'Parking municipal gratuito compartido con coches, con una zona dedicada al fondo para autocaravanas. Estacionamiento práctico, aunque conviene prever maniobras según la afluencia. Sin servicios garantizados.'
+    },
+    de: {
+      name: 'Parkplatz de la Cascade (Wohnmobilzone) - Saint-Gervais-les-Bains',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Gemeinsam genutzt',
+      description: 'Kostenloser Gemeinde-Parkplatz, geteilt mit Pkw, mit einem eigenen Bereich hinten für Wohnmobile. Praktisches Parken, Rangieren je nach Auslastung einplanen. Keine garantierten Serviceleistungen vor Ort.'
+    }
+  },
+  'Aire de camping-car - Palencia': {
+    en: {
+      name: 'Motorhome Area - Palencia',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Asphalt',
+      description: 'Very pleasant and quiet municipal area, completely free. Located within walking distance of the city, its cathedral, and the magnificent park with lake and river. Free services available; note no electricity.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Palencia',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Asfalto',
+      description: 'Área municipal muy agradable y tranquila, totalmente gratuita. A poca distancia a pie de la ciudad, su catedral y el magnífico parque con lago y río. Servicios gratuitos disponibles; atención, sin electricidad.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Palencia',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Asphalt',
+      description: 'Sehr angenehmer und ruhiger, komplett kostenloser Gemeinde-Stellplatz. Fußläufig zur Stadt, ihrer Kathedrale und dem herrlichen Park mit See und Fluss. Kostenlose Versorgung vorhanden, Achtung: kein Strom.'
+    }
+  },
+  'Aire de camping-car - Trasmoz': {
+    en: {
+      name: 'Motorhome Area - Trasmoz',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Spacious, quiet, and completely free municipal area located near the village of Trasmoz. Water and waste disposal services available on site with no access barrier.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Trasmoz',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Área municipal amplia, tranquila y totalmente gratuita cerca del pueblo de Trasmoz. Servicios de agua y vaciado disponibles sin barrera de acceso.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Trasmoz',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Geräumiger, ruhiger und komplett kostenloser Gemeinde-Stellplatz nahe dem Dorf Trasmoz. Wasser und Entsorgung vor Ort ohne Zufahrtsschranke verfügbar.'
+    }
+  },
+  'Parque Estacionamento Gratuito Tavira': {
+    en: {
+      name: 'Free Parking - Tavira',
+      price: 'Free',
+      stay: 'Daytime parking',
+      ground: 'Compacted gravel',
+      description: 'Large free public parking in Tavira, ideal for daytime parking and visiting the city. Overnight stay regulated, no services.'
+    },
+    es: {
+      name: 'Parking Gratuito - Tavira',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno',
+      ground: 'Estabilizado',
+      description: 'Gran parking público gratuito en Tavira, ideal para estacionar de día y visitar la ciudad. Pernocta regulada, sin servicios.'
+    },
+    de: {
+      name: 'Kostenloser Parkplatz - Tavira',
+      price: 'Kostenlos',
+      stay: 'Tagesparkplatz',
+      ground: 'Schotter',
+      description: 'Großer kostenloser öffentlicher Parkplatz in Tavira, ideal zum Tagesparken und für einen Stadtbesuch. Übernachtung reglementiert, keine Versorgung.'
+    }
+  },
+  'Parking Gratuit Oulad Teima': {
+    en: {
+      name: 'Free Parking - Oulad Teima',
+      price: 'Free',
+      stay: 'Daytime parking (discreet overnight)',
+      ground: 'Paved / Compacted gravel',
+      description: 'Free public parking located in Oulad Teima. Ideal for a practical stop or daytime parking, no services.'
+    },
+    es: {
+      name: 'Parking Gratuito - Oulad Teima',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno (pernocta discreta)',
+      ground: 'Pavimentado / Estabilizado',
+      description: 'Parking público gratuito situado en Oulad Teima. Ideal para una parada práctica o estacionamiento diurno, sin servicios.'
+    },
+    de: {
+      name: 'Kostenloser Parkplatz - Oulad Teima',
+      price: 'Kostenlos',
+      stay: 'Tagesparkplatz (diskrete Übernachtung)',
+      ground: 'Befestigt / Schotter',
+      description: 'Kostenloser öffentlicher Parkplatz in Oulad Teima. Ideal für einen praktischen Stopp oder Tagesparkplatz, keine Versorgung.'
+    }
+  },
+  'Parking - Atlas Studios': {
+    en: {
+      name: 'Parking - Atlas Studios',
+      price: 'Free',
+      stay: 'Daytime parking only (Studio visit)',
+      ground: 'Asphalt / Compacted ground',
+      description: 'Large parking ideal for parking during the day while visiting the Atlas Studios. Very easy to access and spacious for motorhomes and vans. Avoid overnight (isolated site outside opening hours).'
+    },
+    es: {
+      name: 'Parking - Atlas Studios',
+      price: 'Gratis',
+      stay: 'Solo estacionamiento diurno (Visita a los estudios)',
+      ground: 'Asfalto / Terreno estabilizado',
+      description: 'Gran parking ideal para aparcar de día durante la visita a los Atlas Studios. Muy fácil acceso y espacioso para autocaravanas y furgonetas. Evitar de noche (lugar aislado fuera del horario de apertura).'
+    },
+    de: {
+      name: 'Parkplatz - Atlas Studios',
+      price: 'Kostenlos',
+      stay: 'Nur Tagesparkplatz (Studiobesuch)',
+      ground: 'Asphalt / Befestigter Boden',
+      description: 'Großer Parkplatz, ideal zum Parken tagsüber während des Besuchs der Atlas Studios. Sehr gute Zufahrt und geräumig für Wohnmobile und Vans. Nachts meiden (abgelegener Ort außerhalb der Öffnungszeiten).'
+    }
+  },
+  'Camping Municipal - Ouarzazate': {
+    en: {
+      name: 'Municipal Campsite - Ouarzazate',
+      price: '70-100 MAD / night (~€7-9)',
+      stay: 'Overnight allowed',
+      ground: 'Packed earth / Compacted gravel',
+      description: 'Municipal campsite in Ouarzazate. Marked and shaded pitches with a guardian. Ideal for a comfortable and secure stop in the city. Cash payment only.'
+    },
+    es: {
+      name: 'Camping Municipal - Ouarzazate',
+      price: '70-100 MAD / noche (~7-9 €)',
+      stay: 'Pernocta autorizada',
+      ground: 'Tierra apisonada / Estabilizado',
+      description: 'Camping municipal de Ouarzazate. Parcelas delimitadas y con sombra con guardián. Ideal para una pausa cómoda y segura en la ciudad. Pago solo en efectivo.'
+    },
+    de: {
+      name: 'Gemeinde-Campingplatz - Ouarzazate',
+      price: '70-100 MAD / Nacht (~7-9 €)',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Festgestampfte Erde / Schotter',
+      description: 'Gemeinde-Campingplatz in Ouarzazate. Abgegrenzte und schattige Stellplätze mit Wächter. Ideal für eine komfortable und sichere Pause in der Stadt. Nur Barzahlung.'
+    }
+  },
+  'Parking - Avenue Al Maghreb Al Arabi': {
+    en: {
+      name: 'Parking - Avenue Al Maghreb Al Arabi',
+      price: 'Free or small informal tip (a few dirhams to the guardian)',
+      stay: 'Daytime parking only',
+      ground: 'Asphalt / Urban',
+      description: 'Parking spot located in an urban area, ideal for daytime parking to access local amenities. Possible presence of a guardian for surveillance.'
+    },
+    es: {
+      name: 'Parking - Avenida Al Maghreb Al Arabi',
+      price: 'Gratis o pequeña propina informal (unos dirhams al guardián)',
+      stay: 'Solo estacionamiento diurno',
+      ground: 'Asfalto / Urbano',
+      description: 'Plaza de estacionamiento situada en zona urbana, ideal para aparcar de día y acceder a los servicios locales. Posible presencia de un guardián para la vigilancia.'
+    },
+    de: {
+      name: 'Parkplatz - Avenue Al Maghreb Al Arabi',
+      price: 'Kostenlos oder kleines Trinkgeld (einige Dirham an den Wächter)',
+      stay: 'Nur Tagesparkplatz',
+      ground: 'Asphalt / Städtisch',
+      description: 'Parkplatz in städtischer Umgebung, ideal zum Parken tagsüber für Besorgungen vor Ort. Möglicherweise ist ein Wächter zur Überwachung anwesend.'
+    }
+  },
+  'Parking - Marché & Hôpital': {
+    en: {
+      name: 'Parking - Market & Hospital',
+      price: 'Free or small coin to the guardian',
+      stay: 'Daytime parking only (Shopping / Stopover)',
+      ground: 'Asphalt / Urban',
+      description: 'Large urban parking located near the market and hospital. Accessible to large vehicles (trucks/motorhomes). Ideal for parking while shopping during the day, but not recommended overnight.'
+    },
+    es: {
+      name: 'Parking - Mercado y Hospital',
+      price: 'Gratis o pequeña moneda al guardián',
+      stay: 'Solo estacionamiento diurno (Compras / Parada)',
+      ground: 'Asfalto / Urbano',
+      description: 'Gran parking urbano situado cerca del mercado y el hospital. Accesible para grandes vehículos (camiones/autocaravanas). Ideal para aparcar durante las compras de día, pero desaconsejado para la noche.'
+    },
+    de: {
+      name: 'Parkplatz - Markt & Krankenhaus',
+      price: 'Kostenlos oder kleines Trinkgeld an den Wächter',
+      stay: 'Nur Tagesparkplatz (Einkauf / Stopp)',
+      ground: 'Asphalt / Städtisch',
+      description: 'Großer städtischer Parkplatz nahe Markt und Krankenhaus. Zugänglich für große Fahrzeuge (Lkw/Wohnmobile). Ideal zum Parken während des Einkaufs tagsüber, nachts nicht empfohlen.'
+    }
+  },
+  'Área de Autocaravanas - Puebla de Sanabria': {
+    en: {
+      name: 'Motorhome Area - Puebla de Sanabria',
+      price: 'To be checked',
+      stay: 'Parking (Town visit)',
+      ground: 'Asphalt / Flat',
+      description: 'Many spaces available. No services on site, but very pleasant and ideally located for visiting the town.'
+    },
+    es: {
+      name: 'Área de Autocaravanas - Puebla de Sanabria',
+      price: 'Por verificar',
+      stay: 'Estacionamiento (Visita a la ciudad)',
+      ground: 'Asfalto / Llano',
+      description: 'Muchas plazas disponibles. Sin servicios en el lugar, pero muy agradable e idealmente situada para visitar la ciudad.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Puebla de Sanabria',
+      price: 'Zu prüfen',
+      stay: 'Parken (Stadtbesuch)',
+      ground: 'Asphalt / Eben',
+      description: 'Viele Plätze verfügbar. Keine Versorgung vor Ort, aber sehr angenehm und ideal gelegen für einen Stadtbesuch.'
+    }
+  },
+  'Área Autocaravanas - Olite': {
+    en: {
+      name: 'Motorhome Area - Olite',
+      price: 'Free',
+      stay: 'Overnight allowed (48h max)',
+      ground: 'Asphalt / Flat',
+      description: 'Very spacious and well-maintained municipal area, easy access for all sizes. Quiet location, ideal for visiting the Castle and historic center of Olite on foot.'
+    },
+    es: {
+      name: 'Área Autocaravanas - Olite',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (48h máx.)',
+      ground: 'Asfalto / Llano',
+      description: 'Área municipal muy amplia y bien acondicionada, fácil acceso para todo tamaño. Lugar tranquilo, ideal para visitar el Castillo y el centro histórico de Olite a pie.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Olite',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (max. 48 Std.)',
+      ground: 'Asphalt / Eben',
+      description: 'Sehr geräumiger und gut angelegter Gemeinde-Stellplatz, einfache Zufahrt für alle Größen. Ruhige Lage, ideal um das Schloss und die Altstadt von Olite zu Fuß zu besuchen.'
+    }
+  },
+  'Ancien quai de Pomarão - Mértola': {
+    en: {
+      name: 'Old Quay of Pomarão - Mértola',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Old quay',
+      description: 'Spacious and open spot on an old ship repair quay. Easy access. Very weak mobile/internet signal on site. Basic waste disposal possible, but no drinking water available.'
+    },
+    es: {
+      name: 'Antiguo muelle de Pomarão - Mértola',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Antiguo muelle',
+      description: 'Lugar amplio y abierto en un antiguo muelle de reparación naval. Fácil acceso. Cobertura móvil / internet muy débil. Vaciado básico posible pero sin agua potable.'
+    },
+    de: {
+      name: 'Alter Kai von Pomarão - Mértola',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Alter Kai',
+      description: 'Geräumiger und offener Platz an einem alten Schiffsreparaturkai. Einfache Zufahrt. Sehr schwaches Mobilfunk-/Internetsignal vor Ort. Einfache Entsorgung möglich, aber kein Trinkwasser.'
+    }
+  },
+  'Aire de camping-car - Alcoutim': {
+    en: {
+      name: 'Motorhome Area - Alcoutim',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Paved',
+      description: 'Completely free and very well-equipped municipal area offering a magnificent view of the Guadiana river and the Spanish castle of Sanlúcar opposite. Full services included (water, waste disposal, and electricity).'
+    },
+    es: {
+      name: 'Área de autocaravanas - Alcoutim',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Acondicionado',
+      description: 'Área municipal totalmente gratuita y muy bien acondicionada, con magníficas vistas al río Guadiana y al castillo español de Sanlúcar enfrente. Servicios completos incluidos (agua, vaciado y electricidad).'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Alcoutim',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Befestigt',
+      description: 'Komplett kostenloser und sehr gut ausgestatteter Gemeinde-Stellplatz mit herrlichem Blick auf den Fluss Guadiana und die spanische Burg Sanlúcar gegenüber. Volle Versorgung inklusive (Wasser, Entsorgung und Strom).'
+    }
+  },
+  'Parking - Belmonte': {
+    en: {
+      name: 'Parking - Belmonte',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Convenient and well-positioned parking spot in Belmonte. No services available on site (no water, electricity, or waste disposal).'
+    },
+    es: {
+      name: 'Parking - Belmonte',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Lugar de estacionamiento práctico y bien situado en Belmonte. Sin servicios disponibles (ni agua, ni electricidad, ni vaciado).'
+    },
+    de: {
+      name: 'Parkplatz - Belmonte',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Praktischer und gut gelegener Parkplatz in Belmonte. Keine Versorgung vor Ort (kein Wasser, Strom oder Entsorgung).'
+    }
+  },
+  'Área de Autocaravanas - Vallbona de les Monges': {
+    en: {
+      name: 'Motorhome Area - Vallbona de les Monges',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Flat',
+      description: 'Large flat and quiet space reserved for motorhomes and buses. Water and waste disposal services (grey and black water) fully operational.'
+    },
+    es: {
+      name: 'Área de Autocaravanas - Vallbona de les Monges',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Llano',
+      description: 'Amplio espacio llano y tranquilo reservado para autocaravanas y autobuses. Servicios de agua y vaciado (aguas grises y negras) totalmente operativos.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Vallbona de les Monges',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Eben',
+      description: 'Großer ebener und ruhiger Platz, reserviert für Wohnmobile und Busse. Wasser und Entsorgung (Grau- und Schwarzwasser) voll funktionsfähig.'
+    }
+  },
+  'Parking Almuñécar - Calle de los Cipreses': {
+    en: {
+      name: 'Almuñécar Parking - Calle de los Cipreses',
+      price: 'Free',
+      stay: 'Overnight tolerated',
+      ground: 'Asphalt / Flat',
+      description: 'Flat public parking, accessible and regularly used by motorhomes. Quiet location day and night. No waste disposal or water services on site.'
+    },
+    es: {
+      name: 'Parking Almuñécar - Calle de los Cipreses',
+      price: 'Gratis',
+      stay: 'Pernocta tolerada',
+      ground: 'Asfalto / Llano',
+      description: 'Parking público llano, accesible y utilizado habitualmente por autocaravanas. Lugar tranquilo de día y de noche. Sin servicios de vaciado ni agua.'
+    },
+    de: {
+      name: 'Parkplatz Almuñécar - Calle de los Cipreses',
+      price: 'Kostenlos',
+      stay: 'Übernachtung toleriert',
+      ground: 'Asphalt / Eben',
+      description: 'Ebener öffentlicher Parkplatz, gut zugänglich und regelmäßig von Wohnmobilen genutzt. Tag und Nacht ruhig. Keine Entsorgung oder Wasser vor Ort.'
+    }
+  },
+  'Aire de camping-car - Mehun-sur-Yèvre': {
+    en: {
+      name: 'Motorhome Area - Mehun-sur-Yèvre',
+      price: 'Free / Municipal',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Pleasant parking area located along the Berry canal. GPS point set on the open access of Quai du Canal. Waste disposal possible on site, no drinking water.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Mehun-sur-Yèvre',
+      price: 'Gratis / Municipal',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Agradable área de estacionamiento situada junto al canal de Berry. Punto GPS fijado en el acceso despejado del Quai du Canal. Vaciado posible en el lugar, sin agua potable.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Mehun-sur-Yèvre',
+      price: 'Kostenlos / Gemeinde',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Angenehmer Stellplatz entlang des Berry-Kanals. GPS-Punkt auf der freien Zufahrt des Quai du Canal. Entsorgung vor Ort möglich, kein Trinkwasser.'
+    }
+  },
+  'Parking du Belvédère - Apremont-sur-Allier': {
+    en: {
+      name: 'Belvédère Parking - Apremont-sur-Allier',
+      price: 'Free',
+      stay: 'Overnight tolerated',
+      ground: 'Compacted gravel / Slightly sloping',
+      description: 'Public parking without height barrier, very popular with motorhomes visiting one of the most beautiful villages in France. No services on site, quiet and green setting.'
+    },
+    es: {
+      name: 'Parking del Belvédère - Apremont-sur-Allier',
+      price: 'Gratis',
+      stay: 'Pernocta tolerada',
+      ground: 'Estabilizado / Ligera pendiente',
+      description: 'Parking público sin barrera de altura, muy frecuentado por autocaravanas para visitar uno de los pueblos más bonitos de Francia. Sin servicios, entorno tranquilo y verde.'
+    },
+    de: {
+      name: 'Parkplatz Belvédère - Apremont-sur-Allier',
+      price: 'Kostenlos',
+      stay: 'Übernachtung toleriert',
+      ground: 'Schotter / Leichtes Gefälle',
+      description: 'Öffentlicher Parkplatz ohne Höhenbeschränkung, sehr beliebt bei Wohnmobilen für den Besuch eines der schönsten Dörfer Frankreichs. Keine Versorgung, ruhige und grüne Umgebung.'
+    }
+  },
+  'Aire de camping-car - Marmagne': {
+    en: {
+      name: 'Motorhome Area - Marmagne',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Quiet municipal parking area. Free drinking water and waste disposal (grey water / cassettes). Electricity cut off due to misuse.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Marmagne',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Área municipal de estacionamiento tranquila. Servicios de agua potable y vaciado (aguas grises / casetes) gratuitos. Electricidad cortada por abusos.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Marmagne',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Schotter',
+      description: 'Ruhiger Gemeinde-Stellplatz. Trinkwasser und Entsorgung (Grauwasser / Kassetten) kostenlos. Strom wegen Missbrauchs abgestellt.'
+    }
+  },
+  'Parking - Étang de Sault / Montluçon': {
+    en: {
+      name: 'Parking - Étang de Sault / Montluçon',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Paved',
+      description: 'Spotless space located near the pond and municipal facilities. No services on site, parking only.'
+    },
+    es: {
+      name: 'Parking - Étang de Sault / Montluçon',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Acondicionado',
+      description: 'Espacio impecable situado cerca del estanque y de las instalaciones municipales. Sin servicios en el lugar, solo estacionamiento.'
+    },
+    de: {
+      name: 'Parkplatz - Étang de Sault / Montluçon',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Befestigt',
+      description: 'Tadelloser Platz nahe dem Teich und den Gemeindeeinrichtungen. Keine Versorgung vor Ort, reiner Parkplatz.'
+    }
+  },
+  'Aire de camping-car - Châteauroux (Av. Bernardet)': {
+    en: {
+      name: 'Motorhome Area - Châteauroux (Av. Bernardet)',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Convenient and free parking with waste bins available. Close to green spaces and ideal for reaching the banks of the Indre, Cordeliers Park, or Château Raoul.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Châteauroux (Av. Bernardet)',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Estacionamiento práctico y gratuito con contenedores de basura. Cerca de zonas verdes e ideal para llegar a las orillas del Indre, el parque des Cordeliers o el castillo Raoul.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Châteauroux (Av. Bernardet)',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Praktischer und kostenloser Stellplatz mit Müllcontainern. Nahe Grünflächen und ideal für den Zugang zu den Ufern der Indre, dem Cordeliers-Park oder dem Château Raoul.'
+    }
+  },
+  'Aire des Monts de Guéret - Saint-Sulpice-le-Guérétois': {
+    en: {
+      name: 'Monts de Guéret Area - Saint-Sulpice-le-Guérétois',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Shaded',
+      description: 'Very large and quiet green space. Services on site. Note: the children\'s playgrounds are currently closed by municipal decree.'
+    },
+    es: {
+      name: 'Área des Monts de Guéret - Saint-Sulpice-le-Guérétois',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Sombreado',
+      description: 'Gran espacio verde muy amplio y tranquilo. Servicios en el lugar. Nota: los parques infantiles están actualmente cerrados por ordenanza municipal.'
+    },
+    de: {
+      name: 'Stellplatz Monts de Guéret - Saint-Sulpice-le-Guérétois',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Schattig',
+      description: 'Sehr weitläufige und ruhige Grünfläche. Versorgung vor Ort. Hinweis: Die Kinderspielplätze sind derzeit per Gemeindeverordnung geschlossen.'
+    }
+  },
+  'Aire de camping-car - Vierzon (Rue de la Piscine)': {
+    en: {
+      name: 'Motorhome Area - Vierzon (Rue de la Piscine)',
+      price: 'Free (Parking)',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Shaded',
+      description: 'Quiet area by the water with a small makeshift beach nearby. A 5-minute walk from the town center. Recommended access via Rue de la Piscine. Paid water: €2 per 100 L.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Vierzon (Rue de la Piscine)',
+      price: 'Gratis (Estacionamiento)',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Sombreado',
+      description: 'Área tranquila junto al agua con una pequeña playa cercana. A 5 minutos a pie del centro. Acceso recomendado por Rue de la Piscine. Agua de pago: 2 € los 100 L.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Vierzon (Rue de la Piscine)',
+      price: 'Kostenlos (Parken)',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Schattig',
+      description: 'Ruhiger Platz am Wasser mit kleinem Naturstrand in der Nähe. 5 Gehminuten vom Zentrum entfernt. Empfohlene Zufahrt über die Rue de la Piscine. Wasser kostenpflichtig: 2 € pro 100 L.'
+    }
+  },
+  'Aire de camping-car - Aubusson (Rue des Fusillés)': {
+    en: {
+      name: 'Motorhome Area - Aubusson (Rue des Fusillés)',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Slight slope',
+      description: 'Large free parking a 5-minute walk from the historic center and the Cité de la Tapisserie. Free water, waste disposal, and electricity provided by the municipality.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Aubusson (Rue des Fusillés)',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Ligera pendiente',
+      description: 'Gran parking gratuito a 5 minutos a pie del centro histórico y la Cité de la Tapisserie. Servicios de agua, vaciado y electricidad gratuitos ofrecidos por el municipio.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Aubusson (Rue des Fusillés)',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Leichtes Gefälle',
+      description: 'Großer kostenloser Parkplatz 5 Gehminuten von der Altstadt und der Cité de la Tapisserie entfernt. Kostenloses Wasser, Entsorgung und Strom von der Gemeinde bereitgestellt.'
+    }
+  },
+  'Aire de camping-car - Romorantin-Lanthenay / Marmagne': {
+    en: {
+      name: 'Motorhome Area - Romorantin-Lanthenay / Marmagne',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Paved',
+      description: 'Free paved parking at the exit of the complex. Spacious pitches and overnight stay tolerated/allowed. Service area available.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Romorantin-Lanthenay / Marmagne',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Acondicionado',
+      description: 'Parking acondicionado y gratuito a la salida del complejo. Plazas amplias y pernocta tolerada/autorizada. Área de servicios disponible.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Romorantin-Lanthenay / Marmagne',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Befestigt',
+      description: 'Kostenloser befestigter Parkplatz am Ausgang des Komplexes. Geräumige Plätze und Übernachtung toleriert/erlaubt. Versorgungsstation vorhanden.'
+    }
+  },
+  'Aire de camping-car - Saint-Georges-sur-Arnon (Les Soudis)': {
+    en: {
+      name: 'Motorhome Area - Saint-Georges-sur-Arnon (Les Soudis)',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Grass / Compacted gravel',
+      description: 'Quiet area located by the lake with a children\'s playground. Grey water disposal only, no drinking water or electricity.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Saint-Georges-sur-Arnon (Les Soudis)',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Hierba / Estabilizado',
+      description: 'Área tranquila situada junto al lago con parque infantil. Vaciado solo de aguas grises, sin agua potable ni electricidad.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Saint-Georges-sur-Arnon (Les Soudis)',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Gras / Schotter',
+      description: 'Ruhiger Platz am See mit Kinderspielplatz. Nur Grauwasserentsorgung, kein Trinkwasser und kein Strom.'
+    }
+  },
+  'Aire de camping-car - Argenton-sur-Creuse': {
+    en: {
+      name: 'Motorhome Area - Argenton-sur-Creuse',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Large space',
+      description: 'Large free parking area reserved for motorhomes, quiet, located right next to the banks of the Creuse and the town center.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Argenton-sur-Creuse',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Gran espacio',
+      description: 'Gran espacio de estacionamiento gratuito reservado para autocaravanas, tranquilo, situado muy cerca de las orillas del Creuse y del centro.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Argenton-sur-Creuse',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Großer Platz',
+      description: 'Großer kostenloser Stellplatz für Wohnmobile, ruhig gelegen direkt in der Nähe der Creuse-Ufer und des Stadtzentrums.'
+    }
+  },
+  'Aire de camping-car - Cosne-Cours-sur-Loire': {
+    en: {
+      name: 'Motorhome Area - Cosne-Cours-sur-Loire',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Tree-lined',
+      description: 'Large paved and tree-lined parking right on the banks of the Loire. Fairly quiet spot for a night, waste bins available. No water or waste disposal services.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Cosne-Cours-sur-Loire',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Arbolado',
+      description: 'Gran parking asfaltado y arbolado situado justo a orillas del Loira. Lugar bastante tranquilo para pasar una noche, papeleras disponibles. Sin servicios de agua ni vaciado.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Cosne-Cours-sur-Loire',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Baumbestand',
+      description: 'Großer asphaltierter Parkplatz mit Bäumen direkt am Ufer der Loire. Ziemlich ruhiger Ort für eine Nacht, Mülleimer vorhanden. Keine Wasser- oder Entsorgungsstation.'
+    }
+  },
+  'Aire de camping-car - Nancray': {
+    en: {
+      name: 'Motorhome Area - Nancray',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Magnificent quiet welcome area, available for free near the Musée des Maisons Comtoises. Free grey water and cassette disposal. Drinking water available via tokens sold at the museum.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Nancray',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Magnífica área de acogida tranquila y gratuita cerca del Musée des Maisons Comtoises. Vaciado gratuito de aguas grises y casetes. Agua potable mediante fichas en venta en el museo.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Nancray',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Wunderschöner ruhiger Stellplatz, kostenlos nahe dem Musée des Maisons Comtoises. Kostenlose Grauwasser- und Kassettenentsorgung. Trinkwasser gegen Jetons im Museum erhältlich.'
+    }
+  },
+  'Aire de camping-car - Gray': {
+    en: {
+      name: 'Motorhome Area - Gray',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Free parking area located along the Saône, accessible via Rue de la Plage. Grey water disposal available, water availability not guaranteed.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Gray',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Área de estacionamiento gratuita situada junto al Saona, accesible por Rue de la Plage. Vaciado de aguas grises disponible, agua no garantizada.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Gray',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Kostenloser Stellplatz entlang der Saône, erreichbar über die Rue de la Plage. Grauwasserentsorgung verfügbar, Wasser nicht garantiert.'
+    }
+  },
+  'Aire de camping-car - Villers-Cotterêts': {
+    en: {
+      name: 'Motorhome Area - Villers-Cotterêts',
+      price: 'Free',
+      stay: 'Overnight allowed (72h max)',
+      ground: 'Compacted gravel / Shaded',
+      description: 'Free, quiet, and shaded municipal area with picnic tables, located along Rue Alfred Juneaux, to the left of the municipal swimming pool and near the Cité internationale de la langue française. Free waste water disposal on site. The service terminal (paid drinking water at €3) is about 100 m away, on the other side of the pool.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Villers-Cotterêts',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (72h máx.)',
+      ground: 'Estabilizado / Sombreado',
+      description: 'Área municipal gratuita, tranquila y sombreada con mesas de pícnic, situada en Rue Alfred Juneaux, a la izquierda de la piscina municipal y cerca de la Cité internationale de la langue française. Vaciado de aguas residuales gratuito. El borne de servicios (agua potable de pago a 3 €) está a unos 100 m, al otro lado de la piscina.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Villers-Cotterêts',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (max. 72 Std.)',
+      ground: 'Schotter / Schattig',
+      description: 'Kostenloser, ruhiger und schattiger Gemeinde-Stellplatz mit Picknicktischen entlang der Rue Alfred Juneaux, links vom Schwimmbad und nahe der Cité internationale de la langue française. Kostenlose Abwasserentsorgung vor Ort. Die Versorgungssäule (Trinkwasser kostenpflichtig 3 €) liegt ca. 100 m entfernt auf der anderen Seite des Schwimmbads.'
+    }
+  },
+  'Aire de camping-car - Saint-Georges-du-Rosay': {
+    en: {
+      name: 'Motorhome Area - Saint-Georges-du-Rosay',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Very quiet municipal area by a small pond, accommodating around 5 motorhomes. Pitches with picnic tables and petanque court. Full free services on site.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Saint-Georges-du-Rosay',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Área municipal muy tranquila junto a un pequeño estanque, con capacidad para unos 5 autocaravanas. Plazas con mesas de pícnic y pista de petanca. Servicios completos y gratuitos.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Saint-Georges-du-Rosay',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Sehr ruhiger Gemeinde-Stellplatz an einem kleinen Teich für ca. 5 Wohnmobile. Plätze mit Picknicktischen und Bouleplatz. Komplette kostenlose Versorgung vor Ort.'
+    }
+  },
+  'Aire de camping-car - Bergues': {
+    en: {
+      name: 'Motorhome Area - Bergues',
+      price: 'Free',
+      stay: 'Overnight allowed (48h max)',
+      ground: 'Compacted gravel',
+      description: 'Free municipal parking area located along Chemin des Fortifications, offering around thirty spaces in a green and quiet setting near the ramparts of Bergues.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Bergues',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (48h máx.)',
+      ground: 'Estabilizado',
+      description: 'Área municipal gratuita situada junto al Chemin des Fortifications, con unas treinta plazas en un entorno verde y tranquilo cerca de las murallas de Bergues.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Bergues',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (max. 48 Std.)',
+      ground: 'Schotter',
+      description: 'Kostenloser Gemeinde-Stellplatz entlang des Chemin des Fortifications mit rund dreißig Plätzen in grüner und ruhiger Umgebung nahe den Stadtmauern von Bergues.'
+    }
+  },
+  'Parking du Lac - Echternach': {
+    en: {
+      name: 'Lake Parking - Echternach',
+      price: 'Free',
+      stay: 'Daytime only (Overnight prohibited)',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Large, very accessible parking without height barrier, ideally located to enjoy Lake Echternach (walks, bike paths, leisure). Daytime parking allowed, but overnight stay strictly prohibited.'
+    },
+    es: {
+      name: 'Parking del Lago - Echternach',
+      price: 'Gratis',
+      stay: 'Solo de día (Pernocta prohibida)',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Gran parking muy accesible, sin barrera de altura, idealmente situado para disfrutar del lago de Echternach (paseos, carriles bici, ocio). Estacionamiento diurno autorizado, pernocta estrictamente prohibida.'
+    },
+    de: {
+      name: 'Parkplatz am See - Echternach',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber (Übernachtung verboten)',
+      ground: 'Asphalt / Schotter',
+      description: 'Großer, sehr gut zugänglicher Parkplatz ohne Höhenbeschränkung, ideal gelegen für den Echternacher See (Spaziergänge, Radwege, Freizeit). Tagparken erlaubt, Übernachtung streng verboten.'
+    }
+  },
+  'Parking Télécabine Pila - Aoste': {
+    en: {
+      name: 'Pila Cable Car Parking - Aosta',
+      price: 'Free',
+      stay: 'Overnight allowed (strict parking)',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Large free parking located at the departure of the Pila cable car, without height barrier and perfectly suited for motorhomes. Ideal for spending a quiet night and visiting Aosta (city center accessible on foot). Strict parking (no camping setup).'
+    },
+    es: {
+      name: 'Parking Telecabina Pila - Aosta',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (estacionamiento estricto)',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Gran parking gratuito en la salida del telecabina de Pila, sin barrera de altura y perfectamente adaptado a autocaravanas. Ideal para pasar una noche tranquila y visitar Aosta (centro accesible a pie). Estacionamiento estricto (sin acampada).'
+    },
+    de: {
+      name: 'Parkplatz Seilbahn Pila - Aosta',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (reines Parken)',
+      ground: 'Asphalt / Schotter',
+      description: 'Großer kostenloser Parkplatz an der Talstation der Pila-Seilbahn, ohne Höhenbeschränkung und perfekt für Wohnmobile geeignet. Ideal für eine ruhige Nacht und den Besuch von Aosta (Zentrum zu Fuß erreichbar). Reines Parken (kein Campingverhalten).'
+    }
+  },
+  'Parking municipal - Acquasparta': {
+    en: {
+      name: 'Municipal Parking - Acquasparta',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Large, quiet, and free municipal parking, ideal for an overnight stop. Service area (water and waste disposal) accessible right next to it on the same site.'
+    },
+    es: {
+      name: 'Parking municipal - Acquasparta',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Gran parking municipal tranquilo y gratuito, ideal para una parada nocturna. Zona de servicios (agua y vaciado) accesible muy cerca en el mismo sitio.'
+    },
+    de: {
+      name: 'Gemeinde-Parkplatz - Acquasparta',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Großer, ruhiger und kostenloser Gemeinde-Parkplatz, ideal für einen Übernachtungsstopp. Versorgungsbereich (Wasser und Entsorgung) direkt nebenan auf demselben Gelände.'
+    }
+  },
+  'Moulin à huile - Castel Ritaldi (Producteur)': {
+    en: {
+      name: 'Oil Mill - Castel Ritaldi (Producer)',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Grass / Compacted gravel',
+      description: 'Superb welcome at the oil mill. Very friendly owners, bucolic setting with free-range chickens. Free parking and services at the olive oil producer\'s.'
+    },
+    es: {
+      name: 'Almazara - Castel Ritaldi (Productor)',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Hierba / Estabilizado',
+      description: 'Magnífica acogida en la almazara. Propietarios muy amables, entorno bucólico con gallinas en libertad. Estacionamiento y servicios gratuitos en el productor de aceite de oliva.'
+    },
+    de: {
+      name: 'Ölmühle - Castel Ritaldi (Erzeuger)',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Gras / Schotter',
+      description: 'Wunderbarer Empfang in der Ölmühle. Sehr freundliche Besitzer, idyllische Umgebung mit freilaufenden Hühnern. Kostenloses Parken und Versorgung beim Olivenölerzeuger.'
+    }
+  },
+  'Moulin à huile - Castel Ritaldi (Stationnement)': {
+    en: {
+      name: 'Oil Mill - Castel Ritaldi (Parking)',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Grass / Compacted gravel',
+      description: 'Free parking at an olive oil producer\'s. Very quiet spot, overnight allowed with access to water and waste disposal services.'
+    },
+    es: {
+      name: 'Almazara - Castel Ritaldi (Estacionamiento)',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Hierba / Estabilizado',
+      description: 'Estacionamiento gratuito en un productor de aceite de oliva. Lugar muy tranquilo, pernocta autorizada con acceso a servicios de agua y vaciado.'
+    },
+    de: {
+      name: 'Ölmühle - Castel Ritaldi (Parken)',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Gras / Schotter',
+      description: 'Kostenloses Parken bei einem Olivenölerzeuger. Sehr ruhiger Ort, Übernachtung erlaubt mit Zugang zu Wasser und Entsorgung.'
+    }
+  },
+  'Aire municipale - Fivizzano': {
+    en: {
+      name: 'Municipal Area - Fivizzano',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Recent municipal area, very clean and secured by a barrier (press the green button to open). 220V electricity offered by the town hall. Close to the historic center and shops.'
+    },
+    es: {
+      name: 'Área municipal - Fivizzano',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Área municipal reciente, muy limpia y asegurada con barrera (pulsar el botón verde para abrir). Electricidad 220V ofrecida por el ayuntamiento. Cerca del centro histórico y comercios.'
+    },
+    de: {
+      name: 'Gemeinde-Stellplatz - Fivizzano',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Schotter',
+      description: 'Neuer Gemeinde-Stellplatz, sehr sauber und durch eine Schranke gesichert (grünen Knopf zum Öffnen drücken). 220V-Strom von der Gemeinde gestellt. Nahe Altstadt und Geschäften.'
+    }
+  },
+  'Aire municipale - Collodi': {
+    en: {
+      name: 'Municipal Area - Collodi',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Gravel',
+      description: 'Ideal area to visit Collodi and Pinocchio Park. Free parking, water, and waste disposal. Electricity available as a paid option (€5). Pitches along the road or on the large gravel parking lot at the back.'
+    },
+    es: {
+      name: 'Área municipal - Collodi',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Grava',
+      description: 'Área ideal para visitar Collodi y el Parque de Pinocho. Estacionamiento, agua y vaciado gratuitos. Electricidad disponible como opción de pago (5 €). Plazas junto a la carretera o en el gran parking de grava detrás.'
+    },
+    de: {
+      name: 'Gemeinde-Stellplatz - Collodi',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Kies',
+      description: 'Idealer Platz für den Besuch von Collodi und dem Pinocchio-Park. Kostenloses Parken, Wasser und Entsorgung. Strom optional kostenpflichtig (5 €). Plätze entlang der Straße oder auf dem großen Kiesparkplatz hinten.'
+    }
+  },
+  'Parking municipal - Borgomanero': {
+    en: {
+      name: 'Municipal Parking - Borgomanero',
+      price: 'Free',
+      stay: 'Overnight allowed (48h max)',
+      ground: 'Asphalt',
+      description: 'Free parking near the stadium (entrance via Via G. Matteotti). 10-minute walk from the city center. Drinking water and waste disposal available on site, paid (€3).'
+    },
+    es: {
+      name: 'Parking municipal - Borgomanero',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (48h máx.)',
+      ground: 'Asfalto',
+      description: 'Estacionamiento gratuito cerca del estadio (entrada por Via G. Matteotti). A 10 minutos a pie del centro. Agua potable y vaciado disponibles en el lugar pero de pago (3 €).'
+    },
+    de: {
+      name: 'Gemeinde-Parkplatz - Borgomanero',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (max. 48 Std.)',
+      ground: 'Asphalt',
+      description: 'Kostenloser Parkplatz nahe dem Stadion (Zufahrt über Via G. Matteotti). 10 Gehminuten vom Zentrum. Trinkwasser und Entsorgung vor Ort kostenpflichtig (3 €).'
+    }
+  },
+  'Parking de halte - Lisciano Niccone': {
+    en: {
+      name: 'Stopover Parking - Lisciano Niccone',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Dirt',
+      description: 'Small green and quiet stopover parking, ideal for a break or a night. No services on site.'
+    },
+    es: {
+      name: 'Parking de parada - Lisciano Niccone',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Tierra',
+      description: 'Pequeño parking de parada verde y tranquilo, ideal para una pausa o una noche. Sin servicios en el lugar.'
+    },
+    de: {
+      name: 'Rastparkplatz - Lisciano Niccone',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Erde',
+      description: 'Kleiner grüner und ruhiger Rastparkplatz, ideal für eine Pause oder eine Nacht. Keine Versorgung vor Ort.'
+    }
+  },
+  'Parking de liaison - Mantoue': {
+    en: {
+      name: 'Shuttle Parking - Mantua',
+      price: 'Free',
+      stay: 'Daytime parking / Stopover',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Excellent free parking to visit Mantua. Connected to the center by a superb pedestrian and cycle path lit at night (15-20 min walk) or via a free shuttle nearby. No services on site.'
+    },
+    es: {
+      name: 'Parking de enlace - Mantua',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno / Parada',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Excelente parking gratuito para visitar Mantua. Conectado al centro por una magnífica senda peatonal y carril bici iluminado de noche (15-20 min a pie) o mediante un autobús lanzadera gratuito cercano. Sin servicios.'
+    },
+    de: {
+      name: 'Zubringer-Parkplatz - Mantua',
+      price: 'Kostenlos',
+      stay: 'Tagesparken / Stopp',
+      ground: 'Asphalt / Schotter',
+      description: 'Hervorragender kostenloser Parkplatz für den Besuch von Mantua. Verbunden mit dem Zentrum durch einen tollen, nachts beleuchteten Fuß- und Radweg (15–20 Gehminuten) oder per kostenlosem Shuttle in der Nähe. Keine Versorgung.'
+    }
+  },
+  'Aire de stationnement - Viareggio / Darsena': {
+    en: {
+      name: 'Parking Area - Viareggio / Darsena',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Free parking area with a section reserved for motorhomes at the back (quiet zone). Close to the sea (about a 10-minute walk). No services on site.'
+    },
+    es: {
+      name: 'Área de estacionamiento - Viareggio / Darsena',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Área de estacionamiento gratuita con una sección reservada para autocaravanas al fondo (zona tranquila). Cerca del mar (unos 10 minutos a pie). Sin servicios.'
+    },
+    de: {
+      name: 'Stellplatz - Viareggio / Darsena',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Kostenloser Parkplatz mit einem für Wohnmobile reservierten Bereich hinten (ruhige Zone). Nahe am Meer (ca. 10 Gehminuten). Keine Versorgung vor Ort.'
+    }
+  },
+  'Parking bord de mer - Marina di Pisa': {
+    en: {
+      name: 'Seaside Parking - Marina di Pisa',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Gravel',
+      description: 'Parking ideally located a stone\'s throw from the beach. Free central zone (arrive early on weekends before 9am). Warning, outer perimeter spaces are paid at €6/day. No services on site.'
+    },
+    es: {
+      name: 'Parking junto al mar - Marina di Pisa',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Grava',
+      description: 'Parking idealmente situado a un paso de la playa. Zona central gratuita (llegar temprano los fines de semana antes de las 9h). Atención, las plazas en la periferia exterior son de pago a 6 €/día. Sin servicios.'
+    },
+    de: {
+      name: 'Parkplatz am Meer - Marina di Pisa',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Kies',
+      description: 'Parkplatz ideal nur wenige Schritte vom Strand entfernt. Kostenlose Mittelzone (am Wochenende früh vor 9 Uhr ankommen). Achtung: Außenplätze kosten 6 €/Tag. Keine Versorgung.'
+    }
+  },
+  'Parking - Lucques': {
+    en: {
+      name: 'Parking - Lucca',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Large free parking located a stone\'s throw from the historic center of Lucca. Wide spaces suitable for motorhomes. No services on site.'
+    },
+    es: {
+      name: 'Parking - Lucca',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Gran parking gratuito situado a un paso del centro histórico de Lucca. Plazas amplias adaptadas a autocaravanas. Sin servicios.'
+    },
+    de: {
+      name: 'Parkplatz - Lucca',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Schotter',
+      description: 'Großer kostenloser Parkplatz nur wenige Schritte von der Altstadt von Lucca entfernt. Breite Plätze für Wohnmobile geeignet. Keine Versorgung.'
+    }
+  },
+  'Aire de stationnement - Livourne': {
+    en: {
+      name: 'Parking Area - Livorno',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt',
+      description: 'Functional and modern municipal area for a short stop or a quiet night. Free waste disposal and clean water terminal on site. Warning: no trash bins on site.'
+    },
+    es: {
+      name: 'Área de estacionamiento - Livorno',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto',
+      description: 'Área municipal funcional y moderna para una parada corta o una noche tranquila. Borne de vaciado y agua limpia gratuitos. Atención: no hay papeleras en el sitio.'
+    },
+    de: {
+      name: 'Stellplatz - Livorno',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt',
+      description: 'Funktionaler und moderner Gemeinde-Stellplatz für einen kurzen Stopp oder eine ruhige Nacht. Kostenlose Entsorgung und Frischwasser vor Ort. Achtung: keine Mülleimer auf dem Platz.'
+    }
+  },
+  'Parking - Marina di Carrara': {
+    en: {
+      name: 'Parking - Marina di Carrara',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Cobblestones / Compacted gravel',
+      description: 'Free parking all year round, quiet and safe. The adjacent road has very little traffic even during the day. No services on site.'
+    },
+    es: {
+      name: 'Parking - Marina di Carrara',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Adoquines / Estabilizado',
+      description: 'Parking gratuito todo el año, tranquilo y seguro. La carretera adyacente tiene muy poco tráfico incluso de día. Sin servicios.'
+    },
+    de: {
+      name: 'Parkplatz - Marina di Carrara',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Pflaster / Schotter',
+      description: 'Ganzjährig kostenloser, ruhiger und sicherer Parkplatz. Die angrenzende Straße ist selbst tagsüber wenig befahren. Keine Versorgung.'
+    }
+  },
+  'Aire de stationnement - Bagni di Lucca': {
+    en: {
+      name: 'Parking Area - Bagni di Lucca',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Dirt',
+      description: 'Quiet free motorhome area, lulled by the murmur of the river. Rustic site with interesting potential, though mixed reviews regarding maintenance depending on the year. Services available on site.'
+    },
+    es: {
+      name: 'Área de estacionamiento - Bagni di Lucca',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Tierra',
+      description: 'Área de autocaravanas gratuita y tranquila, junto al murmullo del río. Sitio rústico con potencial interesante, aunque opiniones variadas sobre el mantenimiento según los años. Servicios disponibles.'
+    },
+    de: {
+      name: 'Stellplatz - Bagni di Lucca',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Erde',
+      description: 'Ruhiger kostenloser Wohnmobilstellplatz am Rauschen des Flusses. Rustikaler Platz mit Potenzial, aber je nach Jahr gemischte Bewertungen zur Pflege. Versorgung vor Ort verfügbar.'
+    }
+  },
+  'Aire de stationnement - Gambassi Terme': {
+    en: {
+      name: 'Parking Area - Gambassi Terme',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt',
+      description: 'Recent and well-equipped municipal area with 4 parking spaces. Tourist office nearby and magnificent walks. Electricity offered on site. No shade (no trees).'
+    },
+    es: {
+      name: 'Área de estacionamiento - Gambassi Terme',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto',
+      description: 'Área municipal reciente y bien equipada con 4 plazas de estacionamiento. Oficina de turismo cerca y magníficos paseos. Electricidad ofrecida en el lugar. Sin sombra (sin árboles).'
+    },
+    de: {
+      name: 'Stellplatz - Gambassi Terme',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt',
+      description: 'Neuer und gut ausgestatteter Gemeinde-Stellplatz mit 4 Plätzen. Tourismusbüro in der Nähe und schöne Wanderwege. Strom vor Ort kostenlos. Kein Schatten (keine Bäume).'
+    }
+  },
+  'Parking - Haslach im Kinzigtal': {
+    en: {
+      name: 'Parking - Haslach im Kinzigtal',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Cobblestones',
+      description: 'Free parking (Klosterparkplatz) located at the foot of the former Capuchin convent and a 2-minute walk from the historic half-timbered center. Very quiet for an overnight stop. Toilet cassette disposal available on site. No other services.'
+    },
+    es: {
+      name: 'Parking - Haslach im Kinzigtal',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Adoquines',
+      description: 'Parking gratuito (Klosterparkplatz) al pie del antiguo convento de los Capuchinos y a 2 minutos a pie del centro histórico de entramado de madera. Muy tranquilo para pasar la noche. Vaciado de casete WC disponible. Sin otros servicios.'
+    },
+    de: {
+      name: 'Parkplatz - Haslach im Kinzigtal',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Pflaster',
+      description: 'Kostenloser Parkplatz (Klosterparkplatz) am Fuße des ehemaligen Kapuzinerklosters und 2 Gehminuten von der historischen Fachwerk-Altstadt. Sehr ruhig für eine Übernachtung. Kassettenentsorgung vor Ort. Keine weiteren Services.'
+    }
+  },
+  'Aire de stationnement - Leidersbach': {
+    en: {
+      name: 'Parking Area - Leidersbach',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Cobblestones',
+      description: 'Charming, quiet, and free municipal area. Donation box available on site to support the municipality. Service terminal on site with paid drinking water and electricity (coins). Free waste disposal.'
+    },
+    es: {
+      name: 'Área de estacionamiento - Leidersbach',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Adoquines',
+      description: 'Encantadora área municipal tranquila y gratuita. Caja de donativos disponible para apoyar al municipio. Borne de servicios con agua potable y electricidad de pago (monedas). Vaciado gratuito.'
+    },
+    de: {
+      name: 'Stellplatz - Leidersbach',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Pflaster',
+      description: 'Charmanter, ruhiger und kostenloser Gemeinde-Stellplatz. Spendenbox zur Unterstützung der Gemeinde vorhanden. Versorgungssäule mit kostenpflichtigem Trinkwasser und Strom (Münzen). Entsorgung kostenlos.'
+    }
+  },
+  'Aire de stationnement - Ramstein-Miesenbach': {
+    en: {
+      name: 'Parking Area - Ramstein-Miesenbach',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Cobblestones',
+      description: 'Quiet motorhome area located near the Seewoog lake. Free parking (limited to 3 days). Service terminal on site with paid drinking water and electricity. Free waste disposal.'
+    },
+    es: {
+      name: 'Área de estacionamiento - Ramstein-Miesenbach',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Adoquines',
+      description: 'Área de autocaravanas tranquila situada cerca del lago Seewoog. Estacionamiento gratuito (limitado a 3 días). Borne de servicios con agua potable y electricidad de pago. Vaciado gratuito.'
+    },
+    de: {
+      name: 'Stellplatz - Ramstein-Miesenbach',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Pflaster',
+      description: 'Ruhiger Wohnmobilstellplatz nahe dem Seewoog. Kostenloses Parken (begrenzt auf 3 Tage). Versorgungssäule mit kostenpflichtigem Trinkwasser und Strom. Entsorgung kostenlos.'
+    }
+  },
+  'Aire de stationnement - Niederstetten': {
+    en: {
+      name: 'Parking Area - Niederstetten',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Cobblestones / Asphalt',
+      description: 'Quiet municipal area with 6 spaces reserved for motorhomes. 100% free parking. Service terminal on site with paid drinking water and electricity. Free waste disposal.'
+    },
+    es: {
+      name: 'Área de estacionamiento - Niederstetten',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Adoquines / Asfalto',
+      description: 'Área municipal tranquila de 6 plazas reservadas para autocaravanas. Estacionamiento 100 % gratuito. Borne de servicios con agua potable y electricidad de pago. Vaciado gratuito.'
+    },
+    de: {
+      name: 'Stellplatz - Niederstetten',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Pflaster / Asphalt',
+      description: 'Ruhiger Gemeinde-Stellplatz mit 6 reservierten Plätzen für Wohnmobile. 100 % kostenloses Parken. Versorgungssäule mit kostenpflichtigem Trinkwasser und Strom. Entsorgung kostenlos.'
+    }
+  },
+  'Aire de stationnement - Bad Camberg': {
+    en: {
+      name: 'Parking Area - Bad Camberg',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Gravel',
+      description: 'Quiet motorhome area with 8 free spaces (P1), located near the historic town center and spa park. Paid service terminal for drinking water and electricity (card/PayPal payment available). Free waste disposal.'
+    },
+    es: {
+      name: 'Área de estacionamiento - Bad Camberg',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Grava',
+      description: 'Área de autocaravanas tranquila de 8 plazas gratuitas (P1), cerca del centro histórico y del parque termal. Borne de servicios de pago para agua potable y electricidad (pago con tarjeta/PayPal disponible). Vaciado gratuito.'
+    },
+    de: {
+      name: 'Stellplatz - Bad Camberg',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Kies',
+      description: 'Ruhiger Wohnmobilstellplatz mit 8 kostenlosen Plätzen (P1) nahe der historischen Altstadt und dem Kurpark. Kostenpflichtige Versorgungssäule für Trinkwasser und Strom (Karten-/PayPal-Zahlung verfügbar). Entsorgung kostenlos.'
+    }
+  },
+  'Aire de stationnement - Bilzen': {
+    en: {
+      name: 'Parking Area - Bilzen',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt',
+      description: 'Municipal motorhome area with free parking (max 24h). Close to the town center. Service terminal on site with paid drinking water (€2/5 min) and electricity (€1/h). Free waste disposal.'
+    },
+    es: {
+      name: 'Área de estacionamiento - Bilzen',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto',
+      description: 'Área municipal de autocaravanas con estacionamiento gratuito (máx. 24h). Cerca del centro. Borne de servicios con agua potable (2 €/5 min) y electricidad (1 €/h) de pago. Vaciado gratuito.'
+    },
+    de: {
+      name: 'Stellplatz - Bilzen',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt',
+      description: 'Städtischer Wohnmobilstellplatz mit kostenlosem Parken (max. 24 Std.). Nahe dem Stadtzentrum. Versorgungssäule mit kostenpflichtigem Trinkwasser (2 €/5 Min.) und Strom (1 €/Std.). Entsorgung kostenlos.'
+    }
+  },
+  'Aire de stationnement - Lemberg': {
+    en: {
+      name: 'Parking Area - Lemberg',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Cobblestones / Grass',
+      description: 'Quiet area with 15 spaces near a lake and a park with a playground. Bike rides and shops nearby. Dogs allowed on the area (prohibited on some hiking trails). Terminal with water (€1) and electricity (€4). Free waste disposal.'
+    },
+    es: {
+      name: 'Área de estacionamiento - Lemberg',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Adoquines / Hierba',
+      description: 'Área tranquila de 15 plazas cerca de un lago y un parque con zona infantil. Rutas en bici y comercios cerca. Perros autorizados en el área (prohibidos en algunos senderos). Borne con agua (1 €) y electricidad (4 €). Vaciado gratuito.'
+    },
+    de: {
+      name: 'Stellplatz - Lemberg',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Pflaster / Gras',
+      description: 'Ruhiger Platz mit 15 Plätzen nahe einem See und Park mit Spielplatz. Radtouren und Geschäfte in der Nähe. Hunde auf dem Platz erlaubt (auf einigen Wanderwegen verboten). Säule mit Wasser (1 €) und Strom (4 €). Entsorgung kostenlos.'
+    }
+  },
+  'Aire de stationnement - Haren (De Lijte)': {
+    en: {
+      name: 'Parking Area - Haren (De Lijte)',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Grass',
+      description: 'Area with 6 very popular free spaces at the back of the parking lot by the lake. Quiet overnight stay allowed. Restrooms (toilets and showers) and restaurant on site. Free waste disposal.'
+    },
+    es: {
+      name: 'Área de estacionamiento - Haren (De Lijte)',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Hierba',
+      description: 'Área de 6 plazas gratuitas muy solicitadas al fondo del parking junto al lago. Pernocta tranquila autorizada. Sanitarios (aseos y duchas) y restaurante en el lugar. Vaciado gratuito.'
+    },
+    de: {
+      name: 'Stellplatz - Haren (De Lijte)',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Gras',
+      description: 'Platz mit 6 sehr beliebten kostenlosen Plätzen am Ende des Parkplatzes am See. Ruhige Übernachtung erlaubt. Sanitäranlagen (Toiletten und Duschen) und Restaurant vor Ort. Entsorgung kostenlos.'
+    }
+  },
+  'Aire de stationnement - Rechtsupweg': {
+    en: {
+      name: 'Parking Area - Rechtsupweg',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Gravel / Crushed stone',
+      description: 'Quiet area with at least 6 free spaces in a residential neighborhood, near a playground and a soccer field. Free parking and overnight stay. Drinking water and 4 electric outlets available (paid). No grey or black water disposal.'
+    },
+    es: {
+      name: 'Área de estacionamiento - Rechtsupweg',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Grava / Zahorra',
+      description: 'Área tranquila con al menos 6 plazas gratuitas en un barrio residencial, cerca de un parque infantil y un campo de fútbol. Estacionamiento y pernocta gratuitos. Agua potable y 4 tomas eléctricas disponibles (de pago). Sin vaciado de aguas grises ni negras.'
+    },
+    de: {
+      name: 'Stellplatz - Rechtsupweg',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Kies / Schotter',
+      description: 'Ruhiger Platz mit mindestens 6 kostenlosen Plätzen in einem Wohngebiet, nahe Spielplatz und Fußballplatz. Parken und Übernachten kostenlos. Trinkwasser und 4 Stromanschlüsse verfügbar (kostenpflichtig). Keine Grau- oder Schwarzwasserentsorgung.'
+    }
+  },
+  'Parking - Messepark P & R': {
+    en: {
+      name: 'Parking - Messepark P & R',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt',
+      description: 'Large paved park-and-ride (P+R) located at In den Moselauen in Trier, tolerated and very popular for motorhomes and vans. Free parking and overnight stay. Urban setting, no specific services.'
+    },
+    es: {
+      name: 'Parking - Messepark P & R',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto',
+      description: 'Gran parking disuasorio (P+R) asfaltado situado en In den Moselauen en Tréveris, tolerado y muy frecuentado por autocaravanas y furgonetas. Estacionamiento y pernocta gratuitos. Entorno urbano, sin servicios específicos.'
+    },
+    de: {
+      name: 'Parkplatz - Messepark P & R',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt',
+      description: 'Großer asphaltierter P+R-Parkplatz In den Moselauen in Trier, toleriert und sehr beliebt bei Wohnmobilen und Vans. Kostenloses Parken und Übernachten. Städtische Umgebung, keine besonderen Services.'
+    }
+  },
+  'Aire - Løkken Verk': {
+    en: {
+      name: 'Area - Løkken Verk',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Gravel / Flat',
+      description: '20-space motorhome parking area in a green setting, managed by volunteers from the residents\' association. Open year-round, right next to shops, restaurants, the old mine, the railway, and the Orkla Industrial Museum.'
+    },
+    es: {
+      name: 'Área - Løkken Verk',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Grava / Llano',
+      description: 'Área de estacionamiento para autocaravanas de 20 plazas en un entorno verde, gestionada por voluntarios de la asociación de vecinos. Abierta todo el año, muy cerca de comercios, restaurantes, la antigua mina, el ferrocarril y el Museo Industrial de Orkla.'
+    },
+    de: {
+      name: 'Stellplatz - Løkken Verk',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Kies / Eben',
+      description: 'Wohnmobilstellplatz mit 20 Plätzen im Grünen, betrieben von Freiwilligen des Anwohnervereins. Ganzjährig geöffnet, direkt nahe Geschäften, Restaurants, dem alten Bergwerk, der Eisenbahn und dem Orkla-Industriemuseum.'
+    }
+  },
+  'Parking Playa de la Sal - Torre la Sal': {
+    en: {
+      name: 'Playa de la Sal Parking - Torre la Sal',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Natural ground',
+      description: 'A favorite spot, very peaceful and quiet, ideal with children. Located right next to a magnificent beach and featuring a playground at the parking entrance.'
+    },
+    es: {
+      name: 'Parking Playa de la Sal - Torre la Sal',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Suelo natural',
+      description: 'Un lugar favorito muy tranquilo y poco frecuentado, ideal con niños. Situado junto a una magnífica playa y con un parque infantil a la entrada del parking.'
+    },
+    de: {
+      name: 'Parkplatz Playa de la Sal - Torre la Sal',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Naturboden',
+      description: 'Ein sehr ruhiger und wenig besuchter Lieblingsplatz, ideal mit Kindern. Direkt an einem herrlichen Strand und mit einem Spielplatz am Parkplatzeingang.'
+    }
+  },
+  'Aparcament Delta 1': {
+    en: {
+      name: 'Aparcament Delta 1',
+      price: 'Free',
+      stay: 'Daytime parking only (overnight stay prohibited)',
+      ground: 'Compacted gravel / Natural ground',
+      description: 'Parking facing the sea with direct access to the beach. Overnight parking not allowed by municipal decree (protected area of the Ebro Delta Natural Park).'
+    },
+    es: {
+      name: 'Aparcament Delta 1',
+      price: 'Gratis',
+      stay: 'Solo estacionamiento diurno (prohibido pernoctar)',
+      ground: 'Estabilizado / Suelo natural',
+      description: 'Parking frente al mar con acceso directo a la playa. Estacionamiento nocturno no autorizado por ordenanza municipal (zona protegida del Parque Natural del Delta del Ebro).'
+    },
+    de: {
+      name: 'Aparcament Delta 1',
+      price: 'Kostenlos',
+      stay: 'Nur Tagesparkplatz (Übernachtungsverbot)',
+      ground: 'Schotter / Naturboden',
+      description: 'Parkplatz direkt am Meer mit unmittelbarem Strandzugang. Übernachten per Gemeindeverordnung nicht erlaubt (Schutzgebiet Naturpark Ebrodelta).'
+    }
+  },
+  'Parking Delta de l\'Ebre (Amposta)': {
+    en: {
+      name: 'Ebro Delta Parking (Amposta)',
+      price: 'Free off-season',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Natural ground',
+      description: 'Appreciated for its absolute calm, this parking located in the Ebro Delta Natural Park offers toilets and a restaurant nearby.'
+    },
+    es: {
+      name: 'Parking Delta del Ebro (Amposta)',
+      price: 'Gratis fuera de temporada',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Suelo natural',
+      description: 'Apreciado por su calma absoluta, este parking situado en el Parque Natural del Delta del Ebro cuenta con aseos y un restaurante cerca.'
+    },
+    de: {
+      name: 'Parkplatz Ebrodelta (Amposta)',
+      price: 'In der Nebensaison kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Naturboden',
+      description: 'Geschätzt für seine absolute Ruhe, bietet dieser Parkplatz im Naturpark Ebrodelta Toiletten und ein Restaurant in der Nähe.'
+    }
+  },
+  'Pàrquing platja del Trabucador': {
+    en: {
+      name: 'Platja del Trabucador Parking',
+      price: 'Free',
+      stay: 'Daytime parking only (overnight stay prohibited)',
+      ground: 'Sand / Natural ground',
+      description: 'Parking located on the spectacular Trabucador sandbar, ideal for direct beach access during the day. Overnight parking not allowed by municipal decree (protected area of the natural park).'
+    },
+    es: {
+      name: 'Pàrquing platja del Trabucador',
+      price: 'Gratis',
+      stay: 'Solo estacionamiento diurno (prohibido pernoctar)',
+      ground: 'Arena / Suelo natural',
+      description: 'Parking situado en la espectacular barra de arena del Trabucador, ideal para acceso directo a la playa de día. Estacionamiento nocturno no autorizado por ordenanza municipal (zona protegida del parque natural).'
+    },
+    de: {
+      name: 'Pàrquing platja del Trabucador',
+      price: 'Kostenlos',
+      stay: 'Nur Tagesparkplatz (Übernachtungsverbot)',
+      ground: 'Sand / Naturboden',
+      description: 'Parkplatz auf der spektakulären Sandbank Trabucador, ideal für direkten Strandzugang tagsüber. Übernachten per Gemeindeverordnung nicht erlaubt (Schutzgebiet des Naturparks).'
+    }
+  },
+  'Parking Poble Nou del Delta': {
+    en: {
+      name: 'Poble Nou del Delta Parking',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Grass / Natural ground',
+      description: 'Appreciated for its absolute calm, this grassy parking located in the Ebro Delta Natural Park offers toilets and a restaurant nearby.'
+    },
+    es: {
+      name: 'Parking Poble Nou del Delta',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Hierba / Suelo natural',
+      description: 'Apreciado por su calma absoluta, este parking de hierba situado en el Parque Natural del Delta del Ebro cuenta con aseos y un restaurante cerca.'
+    },
+    de: {
+      name: 'Parkplatz Poble Nou del Delta',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Gras / Naturboden',
+      description: 'Geschätzt für seine absolute Ruhe, bietet dieser Gras-Parkplatz im Naturpark Ebrodelta Toiletten und ein Restaurant in der Nähe.'
+    }
+  },
+  'Parking Rambla de Tabernas (Jour)': {
+    en: {
+      name: 'Rambla de Tabernas Parking (Day)',
+      price: 'Free',
+      stay: 'Daytime parking only',
+      ground: 'Track / Natural ground',
+      description: 'Daytime parking located near Rambla de Tabernas and the N-340a, ideal for parking and discovering the arid landscapes or access to the film sets of the Tabernas desert.'
+    },
+    es: {
+      name: 'Parking Rambla de Tabernas (Día)',
+      price: 'Gratis',
+      stay: 'Solo estacionamiento diurno',
+      ground: 'Pista / Suelo natural',
+      description: 'Parking diurno situado cerca de la Rambla de Tabernas y de la N-340a, ideal para aparcar y descubrir los paisajes áridos o los accesos a los decorados de cine del desierto de Tabernas.'
+    },
+    de: {
+      name: 'Parkplatz Rambla de Tabernas (Tagsüber)',
+      price: 'Kostenlos',
+      stay: 'Nur Tagesparkplatz',
+      ground: 'Piste / Naturboden',
+      description: 'Tagesparkplatz nahe der Rambla de Tabernas und der N-340a, ideal zum Parken und Erkunden der trockenen Landschaften oder der Zugänge zu den Filmkulissen der Wüste von Tabernas.'
+    }
+  },
+  'Lignières-Sonneville - Aire et Stationnement': {
+    en: {
+      name: 'Lignières-Sonneville - Area & Parking',
+      price: 'Free',
+      stay: 'Ideal for one night',
+      ground: 'Grass / Compacted gravel (~30 spaces)',
+      description: 'Magnificent, very quiet, clean, and green spot near the castle. Nearby bakery with excellent baguettes. Free electricity (only 2 outlets available). Trash bins, night lighting, and a waste disposal area on site.'
+    },
+    es: {
+      name: 'Lignières-Sonneville - Área y Estacionamiento',
+      price: 'Gratis',
+      stay: 'Ideal para una noche',
+      ground: 'Hierba / Estabilizado (~30 plazas)',
+      description: 'Lugar magnífico, muy tranquilo, limpio y verde cerca del castillo. Panadería cercana con excelentes baguettes. Electricidad gratuita (solo 2 tomas disponibles). Papeleras, iluminación nocturna y zona de vaciado.'
+    },
+    de: {
+      name: 'Lignières-Sonneville - Stellplatz & Parken',
+      price: 'Kostenlos',
+      stay: 'Ideal für eine Nacht',
+      ground: 'Gras / Schotter (~30 Plätze)',
+      description: 'Wunderschöner, sehr ruhiger, sauberer und grüner Platz nahe dem Schloss. Bäckerei in der Nähe mit ausgezeichneten Baguettes. Kostenloser Strom (nur 2 Anschlüsse verfügbar). Mülleimer, Nachtbeleuchtung und Entsorgungsstation vorhanden.'
+    }
+  },
+  'Portmán - Parking Bas': {
+    en: {
+      name: 'Portmán - Lower Parking',
+      price: 'Free',
+      stay: 'Day and night parking',
+      ground: 'Compacted gravel / Gravel',
+      description: 'Large free parking located on the lower part, ideal for parking motorhomes when the area is very busy and saturated with cars. Space suitable for large vehicles that do not take narrow tracks. Convenient area for direct access without risky maneuvers.'
+    },
+    es: {
+      name: 'Portmán - Parking Inferior',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno y nocturno',
+      ground: 'Estabilizado / Grava',
+      description: 'Gran parking gratuito situado en la parte baja, ideal para aparcar autocaravanas cuando la zona está muy concurrida y saturada de coches. Espacio apto para grandes vehículos que no entran por pistas estrechas. Zona práctica para acceso directo sin maniobras arriesgadas.'
+    },
+    de: {
+      name: 'Portmán - Unterer Parkplatz',
+      price: 'Kostenlos',
+      stay: 'Tag- und Nachtparken',
+      ground: 'Schotter / Kies',
+      description: 'Großer kostenloser Parkplatz im unteren Bereich, ideal für Wohnmobile, wenn die Gegend stark besucht und von Autos überfüllt ist. Geeignet für große Fahrzeuge, die schmale Pisten meiden. Praktisch für direkten Zugang ohne riskante Manöver.'
+    }
+  },
+  'Guadix - Stationnement Ferial (Entrée)': {
+    en: {
+      name: 'Guadix - Fairground Parking (Entrance)',
+      price: 'Free',
+      stay: 'Overnight allowed (extended stay possible)',
+      ground: 'Asphalt / Fairground esplanade',
+      description: 'Large free parking (Zona Ferial) ideally located near the center to visit the city. Motorhomes park at the far right for quietness. The service area (water and waste disposal) is outside, along the avenue. WARNING: Market on Saturday (9am-2pm).'
+    },
+    es: {
+      name: 'Guadix - Estacionamiento Ferial (Entrada)',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (estancia prolongada posible)',
+      ground: 'Asfalto / Explanada Zona Ferial',
+      description: 'Gran parking gratuito (Zona Ferial) idealmente situado cerca del centro para visitar la ciudad. Las autocaravanas aparcan al fondo a la derecha para estar tranquilas. El área de servicios (agua y vaciado) está fuera, junto a la avenida. ATENCIÓN: Mercado los sábados (9h-14h).'
+    },
+    de: {
+      name: 'Guadix - Festplatz-Parken (Einfahrt)',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (längerer Aufenthalt möglich)',
+      ground: 'Asphalt / Festplatz',
+      description: 'Großer kostenloser Parkplatz (Zona Ferial) ideal nahe dem Zentrum für die Stadtbesichtigung. Wohnmobile parken für mehr Ruhe ganz hinten rechts. Die Versorgungsstation (Wasser und Entsorgung) liegt außerhalb entlang der Allee. ACHTUNG: Markt am Samstag (9–14 Uhr).'
+    }
+  },
+  'Cornas - Aire de camping-car Impasse des Iris': {
+    en: {
+      name: 'Cornas - Motorhome Area Impasse des Iris',
+      price: 'Free',
+      stay: 'Overnight tolerated (48h max)',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free municipal motorhome area (about 5 spaces) with services. Lovely view of the vineyard slopes and Crussol castle. Close to shops. Water shut off in winter.'
+    },
+    es: {
+      name: 'Cornas - Área de autocaravanas Impasse des Iris',
+      price: 'Gratis',
+      stay: 'Pernocta tolerada (48h máx.)',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Área municipal gratuita para autocaravanas (unas 5 plazas) con servicios. Bonitas vistas a los viñedos y al castillo de Crussol. Cerca de comercios. Agua cortada en invierno.'
+    },
+    de: {
+      name: 'Cornas - Wohnmobilstellplatz Impasse des Iris',
+      price: 'Kostenlos',
+      stay: 'Übernachtung toleriert (max. 48 Std.)',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenloser Gemeinde-Stellplatz (ca. 5 Plätze) mit Versorgung. Schöner Blick auf die Weinberge und die Burg Crussol. Nahe Geschäften. Wasser im Winter abgestellt.'
+    }
+  },
+  'Montvendre - Aire municipale Chemin des Sables': {
+    en: {
+      name: 'Montvendre - Municipal Area Chemin des Sables',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Grass / Compacted gravel',
+      description: 'Free municipal area offering 2 parking zones: a gravel area near the terminal and a quiet grassy area. Close to Chabeuil and the old village. Free water and waste disposal provided by the town hall.'
+    },
+    es: {
+      name: 'Montvendre - Área municipal Chemin des Sables',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Hierba / Estabilizado',
+      description: 'Área municipal gratuita con 2 zonas de estacionamiento: una estabilizada cerca del borne y otra de hierba tranquila. Cerca de Chabeuil y del casco antiguo. Agua y vaciados gratuitos ofrecidos por el ayuntamiento.'
+    },
+    de: {
+      name: 'Montvendre - Gemeinde-Stellplatz Chemin des Sables',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Gras / Schotter',
+      description: 'Kostenloser Gemeinde-Stellplatz mit 2 Bereichen: ein Schotterbereich nahe der Säule und ein ruhiger Grasbereich. Nahe Chabeuil und dem alten Dorf. Wasser und Entsorgung kostenlos von der Gemeinde bereitgestellt.'
+    }
+  },
+  'Valence - Parking Port de l Épervière': {
+    en: {
+      name: 'Valence - Port de l\'Épervière Parking',
+      price: 'Free',
+      stay: 'Daytime only (overnight tolerated depending on crowds)',
+      ground: 'Asphalt / Roundabout',
+      description: 'Large free parking located at the Épervière marina and nautical club. No height barrier. Ideal for a daytime stop and walks along the Rhône and ViaRhôna.'
+    },
+    es: {
+      name: 'Valence - Parking Port de l\'Épervière',
+      price: 'Gratis',
+      stay: 'Solo de día (pernocta tolerada según afluencia)',
+      ground: 'Asfalto / Rotonda',
+      description: 'Gran parking gratuito situado en el puerto deportivo de l\'Épervière y el club náutico. Sin barrera de altura. Ideal para una parada diurna y paseos por el Ródano y la ViaRhôna.'
+    },
+    de: {
+      name: 'Valence - Parkplatz Port de l\'Épervière',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber (Übernachtung je nach Auslastung toleriert)',
+      ground: 'Asphalt / Kreisverkehr',
+      description: 'Großer kostenloser Parkplatz am Yachthafen Épervière und dem Wassersportclub. Keine Höhenbeschränkung. Ideal für einen Tagesstopp und Spaziergänge entlang der Rhône und ViaRhôna.'
+    }
+  },
+  'Valence - Parking Parc des Expositions': {
+    en: {
+      name: 'Valence - Exhibition Center Parking',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Asphalt',
+      description: 'Very large free parking without height barrier, located along the road in front of the Exhibition Center. Car-sized spaces, convenient for a daytime stop.'
+    },
+    es: {
+      name: 'Valence - Parking Parque de Exposiciones',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Asfalto',
+      description: 'Parking gratuito muy grande sin barrera de altura, situado junto a la carretera frente al Parque de Exposiciones. Plazas tamaño coche, práctico para una parada diurna.'
+    },
+    de: {
+      name: 'Valence - Parkplatz Messegelände',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Asphalt',
+      description: 'Sehr großer kostenloser Parkplatz ohne Höhenbeschränkung entlang der Straße vor dem Messegelände. Plätze in Pkw-Größe, praktisch für einen Tagesstopp.'
+    }
+  },
+  'Toulouse - Aire Montaudran Lespinet': {
+    en: {
+      name: 'Toulouse - Montaudran Lespinet Area',
+      price: 'Free',
+      stay: 'Day and night tolerated',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free parking area near Toulouse, convenient for visiting Halle de la Machine and L\'Envol des Pionniers museum. No services.'
+    },
+    es: {
+      name: 'Toulouse - Área Montaudran Lespinet',
+      price: 'Gratis',
+      stay: 'Día y noche tolerados',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Área de estacionamiento gratuita cerca de Toulouse, práctica para visitar la Halle de la Machine y el museo L\'Envol des Pionniers. Sin servicios.'
+    },
+    de: {
+      name: 'Toulouse - Stellplatz Montaudran Lespinet',
+      price: 'Kostenlos',
+      stay: 'Tag und Nacht toleriert',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenloser Stellplatz nahe Toulouse, praktisch für den Besuch der Halle de la Machine und des Museums L\'Envol des Pionniers. Keine Versorgung.'
+    }
+  },
+  'Volvic - Parking de l ancienne usine': {
+    en: {
+      name: 'Volvic - Old Factory Parking',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel / Dirt',
+      description: 'Very quiet and shaded parking on the site of the old factory. Easy access via Rue des Sources. Ideal for a quiet night.'
+    },
+    es: {
+      name: 'Volvic - Parking de la antigua fábrica',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Tierra',
+      description: 'Parking muy tranquilo y sombreado en el terreno de la antigua fábrica. Fácil acceso por Rue des Sources. Ideal para pasar una noche tranquila.'
+    },
+    de: {
+      name: 'Volvic - Parkplatz der alten Fabrik',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Erde',
+      description: 'Sehr ruhiger und schattiger Parkplatz auf dem Gelände der alten Fabrik. Einfache Zufahrt über die Rue des Sources. Ideal für eine ruhige Nacht.'
+    }
+  },
+  'Riom - Parking de proximité': {
+    en: {
+      name: 'Riom - Local Parking',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Asphalt',
+      description: 'Small free local parking in Riom, ideal for a quick stop near the city center. Car-sized spaces.'
+    },
+    es: {
+      name: 'Riom - Parking de proximidad',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Asfalto',
+      description: 'Pequeño parking gratuito de proximidad en Riom, ideal para una parada rápida cerca del centro. Plazas tamaño coche.'
+    },
+    de: {
+      name: 'Riom - Nahparkplatz',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Asphalt',
+      description: 'Kleiner kostenloser Parkplatz in Riom, ideal für einen kurzen Stopp nahe dem Zentrum. Plätze in Pkw-Größe.'
+    }
+  },
+  'Volvic - Parking Site de la Source': {
+    en: {
+      name: 'Volvic - Spring Site Parking',
+      price: 'Free',
+      stay: 'Daytime (spring visit and Tourist Office)',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free parking right next to the Tourist Office and the entrance to the Volvic spring site. Convenient for parking a motorhome during the day.'
+    },
+    es: {
+      name: 'Volvic - Parking Sitio de la Fuente',
+      price: 'Gratis',
+      stay: 'De día (visita a la fuente y Oficina de Turismo)',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Parking gratuito situado justo al lado de la Oficina de Turismo y la entrada al sitio de la fuente de Volvic. Práctico para aparcar una autocaravana de día.'
+    },
+    de: {
+      name: 'Volvic - Parkplatz Quellengelände',
+      price: 'Kostenlos',
+      stay: 'Tagsüber (Quellenbesuch und Tourismusbüro)',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenloser Parkplatz direkt neben dem Tourismusbüro und dem Eingang zur Volvic-Quelle. Praktisch zum Tagesparken für Wohnmobile.'
+    }
+  },
+  'Saint-Victor-sur-Loire - Aire de stationnement': {
+    en: {
+      name: 'Saint-Victor-sur-Loire - Parking Area',
+      price: 'Free (paid electricity)',
+      stay: 'Day and night',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'About ten free parking spaces suitable for motorhomes, located by the water near the dam. Free water and waste disposal, paid electricity on the Flot Bleu terminal.'
+    },
+    es: {
+      name: 'Saint-Victor-sur-Loire - Área de estacionamiento',
+      price: 'Gratis (electricidad de pago)',
+      stay: 'Día y noche',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Una decena de plazas gratuitas adaptadas a autocaravanas, situadas junto al agua cerca de la presa. Agua y vaciado gratuitos, electricidad de pago en el borne Flot Bleu.'
+    },
+    de: {
+      name: 'Saint-Victor-sur-Loire - Stellplatz',
+      price: 'Kostenlos (Strom kostenpflichtig)',
+      stay: 'Tag und Nacht',
+      ground: 'Asphalt / Schotter',
+      description: 'Etwa zehn kostenlose Wohnmobilstellplätze direkt am Wasser nahe dem Staudamm. Wasser und Entsorgung kostenlos, Strom kostenpflichtig an der Flot-Bleu-Säule.'
+    }
+  },
+  'Vienne - Stationnement Quai Riondet': {
+    en: {
+      name: 'Vienne - Quai Riondet Parking',
+      price: 'Free',
+      stay: 'Day and night tolerated',
+      ground: 'Asphalt',
+      description: 'Parking spot along the Rhône, ideally located next to a park and the tourist office, perfect for visiting the city on foot. Free parking strictly reserved for motorhomes.'
+    },
+    es: {
+      name: 'Vienne - Estacionamiento Quai Riondet',
+      price: 'Gratis',
+      stay: 'Día y noche tolerados',
+      ground: 'Asfalto',
+      description: 'Plaza de estacionamiento junto al Ródano, idealmente situada al lado de un parque y la oficina de turismo, perfecta para visitar la ciudad a pie. Estacionamiento gratuito estrictamente reservado para autocaravanas.'
+    },
+    de: {
+      name: 'Vienne - Parken Quai Riondet',
+      price: 'Kostenlos',
+      stay: 'Tag und Nacht toleriert',
+      ground: 'Asphalt',
+      description: 'Parkplatz entlang der Rhône, ideal neben einem Park und dem Tourismusbüro gelegen, perfekt für einen Stadtbesuch zu Fuß. Kostenloses Parken streng reserviert für Wohnmobile.'
+    }
+  },
+  'Saint-Romain-en-Gal - Aire naturelle': {
+    en: {
+      name: 'Saint-Romain-en-Gal - Natural Area',
+      price: 'Free',
+      stay: 'Day and night',
+      ground: 'Dirt / Compacted gravel',
+      description: 'Natural area in the middle of nature without services, offering a superb viewpoint and direct departure for hiking and mountain biking trails. Warning: very steep access road (24%).'
+    },
+    es: {
+      name: 'Saint-Romain-en-Gal - Área natural',
+      price: 'Gratis',
+      stay: 'Día y noche',
+      ground: 'Tierra / Estabilizado',
+      description: 'Área natural en plena naturaleza sin servicios, con un magnífico mirador y salida directa a rutas de senderismo y BTT. Atención: carretera de acceso muy empinada (24 %).'
+    },
+    de: {
+      name: 'Saint-Romain-en-Gal - Naturstellplatz',
+      price: 'Kostenlos',
+      stay: 'Tag und Nacht',
+      ground: 'Erde / Schotter',
+      description: 'Naturstellplatz mitten in der Natur ohne Versorgung, mit tollem Aussichtspunkt und direktem Start zu Wander- und MTB-Strecken. Achtung: sehr steile Zufahrtsstraße (24 %).'
+    }
+  },
+  'Ville-sous-Anjou - Aire de stationnement': {
+    en: {
+      name: 'Ville-sous-Anjou - Parking Area',
+      price: 'Free',
+      stay: 'Day and night',
+      ground: 'Asphalt / Tarmac',
+      description: 'Quiet municipal area very close to the village, with 6 marked spaces and additional parking on tarmac.'
+    },
+    es: {
+      name: 'Ville-sous-Anjou - Área de estacionamiento',
+      price: 'Gratis',
+      stay: 'Día y noche',
+      ground: 'Asfalto / Macadán',
+      description: 'Área municipal tranquila y muy cerca del pueblo, con 6 plazas delimitadas y estacionamiento adicional sobre asfalto.'
+    },
+    de: {
+      name: 'Ville-sous-Anjou - Stellplatz',
+      price: 'Kostenlos',
+      stay: 'Tag und Nacht',
+      ground: 'Asphalt / Makadam',
+      description: 'Ruhiger Gemeinde-Stellplatz sehr nahe am Dorf, mit 6 markierten Plätzen und weiteren Parkmöglichkeiten auf Asphalt.'
+    }
+  },
+  'Romans-sur-Isère (Parking des Ursulines - Drôme)': {
+    en: {
+      name: 'Romans-sur-Isère (Ursulines Parking - Drôme)',
+      price: '0 € (Free)',
+      stay: 'Close to the water and historic center, free parking tolerated.',
+      ground: 'Compacted gravel'
+    },
+    es: {
+      name: 'Romans-sur-Isère (Parking des Ursulines - Drôme)',
+      price: '0 € (Gratis)',
+      stay: 'Cerca del agua y del centro histórico, estacionamiento gratuito tolerado.',
+      ground: 'Estabilizado'
+    },
+    de: {
+      name: 'Romans-sur-Isère (Parkplatz des Ursulines - Drôme)',
+      price: '0 € (Kostenlos)',
+      stay: 'Nahe am Wasser und der Altstadt, kostenloses Parken toleriert.',
+      ground: 'Schotter'
+    }
+  },
+  'Saint-Marcellin - Aire de service': {
+    en: {
+      name: 'Saint-Marcellin - Service Area',
+      price: 'Free',
+      stay: 'Day and night (watch out for Thursday night)',
+      ground: 'Asphalt',
+      description: 'Service area with terminal and parking limited to about 2 spaces. Water shut off in winter. Warning: market on Friday morning, do not park Thursday night.'
+    },
+    es: {
+      name: 'Saint-Marcellin - Área de servicio',
+      price: 'Gratis',
+      stay: 'Día y noche (atención jueves por la noche)',
+      ground: 'Asfalto',
+      description: 'Área de servicio con borne y estacionamiento limitado a unas 2 plazas. Agua cortada en invierno. Atención: mercado el viernes por la mañana, no aparcar el jueves por la noche.'
+    },
+    de: {
+      name: 'Saint-Marcellin - Versorgungsstation',
+      price: 'Kostenlos',
+      stay: 'Tag und Nacht (Achtung Donnerstagabend)',
+      ground: 'Asphalt',
+      description: 'Versorgungsstation mit Säule und Parkmöglichkeit für ca. 2 Fahrzeuge. Wasser im Winter abgestellt. Achtung: Markt am Freitagmorgen, Donnerstagabend nicht parken.'
+    }
+  },
+  'Saint-Marcellin - Parking du Champ de Mars': {
+    en: {
+      name: 'Saint-Marcellin - Champ de Mars Parking',
+      price: 'Free',
+      stay: 'Day and night (prohibited Thursday night)',
+      ground: 'Asphalt',
+      description: 'Large free parking in the city center, ideal for spending the night and accessing shops. Strictly prohibited to park from Thursday night to Friday due to the market.'
+    },
+    es: {
+      name: 'Saint-Marcellin - Parking du Champ de Mars',
+      price: 'Gratis',
+      stay: 'Día y noche (prohibido jueves por la noche)',
+      ground: 'Asfalto',
+      description: 'Gran parking gratuito en el centro, ideal para pernoctar y acceder a los comercios. Prohibición absoluta de aparcar la noche del jueves al viernes por mercado.'
+    },
+    de: {
+      name: 'Saint-Marcellin - Parkplatz Champ de Mars',
+      price: 'Kostenlos',
+      stay: 'Tag und Nacht (Donnerstagabend verboten)',
+      ground: 'Asphalt',
+      description: 'Großer kostenloser Parkplatz im Zentrum, ideal zum Übernachten und Einkaufen. Absolutes Parkverbot in der Nacht von Donnerstag auf Freitag wegen Markt.'
+    }
+  },
+  'Montauban - Parking des Albarèdes': {
+    en: {
+      name: 'Montauban - Albarèdes Parking',
+      price: 'Free',
+      stay: 'Day and night',
+      ground: 'Dirt / Compacted gravel',
+      description: 'Albarèdes parking, very quiet, perfect for a night and close to the city. Large free parking space.'
+    },
+    es: {
+      name: 'Montauban - Parking des Albarèdes',
+      price: 'Gratis',
+      stay: 'Día y noche',
+      ground: 'Tierra / Estabilizado',
+      description: 'Parking des Albarèdes, muy tranquilo, perfecto para una noche y cerca de la ciudad. Gran espacio de estacionamiento gratuito.'
+    },
+    de: {
+      name: 'Montauban - Parkplatz des Albarèdes',
+      price: 'Kostenlos',
+      stay: 'Tag und Nacht',
+      ground: 'Erde / Schotter',
+      description: 'Parkplatz des Albarèdes, sehr ruhig, perfekt für eine Nacht und nahe der Stadt. Große kostenlose Parkfläche.'
+    }
+  },
+  'Águilas / Calabardina - Playa de la Cola': {
+    en: {
+      name: 'Águilas / Calabardina - Playa de la Cola',
+      price: 'Free',
+      stay: 'Day and night tolerated',
+      ground: 'Sand / Packed earth',
+      description: 'Large dirt/sand parking by Playa de la Cola. Very nice spot facing the sea. Tolerated for overnight stays without camping setup.'
+    },
+    es: {
+      name: 'Águilas / Calabardina - Playa de la Cola',
+      price: 'Gratis',
+      stay: 'Día y noche tolerados',
+      ground: 'Arena / Tierra apisonada',
+      description: 'Gran parking de tierra/arena junto a la Playa de la Cola. Muy buen sitio frente al mar. Tolerado para pernoctar sin desplegar material.'
+    },
+    de: {
+      name: 'Águilas / Calabardina - Playa de la Cola',
+      price: 'Kostenlos',
+      stay: 'Tag und Nacht toleriert',
+      ground: 'Sand / Festgestampfte Erde',
+      description: 'Großer Erd-/Sandparkplatz an der Playa de la Cola. Sehr schöner Platz direkt am Meer. Übernachten ohne Campingverhalten toleriert.'
+    }
+  },
+  'Saintes - Parking du Camping de Courbiac': {
+    en: {
+      name: 'Saintes - Courbiac Campsite Parking',
+      price: 'Free',
+      stay: 'Allowed / Tolerated for several days (off-season)',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Parking located next to the campsite and nautical club along the Charente. Very convenient and very quiet off-season when the campsite is closed. Possible to stay several days without problem.'
+    },
+    es: {
+      name: 'Saintes - Parking del Camping de Courbiac',
+      price: 'Gratis',
+      stay: 'Autorizado / Tolerado varios días (fuera de temporada)',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Parking situado junto al camping y al club náutico a orillas del Charente. Muy práctico y tranquilo fuera de temporada cuando el camping está cerrado. Posibilidad de quedarse varios días sin problema.'
+    },
+    de: {
+      name: 'Saintes - Parkplatz Campingplatz Courbiac',
+      price: 'Kostenlos',
+      stay: 'Erlaubt / Toleriert mehrere Tage (Nebensaison)',
+      ground: 'Asphalt / Schotter',
+      description: 'Parkplatz neben dem Campingplatz und Wassersportclub an der Charente. Sehr praktisch und ruhig in der Nebensaison, wenn der Campingplatz geschlossen ist. Mehrere Tage problemlos möglich.'
+    }
+  },
+  'Pulpí - Parking camping-car': {
+    en: {
+      name: 'Pulpí - Motorhome Parking',
+      price: 'Free',
+      stay: 'Day and night',
+      ground: 'Compacted gravel / Dirt',
+      description: 'Large off-road parking able to accommodate motorhomes of all sizes and nationalities. No services on site. Village and amenities accessible in about a 10-minute walk.'
+    },
+    es: {
+      name: 'Pulpí - Parking autocaravanas',
+      price: 'Gratis',
+      stay: 'Día y noche',
+      ground: 'Estabilizado / Tierra',
+      description: 'Gran parking fuera de carretera apto para autocaravanas de todos los tamaños y nacionalidades. Sin servicios. Pueblo y servicios accesibles en unos 10 minutos a pie.'
+    },
+    de: {
+      name: 'Pulpí - Wohnmobilparkplatz',
+      price: 'Kostenlos',
+      stay: 'Tag und Nacht',
+      ground: 'Schotter / Erde',
+      description: 'Großer Parkplatz abseits der Straße für Wohnmobile aller Größen und Nationalitäten. Keine Versorgung vor Ort. Dorf und Geschäfte in ca. 10 Gehminuten erreichbar.'
+    }
+  },
+  'Saint-Florent - Parking Pian del Forno (SPAR)': {
+    en: {
+      name: 'Saint-Florent - Pian del Forno Parking (SPAR)',
+      price: 'Free / Paid depending on season',
+      stay: 'Daytime only (short stay)',
+      ground: 'Asphalt',
+      description: 'Local parking next to the SPAR supermarket. Very convenient for shopping and quick access to the center. Ideal spot for a quick stop or visiting the village during the day. Overnight parking prohibited for motorhomes.'
+    },
+    es: {
+      name: 'Saint-Florent - Parking Pian del Forno (SPAR)',
+      price: 'Gratis / De pago según temporada',
+      stay: 'Solo de día (estancia corta)',
+      ground: 'Asfalto',
+      description: 'Parking de proximidad junto al supermercado SPAR. Muy práctico para hacer la compra y acceder rápido al centro. Lugar ideal para una parada breve o visitar el pueblo de día. Pernocta prohibida para autocaravanas.'
+    },
+    de: {
+      name: 'Saint-Florent - Parkplatz Pian del Forno (SPAR)',
+      price: 'Kostenlos / Je nach Saison kostenpflichtig',
+      stay: 'Nur tagsüber (Kurzzeitparken)',
+      ground: 'Asphalt',
+      description: 'Parkplatz direkt neben dem SPAR-Supermarkt. Sehr praktisch zum Einkaufen und für schnellen Zugang zum Zentrum. Ideal für einen kurzen Stopp oder Dorfbesuch tagsüber. Übernachtung für Wohnmobile verboten.'
+    }
+  },
+  'Mauges-sur-Loire - Parking du Moulin de l\'Épinay': {
+    en: {
+      name: 'Mauges-sur-Loire - Moulin de l\'Épinay Parking',
+      price: 'Free',
+      stay: 'Day and night tolerated',
+      ground: 'Compacted gravel / Grass',
+      description: 'Small very quiet parking with lovely view and picnic tables, ideal for a break and visiting the mill. Perfect for lunch or spending a quiet night.'
+    },
+    es: {
+      name: 'Mauges-sur-Loire - Parking del Molino de l\'Épinay',
+      price: 'Gratis',
+      stay: 'Día y noche tolerados',
+      ground: 'Estabilizado / Hierba',
+      description: 'Pequeño parking muy tranquilo con bonitas vistas y mesas de pícnic, ideal para una pausa y visitar el molino. Perfecto para comer o pasar una noche tranquila.'
+    },
+    de: {
+      name: 'Mauges-sur-Loire - Parkplatz Moulin de l\'Épinay',
+      price: 'Kostenlos',
+      stay: 'Tag und Nacht toleriert',
+      ground: 'Schotter / Gras',
+      description: 'Kleiner, sehr ruhiger Parkplatz mit schöner Aussicht und Picknicktischen, ideal für eine Pause und den Besuch der Mühle. Perfekt fürs Mittagessen oder eine ruhige Nacht.'
+    }
+  },
+  'Centuri - Parking du Port': {
+    en: {
+      name: 'Centuri - Port Parking',
+      price: 'Free',
+      stay: 'Daytime (overnight tolerated off-season)',
+      ground: 'Compacted gravel / Asphalt',
+      description: 'Large free parking without shade with an extraordinary view of Capense islet, steps from the port and shops. Parking for vans and motorhomes. Overnight stay generally tolerated off-season. Electric charging stations and recycling bins nearby.'
+    },
+    es: {
+      name: 'Centuri - Parking del Puerto',
+      price: 'Gratis',
+      stay: 'De día (pernocta tolerada fuera de temporada)',
+      ground: 'Estabilizado / Asfalto',
+      description: 'Gran parking gratuito sin sombra con vistas extraordinarias al islote de Capense, a un paso del puerto y comercios. Estacionamiento para furgonetas y autocaravanas. Pernocta generalmente tolerada fuera de temporada. Puntos de recarga eléctrica y reciclaje cerca.'
+    },
+    de: {
+      name: 'Centuri - Hafenparkplatz',
+      price: 'Kostenlos',
+      stay: 'Tagsüber (Übernachtung in der Nebensaison toleriert)',
+      ground: 'Schotter / Asphalt',
+      description: 'Großer kostenloser Parkplatz ohne Schatten mit außergewöhnlichem Blick auf die Insel Capense, wenige Schritte vom Hafen und Geschäften. Für Vans und Wohnmobile. Übernachtung in der Nebensaison meist toleriert. E-Ladestationen und Mülltrennung in der Nähe.'
+    }
+  },
+  'Bonifacio - Parking de la Plage de la Tonnara': {
+    en: {
+      name: 'Bonifacio - Tonnara Beach Parking',
+      price: 'Free',
+      stay: 'Daytime (overnight regulated / risky)',
+      ground: 'Sand / Packed earth',
+      description: 'Large free parking right next to Tonnara beach, plenty of space. Sandy ground with a few potholes. Unofficial overnight stay monitored in summer (strict coastal regulations).'
+    },
+    es: {
+      name: 'Bonifacio - Parking de la Playa de la Tonnara',
+      price: 'Gratis',
+      stay: 'De día (pernocta regulada / arriesgada)',
+      ground: 'Arena / Tierra apisonada',
+      description: 'Gran parking gratuito muy cerca de la playa de la Tonnara, mucho espacio. Suelo arenoso con algunos baches. Pernocta no oficial y vigilada en verano (normativa costera estricta).'
+    },
+    de: {
+      name: 'Bonifacio - Parkplatz Strand von Tonnara',
+      price: 'Kostenlos',
+      stay: 'Tagsüber (Übernachtung reglementiert / riskant)',
+      ground: 'Sand / Festgestampfte Erde',
+      description: 'Großer kostenloser Parkplatz direkt am Strand von Tonnara, viel Platz. Sandiger Boden mit einigen Schlaglöchern. Inoffizielle Übernachtung im Sommer überwacht (strenge Küstenvorschriften).'
+    }
+  },
+  'Porto-Vecchio - Parking Marina / Navettes': {
+    en: {
+      name: 'Porto-Vecchio - Marina / Shuttle Parking',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Quiet free parking 600 m from the marina and close to the free shuttle departure. Convenient for visiting Porto-Vecchio during the day. Overnight parking strictly prohibited for motorhomes by municipal decree.'
+    },
+    es: {
+      name: 'Porto-Vecchio - Parking Marina / Lanzaderas',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Parking gratuito tranquilo a 600 m del puerto deportivo y cerca de la salida de la lanzadera gratuita. Práctico para visitar Porto-Vecchio de día. Pernocta estrictamente prohibida para autocaravanas por ordenanza municipal.'
+    },
+    de: {
+      name: 'Porto-Vecchio - Parkplatz Marina / Shuttle',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Asphalt / Schotter',
+      description: 'Ruhiger kostenloser Parkplatz 600 m vom Yachthafen und nahe der Abfahrt des kostenlosen Shuttles. Praktisch für einen Tagesbesuch in Porto-Vecchio. Übernachtung für Wohnmobile per Gemeindeverordnung streng verboten.'
+    }
+  },
+  'Quenza / Bavella - Parking Bocca di Larone': {
+    en: {
+      name: 'Quenza / Bavella - Bocca di Larone Parking',
+      price: 'Free',
+      stay: 'Daytime only (break / panorama)',
+      ground: 'Dirt / Gravel',
+      description: 'Scenic viewpoint parking on the Bavella road offering a magnificent view of the needles and valley. Ideal for a panoramic break during the day. Hiking to Purcaraccia prohibited independently (guide required). Overnight stay prohibited (Natural Park).'
+    },
+    es: {
+      name: 'Quenza / Bavella - Parking Bocca di Larone',
+      price: 'Gratis',
+      stay: 'Solo de día (pausa / panorámica)',
+      ground: 'Tierra / Grava',
+      description: 'Parking mirador en la carretera de Bavella con magníficas vistas a las agujas y el valle. Ideal para una pausa panorámica de día. Senderismo a Purcaraccia prohibido por libre (guía obligatorio). Pernocta prohibida (Parque Natural).'
+    },
+    de: {
+      name: 'Quenza / Bavella - Parkplatz Bocca di Larone',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber (Pause / Panorama)',
+      ground: 'Erde / Kies',
+      description: 'Aussichtsparkplatz an der Bavella-Straße mit herrlichem Blick auf die Felsnadeln und das Tal. Ideal für eine Panoramapause tagsüber. Wanderung zur Purcaraccia auf eigene Faust verboten (Guide erforderlich). Übernachtung verboten (Naturpark).'
+    }
+  },
+  'Sagone - Parking Riniccio / Esplanade': {
+    en: {
+      name: 'Sagone - Riniccio / Esplanade Parking',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Dirt / Compacted gravel',
+      description: 'Large dirt parking easy to access, with a children\'s playground right by the road. Perfect for daytime parking. Overnight stay not allowed (coastal regulations).'
+    },
+    es: {
+      name: 'Sagone - Parking Riniccio / Explanada',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Tierra / Estabilizado',
+      description: 'Gran parking de tierra de fácil acceso, con parque infantil situado justo al lado de la carretera. Perfecto para aparcar de día. Pernocta no autorizada (normativa costera).'
+    },
+    de: {
+      name: 'Sagone - Parkplatz Riniccio / Esplanade',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Erde / Schotter',
+      description: 'Großer, gut zugänglicher Erdparkplatz mit Kinderspielplatz direkt an der Straße. Perfekt zum Tagesparken. Übernachtung nicht erlaubt (Küstenvorschriften).'
+    }
+  },
+  'Ogliastro (Albo) - Parking de la Plage de l\'Arinella': {
+    en: {
+      name: 'Ogliastro (Albo) - Arinella Beach Parking',
+      price: 'Free parking / Paid services (~€3)',
+      stay: 'Day and night allowed',
+      ground: 'Dirt / Compacted gravel / Shaded',
+      description: 'Developed parking near the black pebble beach of Albo, ideal for motorhomes and vans. Shaded pitches. Service terminal available (paid filling and waste disposal). Nice spot close to the village.'
+    },
+    es: {
+      name: 'Ogliastro (Albo) - Parking de la Playa de l\'Arinella',
+      price: 'Estacionamiento gratis / Servicios de pago (~3 €)',
+      stay: 'Día y noche autorizados',
+      ground: 'Tierra / Estabilizado / Sombreado',
+      description: 'Parking acondicionado cerca de la playa de guijarros negros de Albo, ideal para autocaravanas y furgonetas. Plazas con sombra. Borne de servicios disponible (llenado y vaciado de pago). Lugar agradable cerca del pueblo.'
+    },
+    de: {
+      name: 'Ogliastro (Albo) - Parkplatz Strand von Arinella',
+      price: 'Kostenloses Parken / Kostenpflichtiger Service (~3 €)',
+      stay: 'Tag und Nacht erlaubt',
+      ground: 'Erde / Schotter / Schattig',
+      description: 'Angelegter Parkplatz nahe dem schwarzen Kieselstrand von Albo, ideal für Wohnmobile und Vans. Schattige Plätze. Versorgungssäule verfügbar (Befüllung und Entsorgung kostenpflichtig). Schöner Platz nahe dem Dorf.'
+    }
+  },
+  'Bastelica - Mararinco (Auberge Scaldasole)': {
+    en: {
+      name: 'Bastelica - Mararinco (Auberge Scaldasole)',
+      price: 'Free',
+      stay: 'Day and night allowed',
+      ground: 'Compacted gravel',
+      description: 'Quiet parking located along Rue Mararinco, right in front of Auberge Scaldasole. Ideal for a stopover or spending a quiet night in the village. Easy access and dining on site.'
+    },
+    es: {
+      name: 'Bastelica - Mararinco (Auberge Scaldasole)',
+      price: 'Gratis',
+      stay: 'Día y noche autorizados',
+      ground: 'Estabilizado',
+      description: 'Parking tranquilo situado en la calle Mararinco, justo delante del albergue Scaldasole. Ideal para hacer etapa o pasar una noche tranquila en el pueblo. Fácil acceso y restauración en el lugar.'
+    },
+    de: {
+      name: 'Bastelica - Mararinco (Auberge Scaldasole)',
+      price: 'Kostenlos',
+      stay: 'Tag und Nacht erlaubt',
+      ground: 'Schotter',
+      description: 'Ruhiger Parkplatz an der Rue Mararinco, direkt vor der Auberge Scaldasole. Ideal für einen Zwischenstopp oder eine ruhige Nacht im Dorf. Einfache Zufahrt und Restaurant vor Ort.'
+    }
+  },
+  'Maccia/Rogliano - Parking Plage de Tamarone': {
+    en: {
+      name: 'Maccia/Rogliano - Tamarone Beach Parking',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Dirt / Sand',
+      description: 'Huge parking offering direct access to the magnificent Tamarone beach and the coastal path. Access via a somewhat bumpy track. Unshaded spot. Overnight stay strictly prohibited (protected coastal area).'
+    },
+    es: {
+      name: 'Maccia/Rogliano - Parking Playa de Tamarone',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Tierra / Arena',
+      description: 'Enorme parking con acceso directo a la magnífica playa de Tamarone y al sendero litoral. Acceso por una pista un poco bacheada. Lugar sin sombra. Pernocta estrictamente prohibida (zona costera protegida).'
+    },
+    de: {
+      name: 'Maccia/Rogliano - Parkplatz Strand von Tamarone',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Erde / Sand',
+      description: 'Riesiger Parkplatz mit direktem Zugang zum herrlichen Strand von Tamarone und dem Küstenpfad. Zufahrt über eine etwas holprige Piste. Kein Schatten. Übernachtung streng verboten (geschütztes Küstengebiet).'
+    }
+  },
+  'Grosseto-Prugna - Parking Plage de Capitello / Porticcio': {
+    en: {
+      name: 'Grosseto-Prugna - Capitello Beach / Porticcio Parking',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Dirt / Sand',
+      description: 'Parking in front of the beach, a 3-minute walk from shops and restaurants. Very steep access to be approached carefully in a motorhome. Superb view of the Gulf of Ajaccio and the Genoese tower. Overnight stay prohibited.'
+    },
+    es: {
+      name: 'Grosseto-Prugna - Parking Playa de Capitello / Porticcio',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Tierra / Arena',
+      description: 'Parking frente a la playa, a 3 min a pie de comercios y restaurantes. Acceso muy empinado, abordar con precaución en autocaravana. Magníficas vistas al golfo de Ajaccio y la torre genovesa. Pernocta prohibida.'
+    },
+    de: {
+      name: 'Grosseto-Prugna - Parkplatz Strand von Capitello / Porticcio',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Erde / Sand',
+      description: 'Parkplatz direkt am Strand, 3 Gehminuten von Geschäften und Restaurants. Sehr steile Zufahrt, mit dem Wohnmobil vorsichtig anfahren. Herrlicher Blick auf den Golf von Ajaccio und den Genueserturm. Übernachtung verboten.'
+    }
+  },
+  'Corte - Parking de l\'Université': {
+    en: {
+      name: 'Corte - University Parking',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Asphalt',
+      description: 'Large, spacious paved parking located at the University of Corsica, easy to access. Convenient for daytime parking and visiting Corte. Overnight stay not allowed.'
+    },
+    es: {
+      name: 'Corte - Parking de la Universidad',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Asfalto',
+      description: 'Gran parking asfaltado y espacioso situado en la Universidad de Córcega, de fácil acceso. Práctico para aparcar de día y visitar Corte. Pernocta no autorizada.'
+    },
+    de: {
+      name: 'Corte - Universitäts-Parkplatz',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Asphalt',
+      description: 'Großer, geräumiger Asphaltparkplatz an der Universität von Korsika, leicht zugänglich. Praktisch zum Tagesparken und für den Besuch von Corte. Übernachtung nicht erlaubt.'
+    }
+  },
+  'Corte - Parking IUT (Belvédère)': {
+    en: {
+      name: 'Corte - IUT Parking (Viewpoint)',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Asphalt',
+      description: 'Large terraced parking on the heights of the town, offering an unobstructed panorama over Corte and the surrounding peaks. Scenic balcony ideal for a daytime break. Overnight stay prohibited.'
+    },
+    es: {
+      name: 'Corte - Parking IUT (Mirador)',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Asfalto',
+      description: 'Gran parking en terrazas en lo alto de la ciudad, con una panorámica impresionante de Corte y los relieves cercanos. Balcón panorámico ideal para una pausa diurna. Pernocta prohibida.'
+    },
+    de: {
+      name: 'Corte - IUT-Parkplatz (Aussichtspunkt)',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Asphalt',
+      description: 'Großer Terrassenparkplatz oberhalb der Stadt mit freiem Panoramablick auf Corte und die umliegenden Berge. Ideal für eine Pause tagsüber. Übernachtung verboten.'
+    }
+  },
+  'Algajola - Parking de l\'Ancienne Gare': {
+    en: {
+      name: 'Algajola - Old Station Parking',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Local parking located right behind the old Algajola train station, ideal for direct access to the village and beach. Cramped layout in high season. Overnight stay not allowed.'
+    },
+    es: {
+      name: 'Algajola - Parking de la Antigua Estación',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Parking de proximidad situado justo detrás de la antigua estación de Algajola, ideal para acceso directo al pueblo y la playa. Espacio reducido en temporada alta. Pernocta no autorizada.'
+    },
+    de: {
+      name: 'Algajola - Parkplatz am alten Bahnhof',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Asphalt / Schotter',
+      description: 'Nahparkplatz direkt hinter dem alten Bahnhof von Algajola, ideal für direkten Zugang zu Dorf und Strand. In der Hochsaison eng. Übernachtung nicht erlaubt.'
+    }
+  },
+  'Propriano - Parking Gratuit': {
+    en: {
+      name: 'Propriano - Free Parking',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free and easy-to-access parking in Propriano, often less crowded and very pleasant for a stopover. Perfect for stress-free parking and visiting the town. Overnight stay not recommended.'
+    },
+    es: {
+      name: 'Propriano - Parking Gratuito',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Parking gratuito y de fácil acceso en Propriano, a menudo menos concurrido y muy agradable para una parada. Perfecto para aparcar sin estrés y visitar la ciudad. Pernocta no recomendada.'
+    },
+    de: {
+      name: 'Propriano - Kostenloser Parkplatz',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenloser, gut zugänglicher Parkplatz in Propriano, oft weniger voll und sehr angenehm für einen Stopp. Perfekt zum entspannten Parken und Stadtbesuch. Übernachtung nicht empfohlen.'
+    }
+  },
+  'Propriano - Parking Entrée Nord': {
+    en: {
+      name: 'Propriano - North Entrance Parking',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Easily accessible parking at the town entrance, no height barrier. Easy access for all motorhomes and vans. Convenient for a daytime stop. Overnight stay not allowed.'
+    },
+    es: {
+      name: 'Propriano - Parking Entrada Norte',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Parking de fácil acceso a la entrada de la ciudad, sin gálibo de altura. Acceso sencillo para todas las autocaravanas y furgonetas. Práctico para una parada de día. Pernocta no autorizada.'
+    },
+    de: {
+      name: 'Propriano - Parkplatz Nordeingang',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Asphalt / Schotter',
+      description: 'Leicht zugänglicher Parkplatz am Ortseingang ohne Höhenbeschränkung. Einfache Zufahrt für alle Wohnmobile und Vans. Praktisch für einen Tagesstopp. Übernachtung nicht erlaubt.'
+    }
+  },
+  'Propriano - Parking Plaine du Valinco (Centre-ville)': {
+    en: {
+      name: 'Propriano - Plaine du Valinco Parking (City Center)',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Dirt / Unmarked',
+      description: 'Large free parking space right in the city center, steps from shops and the beach. No height barrier and very simple access. Field/dirt terrain without ground markings (free parking). Useful for daytime stops. Overnight stay not allowed.'
+    },
+    es: {
+      name: 'Propriano - Parking Plaine du Valinco (Centro)',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Tierra / Sin delimitar',
+      description: 'Gran espacio de estacionamiento gratuito en pleno centro, a un paso de comercios y playa. Sin barrera de altura y acceso muy sencillo. Terreno de tierra sin marcas en el suelo. Útil para parar de día. Pernocta no autorizada.'
+    },
+    de: {
+      name: 'Propriano - Parkplatz Plaine du Valinco (Zentrum)',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Erde / Unmarkiert',
+      description: 'Große kostenlose Parkfläche mitten im Zentrum, wenige Schritte von Geschäften und Strand. Keine Höhenbeschränkung, sehr einfache Zufahrt. Erd-/Feldgelände ohne Markierungen. Praktisch für tagsüber. Übernachtung nicht erlaubt.'
+    }
+  },
+  'Propriano - Parking du Port (Place des Corses)': {
+    en: {
+      name: 'Propriano - Port Parking (Place des Corses)',
+      price: 'Free',
+      stay: 'Day and night (Tolerated)',
+      ground: 'Asphalt',
+      description: 'Very convenient port parking 200 m from the ferry terminals and close to the city center. No height barrier and very easy access. Superb view of the sea and sunset. Overnight stay tolerated by the municipality, ideal while waiting for a ferry departure the next morning.'
+    },
+    es: {
+      name: 'Propriano - Parking del Puerto (Place des Corses)',
+      price: 'Gratis',
+      stay: 'Día y noche (Tolerado)',
+      ground: 'Asfalto',
+      description: 'Parking del puerto muy práctico a 200 m de los embarques del ferry y cerca del centro. Sin barrera de altura y acceso muy fácil. Magníficas vistas al mar y al atardecer. Pernocta tolerada por el municipio, ideal para esperar el ferry a la mañana siguiente.'
+    },
+    de: {
+      name: 'Propriano - Hafenparkplatz (Place des Corses)',
+      price: 'Kostenlos',
+      stay: 'Tag und Nacht (Toleriert)',
+      ground: 'Asphalt',
+      description: 'Sehr praktischer Hafenparkplatz 200 m von den Fähranlegern und nahe dem Zentrum. Keine Höhenbeschränkung, sehr einfache Zufahrt. Herrlicher Blick auf Meer und Sonnenuntergang. Übernachtung von der Gemeinde toleriert, ideal vor einer Fährabfahrt am nächsten Morgen.'
+    }
+  },
+  'Ghisonaccia - Spot Nature Piste du Maquis': {
+    en: {
+      name: 'Ghisonaccia - Maquis Track Nature Spot',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Dirt / Stones',
+      description: 'Quiet natural clearing in the maquis, accessible via a dirt track. ACCESS WARNING: Narrow, bumpy dirt track lined with branches. Reserved for vans and compact campervans. Not suitable for coachbuilt or A-class motorhomes. Daytime stop only.'
+    },
+    es: {
+      name: 'Ghisonaccia - Spot Natural Pista del Maquis',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Tierra / Piedras',
+      description: 'Claro natural y tranquilo en pleno maquis, accesible por pista de tierra. ATENCIÓN ACCESO: Pista estrecha, bacheada y con ramas. Reservado para furgonetas y campers compactas. No apto para autocaravanas perfiladas o integrales. Solo parada diurna.'
+    },
+    de: {
+      name: 'Ghisonaccia - Naturplatz Maquis-Piste',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Erde / Steine',
+      description: 'Ruhige natürliche Lichtung mitten in der Macchia, erreichbar über eine Erdpiste. ZUFAHRTSHINWEIS: Schmale, holprige Piste mit Ästen. Nur für Vans und kompakte Kastenwagen. Für teil- oder vollintegrierte Wohnmobile ungeeignet. Nur Tagesstopp.'
+    }
+  },
+  'Ghisonaccia - Parking de la Plage': {
+    en: {
+      name: 'Ghisonaccia - Beach Parking',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Ghisonaccia beach parking located along Route de la Mer, ideal for direct access to the coast. Easy access without height barrier for all motorhomes. Perfect for a daytime stop or a swim. Overnight stay not allowed (coastal area).'
+    },
+    es: {
+      name: 'Ghisonaccia - Parking de la Playa',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Parking de la playa de Ghisonaccia situado en la Route de la Mer, ideal para acceso directo al litoral. Fácil acceso sin barrera de altura para todas las autocaravanas. Perfecto para una parada diurna o baño. Pernocta no autorizada (zona costera).'
+    },
+    de: {
+      name: 'Ghisonaccia - Strandparkplatz',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Asphalt / Schotter',
+      description: 'Strandparkplatz von Ghisonaccia an der Route de la Mer, ideal für direkten Zugang zur Küste. Einfache Zufahrt ohne Höhenbeschränkung für alle Wohnmobile. Perfekt für einen Tagesstopp oder zum Baden. Übernachtung nicht erlaubt (Küstenzone).'
+    }
+  },
+  'Sartène - Plage de Morta': {
+    en: {
+      name: 'Sartène - Morta Beach',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Dirt / Hard sand',
+      description: 'Magnificent natural site with coarse sand beach and beautiful seabed. Starting point for hikes. ACCESS WARNING: Dirt track of about 3 km with potholes and washboard surface. Drive at walking pace and avoid low-clearance vehicles. Daytime stop only, overnight prohibited.'
+    },
+  },
+  'Aire de camping-cars de Bourg-en-Bresse': {
+    en: {
+      name: 'Bourg-en-Bresse Motorhome Area',
+      price: 'Free',
+      stay: 'Day and night parking allowed',
+      ground: 'Compacted gravel',
+      description: 'Area close to the city center, quiet place at night. Service terminal and convenient pitches.'
+    },
+    es: {
+      name: 'Área de autocaravanas de Bourg-en-Bresse',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno y nocturno autorizado',
+      ground: 'Estabilizado',
+      description: 'Área cerca del centro, lugar tranquilo por la noche. Borne de servicios y plazas prácticas.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz Bourg-en-Bresse',
+      price: 'Kostenlos',
+      stay: 'Tag- und Nachtparken erlaubt',
+      ground: 'Schotter',
+      description: 'Stellplatz nahe dem Stadtzentrum, nachts ruhiger Ort. Versorgungssäule und praktische Plätze.'
+    }
+  },
+  'Aire de camping-cars de La Chapelle-de-Guinchay': {
+    en: {
+      name: 'La Chapelle-de-Guinchay Motorhome Area',
+      price: 'Free',
+      stay: 'Day and night parking allowed',
+      ground: 'Compacted gravel',
+      description: 'Very pleasant and spacious area on the outskirts of town, lit and under video surveillance. Services provided (except electricity).'
+    },
+    es: {
+      name: 'Área de autocaravanas de La Chapelle-de-Guinchay',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno y nocturno autorizado',
+      ground: 'Estabilizado',
+      description: 'Área muy agradable y espaciosa en la periferia de la ciudad, iluminada y con videovigilancia. Servicios disponibles (excepto electricidad).'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz La Chapelle-de-Guinchay',
+      price: 'Kostenlos',
+      stay: 'Tag- und Nachtparken erlaubt',
+      ground: 'Schotter',
+      description: 'Sehr angenehmer und geräumiger Platz am Stadtrand, beleuchtet und videoüberwacht. Versorgung vorhanden (außer Strom).'
+    }
+  },
+  'Parking du Musée des Maisons Comtoises': {
+    en: {
+      name: 'Musée des Maisons Comtoises Parking',
+      price: 'Free parking / Water paid by token',
+      stay: 'Day and night parking allowed',
+      ground: 'Large meadow / Sloped ground',
+      description: 'Large grassy parking on sloped ground near the museum. Service terminal with paid water by token available at the museum (note: seasonal opening of the museum).'
+    },
+    es: {
+      name: 'Parking del Museo des Maisons Comtoises',
+      price: 'Estacionamiento gratis / Agua de pago con ficha',
+      stay: 'Estacionamiento diurno y nocturno autorizado',
+      ground: 'Gran pradera / Terreno en pendiente',
+      description: 'Gran parking de hierba en terreno inclinado cerca del museo. Borne de servicios con agua de pago mediante ficha disponible en el museo (atención: apertura estacional del museo).'
+    },
+    de: {
+      name: 'Parkplatz Musée des Maisons Comtoises',
+      price: 'Kostenloses Parken / Wasser kostenpflichtig per Jeton',
+      stay: 'Tag- und Nachtparken erlaubt',
+      ground: 'Große Wiese / Abschüssiges Gelände',
+      description: 'Großer Gras-Parkplatz auf abschüssigem Gelände nahe dem Museum. Versorgungssäule mit kostenpflichtigem Wasser per Jeton am Museum verfügbar (Achtung: saisonale Öffnung des Museums).'
+    }
+  },
+  'Aire de camping-cars de Dudelange': {
+    en: {
+      name: 'Dudelange Motorhome Area',
+      price: 'Free (Parking and services)',
+      stay: 'Parking limited to 48h maximum',
+      ground: 'Compacted gravel',
+      description: 'Free 8-space area close to the city center, shops, restaurants, and public transport. Mandatory registration via the QR code on the sign near the services (name and email required).'
+    },
+    es: {
+      name: 'Área de autocaravanas de Dudelange',
+      price: 'Gratis (Estacionamiento y servicios)',
+      stay: 'Estacionamiento limitado a 48h máximo',
+      ground: 'Estabilizado',
+      description: 'Área gratuita de 8 plazas cerca del centro, comercios, restaurantes y transporte. Registro obligatorio mediante el código QR del cartel junto a los servicios (nombre y correo electrónico requeridos).'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz Dudelange',
+      price: 'Kostenlos (Parken und Service)',
+      stay: 'Parken auf maximal 48 Std. begrenzt',
+      ground: 'Schotter',
+      description: 'Kostenloser Platz mit 8 Stellplätzen nahe Stadtzentrum, Geschäften, Restaurants und Nahverkehr. Pflichtanmeldung über den QR-Code auf dem Schild bei der Versorgung (Name und E-Mail erforderlich).'
+    }
+  },
+  'Aire de camping-cars de Rodemack': {
+    en: {
+      name: 'Rodemack Motorhome Area',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Unpaved / Dirt and grass',
+      description: 'Huge free area above the listed medieval village. Quiet night. Electricity available on the terminal. Water shut off during the coldest months. Warning: very little or no mobile network.'
+    },
+    es: {
+      name: 'Área de autocaravanas de Rodemack',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Sin pavimentar / Tierra y hierba',
+      description: 'Enorme área gratuita sobre el pueblo medieval clasificado. Noche tranquila. Electricidad disponible en el borne. Agua cortada durante los meses más fríos. Atención: muy poca o ninguna cobertura móvil.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz Rodemack',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Unbefestigt / Erde und Gras',
+      description: 'Riesiger kostenloser Platz oberhalb des denkmalgeschützten mittelalterlichen Dorfes. Ruhige Nacht. Strom an der Säule verfügbar. Wasser in den kältesten Monaten abgestellt. Achtung: sehr wenig oder kein Mobilfunknetz.'
+    }
+  },
+  'Aire de camping-cars de Koerich': {
+    en: {
+      name: 'Koerich Motorhome Area',
+      price: 'Free parking / Water and electricity paid by coin meter',
+      stay: 'Overnight allowed',
+      ground: 'Paved ground / Stable pitches with greenery',
+      description: 'A green and very quiet environment hosting 4 perfectly leveled paved pitches, separated by light hedges for added privacy. The site offers large picnic tables and direct access to local heritage (feudal castle, church, and forest hiking trails). Service terminal with anti-waste coin meter for water and electricity. Adjacent road with very little traffic.'
+    },
+    es: {
+      name: 'Área de autocaravanas de Koerich',
+      price: 'Estacionamiento gratis / Agua y electricidad de pago con monedero',
+      stay: 'Pernocta autorizada',
+      ground: 'Suelo pavimentado / Plazas estables con vegetación',
+      description: 'Un entorno verde y muy tranquilo con 4 plazas perfectamente estabilizadas sobre adoquines, separadas por ligeros setos para mayor intimidad. Dispone de grandes mesas de pícnic y acceso directo al patrimonio local (castillo feudal, iglesia y senderos por el bosque). Borne de servicios con monedero antidesperdicio para agua y luz. Carretera adyacente muy poco transitada.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz Koerich',
+      price: 'Kostenloses Parken / Wasser und Strom per Münzautomat',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Gepflasterter Boden / Stabile Plätze mit Begrünung',
+      description: 'Eine grüne und sehr ruhige Umgebung mit 4 perfekt befestigten, gepflasterten Plätzen, getrennt durch leichte Hecken für mehr Privatsphäre. Große Picknicktische und direkter Zugang zu lokalen Sehenswürdigkeiten (Feudalburg, Kirche und Waldwanderwege). Versorgungssäule mit Münzautomat für Wasser und Strom. Kaum befahrene Nebenstraße.'
+    }
+  },
+  'Aire de camping-cars de Boulaide': {
+    en: {
+      name: 'Boulaide Motorhome Area',
+      price: 'Free parking / Paid services (Water €1/100L, Electricity €0.50/kWh)',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Very pleasant and ultra-quiet setting outside the village, with almost no traffic. 4 marked pitches near a playground and starting points for hiking and mountain biking trails. Public toilets 50 m away. Open year-round. Paid services: €1 per 100L of water and €0.50 per kWh of electricity.'
+    },
+    es: {
+      name: 'Área de autocaravanas de Boulaide',
+      price: 'Estacionamiento gratis / Servicios de pago (Agua 1 €/100L, Electricidad 0,50 €/kWh)',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Entorno muy agradable y ultratranquilo a las afueras del pueblo, con tráfico casi inexistente. 4 plazas delimitadas cerca de una zona infantil y salidas de senderismo y BTT. Aseos públicos a 50 m. Abierto todo el año. Servicios de pago: 1 € los 100L de agua y 0,50 € el kWh de electricidad.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz Boulaide',
+      price: 'Kostenloses Parken / Kostenpflichtiger Service (Wasser 1 €/100L, Strom 0,50 €/kWh)',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Sehr angenehme und äußerst ruhige Lage außerhalb des Dorfes mit kaum Verkehr. 4 markierte Plätze nahe einem Spielplatz sowie Wander- und MTB-Wegen. Öffentliche Toiletten 50 m entfernt. Ganzjährig geöffnet. Kostenpflichtiger Service: 1 € pro 100L Wasser und 0,50 € pro kWh Strom.'
+    }
+  },
+  'Aire de camping-cars de Namur': {
+    en: {
+      name: 'Namur Motorhome Area',
+      price: 'Free parking / Paid services',
+      stay: 'Overnight allowed',
+      ground: 'Slightly sloped (leveling blocks required)',
+      description: 'Spot for about 5 motorhomes, slightly sloped but manageable with leveling blocks. A short walk from the center of the lovely university city of Namur (reachable in 15 minutes along the towpath or in season via the "La Namourette" river shuttle at €0.50 per stop). Large weekly market on Saturdays. Large trash bin on site. Full Flot Bleu terminal (water and waste disposal) entirely paid (€7.50 for 20 minutes).'
+    },
+    es: {
+      name: 'Área de autocaravanas de Namur',
+      price: 'Estacionamiento gratis / Servicios de pago',
+      stay: 'Pernocta autorizada',
+      ground: 'Ligeramente en pendiente (calzos necesarios)',
+      description: 'Plaza para unas 5 autocaravanas, ligeramente inclinada pero manejable con calzos. A pocos pasos del centro de la bonita ciudad universitaria de Namur (a 15 minutos por el camino de sirga o en temporada con la lanzadera fluvial "La Namourette" a 0,50 € por parada). Gran mercado semanal los sábados. Contenedor grande en el sitio. Borne Flot Bleu global (agua y vaciado) de pago (7,50 € por 20 minutos).'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz Namur',
+      price: 'Kostenloses Parken / Kostenpflichtiger Service',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Leicht abschüssig (Auffahrkeile erforderlich)',
+      description: 'Platz für ca. 5 Wohnmobile, leicht abschüssig, aber mit Keilen gut ausgleichbar. Wenige Schritte vom Zentrum der schönen Universitätsstadt Namur (in 15 Minuten über den Treidelpfad oder saisonal mit dem Fluss-Shuttle „La Namourette“ für 0,50 € pro Halt). Großer Wochenmarkt am Samstag. Großer Mülleimer vor Ort. Flot-Bleu-Säule (Wasser und Entsorgung) komplett kostenpflichtig (7,50 € für 20 Minuten).'
+    }
+  },
+  'Aire de camping-car - Kelmis': {
+    en: {
+      name: 'Motorhome Area - Kelmis',
+      price: 'Free parking / Paid services (€1 / 2 kWh, €1 water)',
+      stay: '24h max',
+      ground: 'Compacted gravel / Paved',
+      description: 'Free 7-space area located in the village, allowed for 24h. Right next to a park with a playground, basketball court, and ping-pong table. Free public toilets on site. Small trash bin and glass recycling containers on the adjacent parking lot. Paid services: €1 for 2 kWh of electricity and €1 for drinking water. Disposal station available only for toilet cassettes (no grate for grey water).'
+    },
+    es: {
+      name: 'Área de autocaravanas - Kelmis',
+      price: 'Estacionamiento gratis / Servicios de pago (1 € / 2 kWh, 1 € agua)',
+      stay: '24h máx.',
+      ground: 'Estabilizado / Pavimentado',
+      description: 'Área gratuita de 7 plazas situada en el pueblo, autorizada durante 24h. Junto a un parque con zona infantil, pista de baloncesto y mesa de ping-pong. Aseos públicos gratuitos. Papelera pequeña y contenedores de vidrio en el parking adyacente. Servicios de pago: 1 € por 2 kWh de electricidad y 1 € para agua potable. Vaciado disponible solo para casetes WC (sin rejilla para aguas grises).'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Kelmis',
+      price: 'Kostenloses Parken / Kostenpflichtiger Service (1 € / 2 kWh, 1 € Wasser)',
+      stay: 'Max. 24 Std.',
+      ground: 'Schotter / Gepflastert',
+      description: 'Kostenloser Platz mit 7 Stellplätzen im Dorf, erlaubt für 24 Std. Direkt neben einem Park mit Spielplatz, Basketballfeld und Tischtennisplatte. Kostenlose öffentliche Toiletten vor Ort. Kleiner Mülleimer und Glascontainer auf dem Nachbarparkplatz. Kostenpflichtiger Service: 1 € für 2 kWh Strom und 1 € für Trinkwasser. Entsorgung nur für WC-Kassetten (kein Bodeneinlass für Grauwasser).'
+    }
+  },
+  'Gîte Équestre Le Ranch du Bel Air': {
+    en: {
+      name: 'Equestrian Lodge Le Ranch du Bel Air',
+      price: '€1 / person (Parking) | Service package €6 / night',
+      stay: 'Day and night parking',
+      ground: 'Grass / Natural ground',
+      description: 'Welcome at an equestrian facility surrounded by hills and 400 ha of forest. Many animals on site (horses, ponies, pigs, poultry, dogs, cats). Pets must be kept on a leash. Washing machine and restroom facilities on site.'
+    },
+    es: {
+      name: 'Casa Ecuestre Le Ranch du Bel Air',
+      price: '1 € / pers. (Estacionamiento) | Paquete servicios 6 € / noche',
+      stay: 'Estacionamiento diurno y nocturno',
+      ground: 'Hierba / Suelo natural',
+      description: 'Acogida en un centro ecuestre rodeado de colinas y 400 ha de bosque. Presencia de numerosos animales (caballos, ponis, cerdos, aves de corral, perros, gatos). Animales obligatoriamente atados con correa. Servicios de lavadora y sanitarios en el lugar.'
+    },
+    de: {
+      name: 'Reiterhof Le Ranch du Bel Air',
+      price: '1 € / Pers. (Parken) | Service-Pauschale 6 € / Nacht',
+      stay: 'Tag- und Nachtparken',
+      ground: 'Gras / Naturboden',
+      description: 'Empfang auf einem Reiterhof umgeben von Hügeln und 400 ha Wald. Viele Tiere vor Ort (Pferde, Ponys, Schweine, Geflügel, Hunde, Katzen). Tiere müssen zwingend an der Leine geführt werden. Waschmaschine und Sanitäranlagen vorhanden.'
+    }
+  },
+  'Château du Payre': {
+    en: {
+      name: 'Château du Payre',
+      price: 'Free',
+      stay: 'Daytime parking only / 5 spaces',
+      ground: 'Compacted gravel / Grass',
+      description: '40-hectare family vineyard located a few kilometers south of Bordeaux. Estate tour, cellar discovery, and wine tasting.'
+    },
+    es: {
+      name: 'Château du Payre',
+      price: 'Gratis',
+      stay: 'Solo estacionamiento diurno / 5 plazas',
+      ground: 'Suelo estabilizado / Hierba',
+      description: 'Viñedo familiar de 40 hectáreas situado a pocos kilómetros al sur de Burdeos. Visita a la bodega, recorrido por los viñedos y cata de vinos.'
+    },
+    de: {
+      name: 'Château du Payre',
+      price: 'Kostenlos',
+      stay: 'Nur Tagesparken / 5 Plätze',
+      ground: 'Schotter / Gras',
+      description: 'Familienweingut mit 40 Hektar Rebfläche wenige Kilometer südlich von Bordeaux. Besichtigung des Weinguts, Entdeckung der Weinkeller und Weinprobe.'
+    }
+  },
+  'Clos Maine Gravereau (EARL Paillet et Fils)': {
+    en: {
+      name: 'Clos Maine Gravereau (EARL Paillet et Fils)',
+      price: 'Free',
+      stay: 'Day and night parking allowed (5 spaces)',
+      ground: 'Asphalt or lawn',
+      description: 'Family vineyard. Cellar tour, wine tasting. Free access to water, electricity, and waste disposal (grey water and toilet cassettes).'
+    },
+    es: {
+      name: 'Clos Maine Gravereau (EARL Paillet et Fils)',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno y nocturno autorizado (5 plazas)',
+      ground: 'Asfalto o césped',
+      description: 'Viñedo familiar. Visita a la bodega y cata de vinos. Acceso gratuito a agua, electricidad y vaciado (aguas residuales y casetes).'
+    },
+    de: {
+      name: 'Clos Maine Gravereau (EARL Paillet et Fils)',
+      price: 'Kostenlos',
+      stay: 'Tag- und Nachtparken erlaubt (5 Plätze)',
+      ground: 'Asphalt oder Rasen',
+      description: 'Familienweingut. Kellerführung und Weinprobe. Kostenloser Zugang zu Wasser, Strom und Entsorgung (Abwasser und Kassetten).'
+    }
+  },
+  'La Ferme Fromagère de Suscinio (Tomme de Rhuys)': {
+    en: {
+      name: 'Suscinio Cheese Farm (Tomme de Rhuys)',
+      price: 'Free',
+      stay: 'Day and night parking allowed (20 spaces)',
+      ground: 'Grass / Lawn',
+      description: 'Production of Tomme de Rhuys cheese. Free day and night parking, restaurant on site, bread and pastry ordering available. Close to Suscinio Castle.'
+    },
+    es: {
+      name: 'Granja Quesera de Suscinio (Tomme de Rhuys)',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno y nocturno autorizado (20 plazas)',
+      ground: 'Hierba / Césped',
+      description: 'Elaboración del queso Tomme de Rhuys. Parking gratuito día y noche, restaurante en el lugar, posibilidad de encargar pan y bollería. Cerca del castillo de Suscinio.'
+    },
+    de: {
+      name: 'Käserei-Bauernhof Suscinio (Tomme de Rhuys)',
+      price: 'Kostenlos',
+      stay: 'Tag- und Nachtparken erlaubt (20 Plätze)',
+      ground: 'Gras / Rasen',
+      description: 'Herstellung des Käses Tomme de Rhuys. Kostenloses Tag- und Nachtparken, Restaurant vor Ort, Bestellung von Brot und Gebäck möglich. Nahe Schloss Suscinio.'
+    }
+  },
+  'EARL Marion (Chantier Ostréicole)': {
+    en: {
+      name: 'EARL Marion (Oyster Farm)',
+      price: 'Free',
+      stay: 'Day and night parking allowed (5 spaces)',
+      ground: 'Packed earth / Gravel',
+      description: 'Oyster farm (oysters, mussels, cockles). Sales and tasting on site with sea view. Phone reservation recommended.'
+    },
+    es: {
+      name: 'EARL Marion (Explotación Ostrícola)',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno y nocturno autorizado (5 plazas)',
+      ground: 'Tierra apisonada / Grava',
+      description: 'Granja ostrícola (ostras, mejillones, berberechos). Venta y degustación en el lugar con vistas al mar. Se recomienda reserva telefónica.'
+    },
+    de: {
+      name: 'EARL Marion (Austernzucht)',
+      price: 'Kostenlos',
+      stay: 'Tag- und Nachtparken erlaubt (5 Plätze)',
+      ground: 'Festgestampfte Erde / Kies',
+      description: 'Austernfarm (Austern, Muscheln, Herzmuscheln). Verkauf und Verkostung vor Ort mit Meerblick. Telefonische Reservierung empfohlen.'
+    }
+  },
+  'Vignoble Vacy (Charlotte & Yohann Welvaert)': {
+    en: {
+      name: 'Vignoble Vacy (Charlotte & Yohann Welvaert)',
+      price: 'Free',
+      stay: 'Day and night parking allowed (5 spaces)',
+      ground: 'Packed earth / Grass',
+      description: 'Family winery near Saint-Lambert-du-Lattay. Anjou wine tasting on site, walking and cycling routes through the vineyards.'
+    },
+    es: {
+      name: 'Vignoble Vacy (Charlotte & Yohann Welvaert)',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno y nocturno autorizado (5 plazas)',
+      ground: 'Tierra apisonada / Hierba',
+      description: 'Bodega familiar cerca de Saint-Lambert-du-Lattay. Cata de vinos de Anjou en el lugar, rutas a pie y en bici por los viñedos.'
+    },
+    de: {
+      name: 'Vignoble Vacy (Charlotte & Yohann Welvaert)',
+      price: 'Kostenlos',
+      stay: 'Tag- und Nachtparken erlaubt (5 Plätze)',
+      ground: 'Festgestampfte Erde / Gras',
+      description: 'Familienweingut nahe Saint-Lambert-du-Lattay. Verkostung von Anjou-Weinen vor Ort, Wander- und Radwege durch die Weinberge.'
+    }
+  },
+  'L\'Autruche de Laurette': {
+    en: {
+      name: 'L\'Autruche de Laurette',
+      price: 'Free',
+      stay: 'Day and night parking allowed (10 spaces)',
+      ground: 'Grass / Compacted earth',
+      description: 'Parking opposite the educational farm. Farm tour, local product sales, tasting upon reservation in summer. 5 minutes from the sea.'
+    },
+    es: {
+      name: 'L\'Autruche de Laurette',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno y nocturno autorizado (10 plazas)',
+      ground: 'Hierba / Tierra estabilizada',
+      description: 'Parking frente a la granja educativa. Visita a la granja, venta de productos locales, degustación con reserva en verano. A 5 minutos del mar.'
+    },
+    de: {
+      name: 'L\'Autruche de Laurette',
+      price: 'Kostenlos',
+      stay: 'Tag- und Nachtparken erlaubt (10 Plätze)',
+      ground: 'Gras / Befestigte Erde',
+      description: 'Parkplatz gegenüber dem Erlebnisbauernhof. Hofführung, Verkauf regionaler Produkte, Verkostung auf Reservierung im Sommer. 5 Minuten vom Meer.'
+    }
+  },
+  'Gaec Le Chapeau Rouge': {
+    en: {
+      name: 'Gaec Le Chapeau Rouge',
+      price: 'Free',
+      stay: 'Day and night parking allowed (5 spaces)',
+      ground: 'Gravel / Compacted earth',
+      description: 'Warm welcome by the breeders. Sales of Parthenaise beef and local farm products. Tour of the farm and cows.'
+    },
+    es: {
+      name: 'Gaec Le Chapeau Rouge',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno y nocturno autorizado (5 plazas)',
+      ground: 'Grava / Tierra estabilizada',
+      description: 'Cálida acogida por parte de los ganaderos. Venta de carne de vacuno de raza partenaise y productos locales. Visita a la granja y las vacas.'
+    },
+    de: {
+      name: 'Gaec Le Chapeau Rouge',
+      price: 'Kostenlos',
+      stay: 'Tag- und Nachtparken erlaubt (5 Plätze)',
+      ground: 'Kies / Befestigte Erde',
+      description: 'Herzlicher Empfang durch die Züchter. Verkauf von Parthenaise-Rindfleisch und regionalen Hofprodukten. Besichtigung des Hofes und der Kühe.'
+    }
+  },
+  'Ferme / Vignoble (La Brée-les-Bains)': {
+    en: {
+      name: 'Farm / Vineyard (La Brée-les-Bains)',
+      price: 'Free',
+      stay: 'Day and night parking allowed',
+      ground: 'Compacted ground / Parking access',
+      description: 'Verified parking spot in La Brée-les-Bains, located close to agricultural areas and the coast.'
+    },
+    es: {
+      name: 'Granja / Viñedo (La Brée-les-Bains)',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno y nocturno autorizado',
+      ground: 'Suelo estabilizado / Acceso parking',
+      description: 'Plaza de estacionamiento validada en La Brée-les-Bains, situada cerca de zonas agrícolas y del litoral.'
+    },
+    de: {
+      name: 'Bauernhof / Weingut (La Brée-les-Bains)',
+      price: 'Kostenlos',
+      stay: 'Tag- und Nachtparken erlaubt',
+      ground: 'Befestigter Boden / Parkplatzzufahrt',
+      description: 'Geprüfter Stellplatz in La Brée-les-Bains, nahe landwirtschaftlichen Flächen und der Küste.'
+    }
+  },
+  'Vignoble Guérinaud': {
+    en: {
+      name: 'Vignoble Guérinaud',
+      price: 'Free',
+      stay: 'Day and night parking allowed',
+      ground: 'Compacted courtyard / Estate access',
+      description: 'Warm welcome in the heart of the vineyard. Product tasting and quiet parking.'
+    },
+    es: {
+      name: 'Vignoble Guérinaud',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno y nocturno autorizado',
+      ground: 'Patio estabilizado / Acceso finca',
+      description: 'Cálida acogida en el corazón del viñedo. Degustación de productos y estacionamiento tranquilo.'
+    },
+    de: {
+      name: 'Vignoble Guérinaud',
+      price: 'Kostenlos',
+      stay: 'Tag- und Nachtparken erlaubt',
+      ground: 'Befestigter Hof / Weingutszufahrt',
+      description: 'Herzlicher Empfang mitten im Weinberg. Produktverkostung und ruhiges Parken.'
+    }
+  },
+  'Étang de Bonnes': {
+    en: {
+      name: 'Bonnes Pond',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Grass / Flat / Tree-lined',
+      description: 'Large flat and wooded natural space by a municipal fishing pond. No specific motorhome facilities. Direct access from the D749 (no caravans allowed). Ideal spot for a quiet stop in nature.'
+    },
+    es: {
+      name: 'Estanque de Bonnes',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Hierba / Llano / Arbolado',
+      description: 'Gran espacio natural llano y arbolado junto a un estanque municipal de pesca. Sin equipamiento específico para autocaravanas. Acceso directo desde la D749 (prohibido caravanas). Lugar ideal para una parada tranquila en plena naturaleza.'
+    },
+    de: {
+      name: 'Teich von Bonnes',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Gras / Eben / Baumbestand',
+      description: 'Großer ebener und baumbestandener Naturplatz an einem kommunalen Angelteich. Keine speziellen Wohnmobileinrichtungen. Direkte Zufahrt von der D749 (Wohnwagen verboten). Idealer Ort für einen ruhigen Halt mitten in der Natur.'
+    }
+  },
+  'Étang Les Gours': {
+    en: {
+      name: 'Les Gours Pond',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Grass / Flat / Tree-lined',
+      description: 'Large wooded and flat fishing pond, accessible from Route de l\'Etang de Point Folle. No dedicated motorhome services. Quiet space in the heart of nature.'
+    },
+    es: {
+      name: 'Estanque Les Gours',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Hierba / Llano / Arbolado',
+      description: 'Gran estanque de pesca arbolado y llano, accesible desde la Route de l\'Etang de Point Folle. Sin servicios específicos para autocaravanas. Espacio tranquilo en plena naturaleza.'
+    },
+    de: {
+      name: 'Teich Les Gours',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Gras / Eben / Baumbestand',
+      description: 'Großer baumbestandener und ebener Angelteich, erreichbar über die Route de l\'Etang de Point Folle. Keine speziellen Wohnmobilservices. Ruhiger Platz mitten in der Natur.'
+    }
+  },
+  'Espace de loisirs La Rivière': {
+    en: {
+      name: 'La Rivière Leisure Area',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Fine gravel / Flat',
+      description: 'Large flat gravel parking for about ten vehicles, located near the leisure area and a river. Equipped with a children\'s playground, restrooms, drinking water, and trash bins.'
+    },
+    es: {
+      name: 'Área de ocio La Rivière',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Gravilla / Llano',
+      description: 'Gran parking llano de gravilla de unas diez plazas, situado cerca del área de ocio y de un río. Equipado con parque infantil, aseos, agua potable y papeleras.'
+    },
+    de: {
+      name: 'Freizeitanlage La Rivière',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Feiner Kies / Eben',
+      description: 'Großer ebener Kiesparkplatz für ca. zehn Fahrzeuge nahe dem Freizeitbereich und einem Fluss. Ausgestattet mit Kinderspielplatz, Sanitäranlagen, Trinkwasser und Mülleimern.'
+    }
+  },
+  'Canal d\'Andilly / Les Écluses': {
+    en: {
+      name: 'Andilly Canal / The Locks',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Flat / Grass / Compacted gravel',
+      description: 'Quiet spots along the canal and in a cul-de-sac near the locks. Low-traffic road, ideal for fishing, cycling along the water, and kayaking. Capacity of about 10 vehicles.'
+    },
+    es: {
+      name: 'Canal d\'Andilly / Las Esclusas',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Llano / Hierba / Estabilizado',
+      description: 'Plazas tranquilas junto al canal y en un callejón sin salida cerca de las esclusas. Vía con poco tráfico, ideal para pescar, pasear en bici junto al agua y hacer kayak. Capacidad de unos 10 vehículos.'
+    },
+    de: {
+      name: 'Canal d\'Andilly / Die Schleusen',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Eben / Gras / Schotter',
+      description: 'Ruhige Plätze entlang des Kanals und in einer Sackgasse nahe den Schleusen. Wenig befahrene Straße, ideal zum Angeln, Radfahren am Wasser und Kajakfahren. Kapazität ca. 10 Fahrzeuge.'
+    }
+  },
+  'Parking des Carrelets': {
+    en: {
+      name: 'Carrelets Parking',
+      price: 'Free',
+      stay: 'Overnight allowed off-season',
+      ground: 'Compacted gravel / Flat',
+      description: 'Spot in the heart of nature near the traditional fishing huts (carrelets), completely isolated and quiet off-season. Access suitable for large vehicles up to 5.5 tons. No services.'
+    },
+    es: {
+      name: 'Parking des Carrelets',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada fuera de temporada',
+      ground: 'Estabilizado / Llano',
+      description: 'Lugar en plena naturaleza cerca de las cabañas de pesca (carrelets), totalmente aislado y tranquilo fuera de temporada. Acceso apto para grandes vehículos hasta 5,5 toneladas. Sin servicios.'
+    },
+    de: {
+      name: 'Parkplatz des Carrelets',
+      price: 'Kostenlos',
+      stay: 'Übernachtung in der Nebensaison erlaubt',
+      ground: 'Schotter / Eben',
+      description: 'Platz mitten in der Natur nahe den traditionellen Fischerhütten (Carrelets), in der Nebensaison völlig abgeschieden und ruhig. Zufahrt für große Fahrzeuge bis 5,5 Tonnen geeignet. Keine Versorgung.'
+    }
+  },
+  'Spot Nature Fort Lupin': {
+    en: {
+      name: 'Fort Lupin Nature Spot',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Grass / Dirt / Shaded',
+      description: 'Spot opposite picnic tables, steps from Fort Lupin (open for visits from July to September, Thursday and Sunday mornings). Access to the fishing huts via a trail beneath the cannons. Grassy extension a bit further, larger and sheltered from the wind under pine trees.'
+    },
+    es: {
+      name: 'Spot Natural Fort Lupin',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Hierba / Tierra / Sombreado',
+      description: 'Lugar frente a mesas de pícnic, a un paso del Fuerte Lupin (visitable de julio a septiembre, jueves y domingos por la mañana). Acceso a las cabañas de pesca por un sendero bajo los cañones. Zona de hierba un poco más allá, más grande y protegida del viento bajo los pinos.'
+    },
+    de: {
+      name: 'Naturplatz Fort Lupin',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Gras / Erde / Schattig',
+      description: 'Platz gegenüber Picknicktischen, wenige Schritte vom Fort Lupin (Besichtigung von Juli bis September, donnerstags und sonntags morgens). Zugang zu den Fischerhütten über einen Weg unter den Kanonen. Etwas weiter eine größere Grasfläche, windgeschützt unter Pinien.'
+    }
+  },
+  'Pont Suspendu de Saint-Hippolyte': {
+    en: {
+      name: 'Saint-Hippolyte Suspension Bridge',
+      price: 'Free',
+      stay: 'Daytime parking recommended (tricky overnight)',
+      ground: 'Compacted gravel / Limited space',
+      description: 'Small space under the bridge with an exceptional viewpoint over the Charente river and the architecture of the suspension bridge and its arches. Very limited capacity (about 4 vehicles). Ideal for a stopover, caution for overnight stays.'
+    },
+    es: {
+      name: 'Puente Colgante de Saint-Hippolyte',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno recomendado (pernocta delicada)',
+      ground: 'Estabilizado / Espacio reducido',
+      description: 'Pequeño espacio bajo el puente con un mirador excepcional sobre el río Charente y la arquitectura del puente colgante y sus arcos. Capacidad muy limitada (unos 4 vehículos). Ideal para una parada, precaución para pasar la noche.'
+    },
+    de: {
+      name: 'Hängebrücke von Saint-Hippolyte',
+      price: 'Kostenlos',
+      stay: 'Tagesparken empfohlen (Übernachtung schwierig)',
+      ground: 'Schotter / Begrenzter Platz',
+      description: 'Kleiner Platz unter der Brücke mit außergewöhnlichem Blick auf die Charente sowie die Architektur der Hängebrücke und ihrer Bögen. Sehr begrenzte Kapazität (ca. 4 Fahrzeuge). Ideal für einen Stopp, Vorsicht beim Übernachten.'
+    }
+  },
+  'Canal de la Sèvre Niortaise / Charron': {
+    en: {
+      name: 'Sèvre Niortaise Canal / Charron',
+      price: 'Free',
+      stay: 'Overnight allowed and very quiet',
+      ground: 'Compacted gravel / Flat / Grassy',
+      description: 'Very quiet spot along the Sèvre Niortaise canals. Great walks ahead. Easy access from the D9 via Route du Brault. Road limited to 3.5 tons, barely 30 minutes from La Rochelle.'
+    },
+    es: {
+      name: 'Canal de la Sèvre Niortaise / Charron',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada y muy tranquila',
+      ground: 'Estabilizado / Llano / Herboso',
+      description: 'Lugar muy tranquilo a lo largo de los canales de la Sèvre Niortaise. Bonito paseo asegurado. Fácil acceso desde la D9 por la Route du Brault. Carretera limitada a 3,5 toneladas, a apenas 30 minutos de La Rochelle.'
+    },
+    de: {
+      name: 'Kanal Sèvre Niortaise / Charron',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt und sehr ruhig',
+      ground: 'Schotter / Eben / Grasig',
+      description: 'Sehr ruhiger Ort entlang der Kanäle der Sèvre Niortaise. Schöne Spaziergänge garantiert. Einfache Zufahrt von der D9 über die Route du Brault. Straße auf 3,5 Tonnen begrenzt, kaum 30 Minuten von La Rochelle entfernt.'
+    }
+  },
+  'Canal de Pomère / Bellegarde': {
+    en: {
+      name: 'Pomère Canal / Bellegarde',
+      price: 'Free',
+      stay: 'Overnight allowed and peaceful',
+      ground: 'Grass / Dirt / Shaded',
+      description: 'Quiet spot by the canal under the trees. Picnic tables and trash bins on site. Ideal for a peaceful overnight stay in nature by the water.'
+    },
+    es: {
+      name: 'Canal de Pomère / Bellegarde',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada y tranquila',
+      ground: 'Hierba / Tierra / Sombreado',
+      description: 'Lugar tranquilo junto al canal bajo los árboles. Mesas de pícnic y papeleras en el sitio. Ideal para dormir en plena naturaleza junto al agua.'
+    },
+    de: {
+      name: 'Kanal von Pomère / Bellegarde',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt und friedlich',
+      ground: 'Gras / Erde / Schattig',
+      description: 'Ruhiger Platz am Kanal unter Bäumen. Picknicktische und Mülleimer vor Ort. Ideal für eine friedliche Nacht in der Natur direkt am Wasser.'
+    }
+  },
+  'Halte Nature D12 / Villesèque': {
+    en: {
+      name: 'Nature Stop D12 / Villesèque',
+      price: 'Free',
+      stay: 'Day and night parking',
+      ground: 'Dirt / Gravel / Grass',
+      description: 'Large space along a quiet road (D12) in the heart of nature. Very accessible spot for all vehicle sizes with generous capacity. Direct access to hiking trails and cycling paths.'
+    },
+    es: {
+      name: 'Parada Natural D12 / Villesèque',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno y nocturno',
+      ground: 'Tierra / Grava / Hierba',
+      description: 'Amplio espacio junto a una carretera poco transitada (D12) en plena naturaleza. Lugar muy accesible para todo tipo de vehículos con buena capacidad. Salida directa a senderos de senderismo y carriles bici.'
+    },
+    de: {
+      name: 'Natur-Rastplatz D12 / Villesèque',
+      price: 'Kostenlos',
+      stay: 'Tag- und Nachtparken',
+      ground: 'Erde / Kies / Gras',
+      description: 'Große Fläche an einer wenig befahrenen Straße (D12) mitten in der Natur. Sehr gut zugänglich für alle Fahrzeuggrößen mit viel Platz. Direkter Einstieg in Wander- und Radwege.'
+    }
+  },
+  'Parking de l\'Aire de Pique-Nique du Marais': {
+    en: {
+      name: 'Marais Picnic Area Parking',
+      price: 'Free',
+      stay: 'Overnight possible (discreet parking)',
+      ground: 'Compacted gravel / Grassy / Flat',
+      description: 'Large quiet parking with 10 to 15 spaces located at the entrance of a green marsh, ideal for walks on the greenway and proximity to the ornithological park. Many picnic tables available. No motorhome services.'
+    },
+    es: {
+      name: 'Parking del Área de Pícnic del Marais',
+      price: 'Gratis',
+      stay: 'Pernocta posible (estacionamiento discreto)',
+      ground: 'Estabilizado / Herboso / Llano',
+      description: 'Gran parking tranquilo de 10 a 15 plazas situado a la entrada de un marisma verde, ideal para paseos por la vía verde y cerca del parque ornitológico. Numerosas mesas de pícnic disponibles. Sin servicios para autocaravanas.'
+    },
+    de: {
+      name: 'Parkplatz Picknickplatz du Marais',
+      price: 'Kostenlos',
+      stay: 'Übernachtung möglich (diskretes Parken)',
+      ground: 'Schotter / Grasig / Eben',
+      description: 'Großer ruhiger Parkplatz mit 10 bis 15 Plätzen am Eingang eines grünen Sumpfgebiets, ideal für Spaziergänge auf dem Radweg und nahe dem Vogelpark. Zahlreiche Picknicktische vorhanden. Keine Wohnmobilservices.'
+    }
+  },
+  'Aire de camping-car - Àrea d\'Autocaravanes l\'Aldea': {
+    en: {
+      name: 'Motorhome Area - Àrea d\'Autocaravanes l\'Aldea',
+      price: 'Free',
+      stay: 'Overnight allowed / Quiet',
+      ground: 'Compacted gravel / Next to cycle path',
+      description: 'Lovely spot provided by the municipality, very well laid out. Located next to a cycle path lined with olive trees. Overnight stays allowed. Completely free services (water and waste disposal).'
+    },
+    es: {
+      name: 'Área de autocaravanas - Àrea d\'Autocaravanes l\'Aldea',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada / Tranquilo',
+      ground: 'Estabilizado / Junto al carril bici',
+      description: 'Bonito lugar cedido por el municipio, muy bien acondicionado. Situado junto a un carril bici bordeado de olivos. Pernocta autorizada. Servicios totalmente gratuitos (agua y vaciados).'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Àrea d\'Autocaravanes l\'Aldea',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt / Ruhig',
+      ground: 'Schotter / Am Radweg',
+      description: 'Schöner, sehr gut angelegter Platz der Gemeinde. Direkt neben einem von Olivenbäumen gesäumten Radweg. Übernachtung erlaubt. Komplett kostenlose Versorgung (Wasser und Entsorgung).'
+    }
+  },
+  'Aire de camping-car - Malestroit': {
+    en: {
+      name: 'Motorhome Area - Malestroit',
+      price: 'Free',
+      stay: 'Overnight allowed / Open year-round',
+      ground: 'Compacted gravel / Clean',
+      description: 'Municipal service area very well located and clean, ideal for visiting the village. Overnight stays allowed. 100% free services and parking.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Malestroit',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada / Abierto todo el año',
+      ground: 'Estabilizado / Limpio',
+      description: 'Área de servicios municipal muy bien situada y limpia, ideal para visitar el pueblo. Pernocta autorizada. Servicios y estacionamiento 100 % gratuitos.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Malestroit',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt / Ganzjährig geöffnet',
+      ground: 'Schotter / Sauber',
+      description: 'Sehr gut gelegene und saubere kommunale Versorgungsstation, ideal für den Dorfbesuch. Übernachtung erlaubt. Service und Parken 100 % kostenlos.'
+    }
+  },
+  'Aire de camping-car - Yecla': {
+    en: {
+      name: 'Motorhome Area - Yecla',
+      price: 'Free',
+      stay: 'Overnight allowed (72h max)',
+      ground: 'Slightly sloped (leveling blocks required)',
+      description: 'Area located right in the center between the two stations (72-hour limit max). Quiet neighborhood, slightly busier in August. Free parking with overnight stay allowed. Pitches slightly sloped (bring leveling blocks). Free water and waste disposal services.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Yecla',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (72h máx.)',
+      ground: 'Ligeramente en pendiente (calzos necesarios)',
+      description: 'Área situada en pleno centro entre las dos estaciones (límite 72 horas máx.). Barrio tranquilo, algo más concurrido en agosto. Estacionamiento gratuito con pernocta autorizada. Plazas ligeramente inclinadas (llevar calzos). Servicios de agua y vaciado gratuitos.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Yecla',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (max. 72 Std.)',
+      ground: 'Leicht abschüssig (Auffahrkeile erforderlich)',
+      description: 'Stellplatz mitten im Zentrum zwischen den beiden Bahnhöfen (max. 72 Std.). Ruhiges Viertel, im August etwas belebter. Kostenloses Parken mit erlaubter Übernachtung. Plätze leicht abschüssig (Keile mitbringen). Wasser und Entsorgung kostenlos.'
+    }
+  },
+  'Aire de camping-car - Pontchâteau': {
+    en: {
+      name: 'Motorhome Area - Pontchâteau',
+      price: 'Free parking and waste disposal / Paid water',
+      stay: 'Overnight allowed (48h max)',
+      ground: 'Compacted gravel / Shaded along the Brivet',
+      description: 'Large, very pleasant municipal parking area by the water, close to the town center, a park, and a fitness trail. Overnight stays allowed (limited to 48h). Close to the railway line. Free waste disposal, paid water refill.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Pontchâteau',
+      price: 'Estacionamiento y vaciado gratis / Agua de pago',
+      stay: 'Pernocta autorizada (48h máx.)',
+      ground: 'Estabilizado / Sombreado junto al Brivet',
+      description: 'Gran área de estacionamiento municipal muy agradable junto al agua, cerca del centro, un parque y un circuito biosaludable. Pernocta autorizada (limitada a 48h). Proximidad de la línea ferroviaria. Vaciado gratuito, recarga de agua de pago.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Pontchâteau',
+      price: 'Parken und Entsorgung kostenlos / Wasser kostenpflichtig',
+      stay: 'Übernachtung erlaubt (max. 48 Std.)',
+      ground: 'Schotter / Schattig am Ufer des Brivet',
+      description: 'Großer, sehr angenehmer kommunaler Stellplatz am Wasser, nahe Zentrum, Park und Trimmpfad. Übernachtung erlaubt (max. 48 Std.). Nähe zur Bahnlinie. Entsorgung kostenlos, Frischwasser kostenpflichtig.'
+    }
+  },
+  'Parking - Station OLA Energy Jemâa-Shaim': {
+    en: {
+      name: 'Parking - OLA Energy Station Jemâa-Shaim',
+      price: '20 DH (~€2)',
+      stay: 'Overnight allowed (5 spaces max)',
+      ground: 'Compacted gravel / Sheltered spaces at the back',
+      description: 'Parking behind the OLA Energy gas station building (20 dirhams per night). Good welcome, 2 sheltered spaces and open pitches (5 spaces total). Height limited to 3.30 m.'
+    },
+    es: {
+      name: 'Parking - Estación OLA Energy Jemâa-Shaim',
+      price: '20 DH (~2 €)',
+      stay: 'Pernocta autorizada (5 plazas máx.)',
+      ground: 'Estabilizado / Espacios cubiertos detrás',
+      description: 'Estacionamiento detrás del edificio de la gasolinera OLA Energy (20 dirhams por noche). Buena acogida, 2 espacios cubiertos y plazas libres (5 plazas en total). Altura limitada a 3,30 m.'
+    },
+    de: {
+      name: 'Parkplatz - Tankstelle OLA Energy Jemâa-Shaim',
+      price: '20 DH (~2 €)',
+      stay: 'Übernachtung erlaubt (max. 5 Plätze)',
+      ground: 'Schotter / Überdachte Plätze hinten',
+      description: 'Parken hinter dem Gebäude der Tankstelle OLA Energy (20 Dirham pro Nacht). Freundlicher Empfang, 2 überdachte Plätze und freie Stellplätze (insgesamt 5 Plätze). Höhenbegrenzung 3,30 m.'
+    }
+  },
+  'Parking - Station-service Ouarzazate': {
+    en: {
+      name: 'Parking - Gas Station Ouarzazate',
+      price: 'Free',
+      stay: 'Overnight allowed (3 spaces max)',
+      ground: 'Compacted gravel',
+      description: 'Gas station in Ouarzazate offering a few pitches (3 spaces). Free parking and services (electric hookups and showers reported).'
+    },
+    es: {
+      name: 'Parking - Gasolinera Ouarzazate',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (3 plazas máx.)',
+      ground: 'Estabilizado',
+      description: 'Gasolinera en Ouarzazate que ofrece algunas plazas (3 plazas). Estacionamiento y servicios gratuitos (tomas eléctricas y duchas señaladas).'
+    },
+    de: {
+      name: 'Parkplatz - Tankstelle Ouarzazate',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (max. 3 Plätze)',
+      ground: 'Schotter',
+      description: 'Tankstelle in Ouarzazate mit einigen Stellplätzen (3 Plätze). Kostenloses Parken und Services (Stromanschlüsse und Duschen gemeldet).'
+    }
+  },
+  'Parking - Station Service Samir Azilal': {
+    en: {
+      name: 'Parking - Samir Gas Station Azilal',
+      price: 'Voluntary contribution',
+      stay: 'Overnight allowed',
+      ground: 'Compacted gravel',
+      description: 'Samir Gas Station on the R304. Possible to park and empty WC cassettes and grey water (leave a coin for the service). Drinking water fountain reported further toward the lake.'
+    },
+    es: {
+      name: 'Parking - Gasolinera Samir Azilal',
+      price: 'Aportación libre',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado',
+      description: 'Gasolinera Samir en la R304. Posibilidad de aparcar y vaciar casetes WC y aguas grises (dejar una moneda por el servicio). Fuente de agua potable señalada más adelante hacia el lago.'
+    },
+    de: {
+      name: 'Parkplatz - Tankstelle Samir Azilal',
+      price: 'Freiwillige Spende',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter',
+      description: 'Tankstelle Samir an der R304. Möglichkeit zu parken sowie WC-Kassetten und Grauwasser zu entleeren (eine Münze für den Service dalassen). Trinkwasserbrunnen weiter Richtung See gemeldet.'
+    }
+  },
+  'Parking - Av. do Porto de Areia': {
+    en: {
+      name: 'Parking - Av. do Porto de Areia',
+      price: 'Free',
+      stay: 'Overnight allowed',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Spacious parking ideally located in Peniche, steps from the beach and town center. Perfect for parking and spending the night in a motorhome or campervan, close to shops and walking trails.'
+    },
+    es: {
+      name: 'Parking - Av. do Porto de Areia',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Parking espacioso idealmente situado en Peniche, a un paso de la playa y del centro. Perfecto para aparcar y pasar la noche en autocaravana o furgoneta camper, cerca de comercios y paseos.'
+    },
+    de: {
+      name: 'Parkplatz - Av. do Porto de Areia',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Asphalt / Schotter',
+      description: 'Geräumiger Parkplatz in idealer Lage in Peniche, wenige Schritte von Strand und Zentrum. Perfekt zum Parken und Übernachten im Wohnmobil oder Campervan, nahe Geschäften und Spazierwegen.'
+    }
+  },
+  'Parking - Supermarché Coop Orbetello': {
+    en: {
+      name: 'Parking - Coop Supermarket Orbetello',
+      price: 'Free',
+      stay: 'Overnight allowed (~12 spaces max)',
+      ground: 'Asphalt / Flat',
+      description: 'Parking reserved for motorhomes, flat, quiet, and well-lit near the Coop supermarket. Appreciated feeling of safety. Cycle path directly nearby. Only free spot in the area.'
+    },
+    es: {
+      name: 'Parking - Supermercado Coop Orbetello',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (~12 plazas máx.)',
+      ground: 'Asfalto / Llano',
+      description: 'Parking reservado para autocaravanas, llano, tranquilo y bien iluminado cerca del supermercado Coop. Apreciada sensación de seguridad. Carril bici justo al lado. Único lugar gratuito de la zona.'
+    },
+    de: {
+      name: 'Parkplatz - Coop-Supermarkt Orbetello',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (~12 Plätze max.)',
+      ground: 'Asphalt / Eben',
+      description: 'Für Wohnmobile reservierter Parkplatz, eben, ruhig und gut beleuchtet nahe dem Coop-Supermarkt. Angenehmes Sicherheitsgefühl. Radweg direkt in der Nähe. Einziger kostenloser Platz in der Gegend.'
+    }
+  },
+  'Parking - Spot Kite Orbetello': {
+    en: {
+      name: 'Parking - Kite Spot Orbetello',
+      price: 'Free off-season',
+      stay: 'Overnight allowed',
+      ground: 'Flat ground / Shaded',
+      description: 'Flat ground with shade, located right next to the beach and kite spot. Close to the road but with a friendly vanlife vibe. Free off-season.'
+    },
+    es: {
+      name: 'Parking - Spot Kite Orbetello',
+      price: 'Gratis fuera de temporada',
+      stay: 'Pernocta autorizada',
+      ground: 'Terreno llano / Sombreado',
+      description: 'Terreno llano con sombra, situado junto a la playa y la zona de kite. Cerca de la carretera pero con buen ambiente vanlifer. Gratis fuera de temporada.'
+    },
+    de: {
+      name: 'Parkplatz - Kite-Spot Orbetello',
+      price: 'In der Nebensaison kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Ebenes Gelände / Schattig',
+      description: 'Ebenes Gelände mit Schatten, direkt neben dem Strand und dem Kite-Spot. Nahe der Straße, aber mit guter Vanlife-Atmosphäre. In der Nebensaison kostenlos.'
+    }
+  },
+  'Aire de camping-car - Biard': {
+    en: {
+      name: 'Motorhome Area - Biard',
+      price: 'Free',
+      stay: 'Day and night parking allowed',
+      ground: 'Compacted gravel / Asphalt',
+      description: 'Pleasant and quiet motorhome area located near Poitiers. Stable pitches, green setting with easy access to services and walking paths along the river.'
+    },
+    es: {
+      name: 'Área de autocaravanas - Biard',
+      price: 'Gratis',
+      stay: 'Estacionamiento diurno y nocturno autorizado',
+      ground: 'Estabilizado / Asfalto',
+      description: 'Área de autocaravanas agradable y tranquila situada cerca de Poitiers. Plazas estables, entorno verde con fácil acceso a servicios y caminos de paseo junto al río.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Biard',
+      price: 'Kostenlos',
+      stay: 'Tag- und Nachtparken erlaubt',
+      ground: 'Schotter / Asphalt',
+      description: 'Angenehmer und ruhiger Wohnmobilstellplatz nahe Poitiers. Stabile Plätze, grüne Umgebung mit einfachem Zugang zu Versorgung und Spazierwegen entlang des Flusses.'
+    }
+  },
+  'Aire de camping-car - La Rivière-Saint-Sauveur': {
+    en: {
+      name: 'Motorhome Area - La Rivière-Saint-Sauveur',
+      price: 'Free parking / Paid water (€5 / 150 L)',
+      stay: 'Overnight allowed (~20 pitches)',
+      ground: 'Compacted gravel / Well marked',
+      description: 'Lovely free municipal motorhome area with about 20 well-marked pitches. Some road noise but bearable. Paid water service by token in the village shops (€5 for 150 L), free waste disposal.'
+    },
+    es: {
+      name: 'Área de autocaravanas - La Rivière-Saint-Sauveur',
+      price: 'Estacionamiento gratis / Agua de pago (5 € / 150 L)',
+      stay: 'Pernocta autorizada (~20 plazas)',
+      ground: 'Estabilizado / Bien delimitado',
+      description: 'Bonita área municipal gratuita para autocaravanas con unas 20 plazas bien delimitadas. Ruido de carretera presente pero soportable. Agua de pago con ficha en los comercios del pueblo (5 € por 150 L), vaciados gratuitos.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - La Rivière-Saint-Sauveur',
+      price: 'Parken kostenlos / Wasser kostenpflichtig (5 € / 150 L)',
+      stay: 'Übernachtung erlaubt (~20 Plätze)',
+      ground: 'Schotter / Gut markiert',
+      description: 'Schöner kostenloser Gemeinde-Stellplatz mit ca. 20 gut markierten Plätzen. Etwas Straßenlärm, aber erträglich. Wasser kostenpflichtig per Jeton in den Dorfgeschäften (5 € für 150 L), Entsorgung kostenlos.'
+    }
+  },
+  'Lac du Ternay - Dodo Sauvage': {
+    en: {
+      name: 'Ternay Lake - Wild Camping',
+      price: 'Free',
+      stay: 'Wild bivouac',
+      ground: 'Dirt / Grass',
+      description: 'Discreet nature spot found near Lake Ternay and forest trails.'
+    },
+    es: {
+      name: 'Lago du Ternay - Acampada Libre',
+      price: 'Gratis',
+      stay: 'Vivac libre',
+      ground: 'Tierra / Hierba',
+      description: 'Rincón natural discreto localizado cerca del lago du Ternay y de senderos forestales.'
+    },
+    de: {
+      name: 'Lac du Ternay - Freistehen',
+      price: 'Kostenlos',
+      stay: 'Wildes Biwak',
+      ground: 'Erde / Gras',
+      description: 'Unauffälliger Naturplatz in der Nähe des Lac du Ternay und von Waldwegen.'
+    }
+  },
+  'Spot Sauvage - Le Bessat': {
+    en: {
+      name: 'Wild Spot - Le Bessat',
+      price: 'Free',
+      stay: 'Wild bivouac',
+      ground: 'Compacted gravel / Nature',
+      description: 'Secret and quiet spot in the middle of nature found along the track at Le Bessat.'
+    },
+    es: {
+      name: 'Spot Libre - Le Bessat',
+      price: 'Gratis',
+      stay: 'Vivac libre',
+      ground: 'Estabilizado / Naturaleza',
+      description: 'Lugar secreto y tranquilo en plena naturaleza localizado en el camino de Le Bessat.'
+    },
+    de: {
+      name: 'Freistehplatz - Le Bessat',
+      price: 'Kostenlos',
+      stay: 'Wildes Biwak',
+      ground: 'Schotter / Natur',
+      description: 'Geheimer und ruhiger Platz mitten in der Natur am Weg in Le Bessat.'
+    }
+  },
+  'Dodo Sauvage - Sarlat-la-Canéda': {
+    en: {
+      name: 'Wild Camping - Sarlat-la-Canéda',
+      price: 'Free',
+      stay: 'Discreet overnight stay',
+      ground: 'Compacted gravel / Dirt',
+      description: 'Small circular spot with about 4 spaces at the foot of a wooded cliff. Close to shops and the town center by bike (2 min). Ideal for a quiet night.'
+    },
+    es: {
+      name: 'Acampada Libre - Sarlat-la-Canéda',
+      price: 'Gratis',
+      stay: 'Pernocta discreta',
+      ground: 'Estabilizado / Tierra',
+      description: 'Pequeño rincón circular de unas 4 plazas al pie de un acantilado boscoso. Cerca de comercios y del centro en bicicleta (2 min). Ideal para dormir tranquilo.'
+    },
+    de: {
+      name: 'Freistehen - Sarlat-la-Canéda',
+      price: 'Kostenlos',
+      stay: 'Diskrete Übernachtung',
+      ground: 'Schotter / Erde',
+      description: 'Kleiner runder Platz für ca. 4 Fahrzeuge am Fuße einer bewaldeten Felswand. Nahe Geschäften und Zentrum mit dem Fahrrad (2 Min.). Ideal für eine ruhige Nacht.'
+    }
+  },
+  'Dodo Sauvage - Sisteron (Chemin de Chantereine)': {
+    en: {
+      name: 'Wild Camping - Sisteron (Chemin de Chantereine)',
+      price: 'Free',
+      stay: 'Discreet overnight stay',
+      ground: 'Compacted gravel / Dirt',
+      description: 'Small quiet spot for wild camping along Chemin de Chantereine in Sisteron, near a small building.'
+    },
+    es: {
+      name: 'Acampada Libre - Sisteron (Chemin de Chantereine)',
+      price: 'Gratis',
+      stay: 'Pernocta discreta',
+      ground: 'Estabilizado / Tierra',
+      description: 'Pequeño rincón tranquilo para pernoctar libremente a lo largo del Chemin de Chantereine en Sisteron, cerca de una pequeña construcción.'
+    },
+    de: {
+      name: 'Freistehen - Sisteron (Chemin de Chantereine)',
+      price: 'Kostenlos',
+      stay: 'Diskrete Übernachtung',
+      ground: 'Schotter / Erde',
+      description: 'Kleiner ruhiger Platz zum Freistehen am Chemin de Chantereine in Sisteron, nahe einem kleinen Gebäude.'
+    }
+  },
+  'Spot Nature - Camino del Manso (Los Santos de la Humosa)': {
+    en: {
+      name: 'Nature Spot - Camino del Manso (Los Santos de la Humosa)',
+      price: 'Free',
+      stay: 'Overnight tolerated (Nature spot)',
+      ground: 'Dirt / Grass',
+      description: 'Rural track in an agricultural area on the heights. Quiet, isolated spot accessible to vans and light motorhomes in dry weather. Dirt ground can become slippery in rain. Strictly unsuitable for heavy vehicles and twin-axle rigs (narrow road, no turning area).'
+    },
+    es: {
+      name: 'Spot Natural - Camino del Manso (Los Santos de la Humosa)',
+      price: 'Gratis',
+      stay: 'Pernocta tolerada (Spot natural)',
+      ground: 'Tierra / Hierba',
+      description: 'Pista rural en plena zona agrícola en lo alto. Lugar aislado y tranquilo, accesible para furgonetas y autocaravanas ligeras con buen tiempo. Terreno de tierra que puede volverse resbaladizo con lluvia. Estrictamente no apto para camiones ni vehículos de doble eje (vía estrecha, sin zona de giro).'
+    },
+    de: {
+      name: 'Naturplatz - Camino del Manso (Los Santos de la Humosa)',
+      price: 'Kostenlos',
+      stay: 'Übernachtung toleriert (Naturplatz)',
+      ground: 'Erde / Gras',
+      description: 'Feldweg in einer landwirtschaftlichen Gegend auf den Höhen. Ruhiger, abgelegener Platz, bei trockenem Wetter für Vans und leichte Wohnmobile erreichbar. Erdboden kann bei Regen rutschig werden. Für schwere Fahrzeuge und Doppelachser strikt ungeeignet (schmale Straße, keine Wendemöglichkeit).'
+    }
+  },
+  'Spot Rivière Tajuña - Tielmes': {
+    en: {
+      name: 'Tajuña River Spot - Tielmes',
+      price: 'Free',
+      stay: 'Overnight tolerated (Nature spot)',
+      ground: 'Dirt',
+      description: 'Small quiet wooded spot by the Tajuña River, in a cul-de-sac far from the main road. Shaded pitch near the picnic area. Capacity limited to 2 or 3 vehicles max. Access via dirt track; strictly reserved for vans and short motorhomes, not recommended for heavy rigs.'
+    },
+    es: {
+      name: 'Spot Río Tajuña - Tielmes',
+      price: 'Gratis',
+      stay: 'Pernocta tolerada (Spot natural)',
+      ground: 'Tierra',
+      description: 'Pequeño rincón tranquilo en el bosque junto al río Tajuña, en callejón sin salida lejos de la carretera principal. Plaza sombreada cerca de la zona de pícnic. Capacidad limitada a 2 o 3 vehículos máximo. Acceso por camino de tierra; estrictamente reservado a furgonetas y autocaravanas cortas, desaconsejado para vehículos pesados.'
+    },
+    de: {
+      name: 'Flussplatz Tajuña - Tielmes',
+      price: 'Kostenlos',
+      stay: 'Übernachtung toleriert (Naturplatz)',
+      ground: 'Erde',
+      description: 'Kleiner ruhiger Waldplatz am Fluss Tajuña in einer Sackgasse weitab der Hauptstraße. Schattiger Stellplatz nahe dem Picknickbereich. Kapazität auf max. 2 bis 3 Fahrzeuge begrenzt. Zufahrt über Erdweg; nur für Vans und kurze Wohnmobile, für schwere Fahrzeuge nicht empfohlen.'
+    }
+  },
+  'Cala Blanca - Spot Sauvage': {
+    en: {
+      name: 'Cala Blanca - Wild Spot',
+      price: 'Free',
+      stay: 'Overnight allowed (Discretion required)',
+      ground: 'Dirt / Natural',
+      description: 'Magnificent isolated and wild cove on the Murcia coast. Ideal spot for calm and nature. To be strictly preserved: discretion and respect for the site required.'
+    },
+    es: {
+      name: 'Cala Blanca - Spot Libre',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (Discreción requerida)',
+      ground: 'Tierra / Natural',
+      description: 'Magnífica cala aislada y salvaje en la costa de Murcia. Lugar ideal para la calma y la naturaleza. A preservar absolutamente: se exige discreción y respeto por el entorno.'
+    },
+    de: {
+      name: 'Cala Blanca - Freistehplatz',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (Diskretion erforderlich)',
+      ground: 'Erde / Natur',
+      description: 'Herrliche abgelegene und wilde Bucht an der Küste von Murcia. Idealer Ort für Ruhe und Natur. Unbedingt bewahren: Diskretion und Respekt vor dem Ort erforderlich.'
+    }
+  },
+  'Portmán - Surplomb Baie': {
+    en: {
+      name: 'Portmán - Bay Overlook',
+      price: 'Free',
+      stay: 'Discreet overnight stay',
+      ground: 'Dirt track and secondary paths',
+      description: 'Superb pitches perched on the cliff with a magnificent view of the bay and the Mediterranean. Several small secondary paths leading to isolated alcoves. Recommendations: lower tracks are very steep, ideal for vans/campervans or reasonable sizes (scouting on foot advised, prefer the upper area if too steep).'
+    },
+    es: {
+      name: 'Portmán - Mirador Bahía',
+      price: 'Gratis',
+      stay: 'Pernocta discreta',
+      ground: 'Pista de tierra y caminos secundarios',
+      description: 'Magníficas plazas enclavadas en el acantilado con vistas impresionantes a la bahía y el Mediterráneo. Varios pequeños caminos secundarios llevan a huecos aislados. Recomendaciones: pistas inferiores muy empinadas, ideal para furgonetas/campers o tamaños razonables (se aconseja reconocer a pie, priorizar la parte alta si es muy escarpado).'
+    },
+    de: {
+      name: 'Portmán - Buchtblick',
+      price: 'Kostenlos',
+      stay: 'Diskrete Übernachtung',
+      ground: 'Erdpiste und Nebenwege',
+      description: 'Herrliche Plätze auf der Klippe mit fantastischem Blick auf die Bucht und das Mittelmeer. Mehrere kleine Nebenwege führen zu abgelegenen Nischen. Empfehlung: Untere Pisten sind sehr steil, ideal für Vans/Camper oder moderate Größen (Erkundung zu Fuß empfohlen, bei zu steilem Gelände oben bleiben).'
+    }
+  },
+  'Almenara - Platja de Casablanca (Dodo Sauvage)': {
+    en: {
+      name: 'Almenara - Platja de Casablanca (Wild Camping)',
+      price: 'Free',
+      stay: 'Bivouac / Wild overnight stay',
+      ground: 'Dirt / Sand / Grass',
+      description: 'Large, very spacious natural area along the coast and dunes, north of the Séquia de Noguera bridge. Completely raw (unpaved) area steps from the pebble beach. No services on site: remain very discreet and leave the site clean.'
+    },
+    es: {
+      name: 'Almenara - Platja de Casablanca (Acampada Libre)',
+      price: 'Gratis',
+      stay: 'Vivac / Pernocta libre',
+      ground: 'Tierra / Arena / Hierba',
+      description: 'Gran espacio natural muy amplio junto al litoral y las dunas, al norte del puente de la Séquia de Noguera. Zona totalmente virgen (sin asfaltar) a un paso de la playa de cantos rodados. Sin servicios: mantener mucha discreción y dejar el sitio limpio.'
+    },
+    de: {
+      name: 'Almenara - Platja de Casablanca (Freistehen)',
+      price: 'Kostenlos',
+      stay: 'Biwak / Freie Übernachtung',
+      ground: 'Erde / Sand / Gras',
+      description: 'Großes, sehr weitläufiges Naturgebiet entlang der Küste und Dünen, nördlich der Brücke Séquia de Noguera. Völlig naturbelassener (unbefestigter) Bereich wenige Schritte vom Kieselstrand. Keine Versorgung vor Ort: sehr diskret bleiben und Platz sauber halten.'
+    }
+  },
+  'Bord du Canal / Épannes': {
+    en: {
+      name: 'Canal Side / Épannes',
+      price: 'Free',
+      stay: 'Overnight allowed and very quiet',
+      ground: 'Grass / Shaded / Flat',
+      description: 'Very quiet wild camping spot located between the La Mère river and the La Courance canal. Intimate low-capacity pitch (2 to 3 vehicles max). Flat ground under the trees with no services, ideal for a bivouac in nature.'
+    },
+    es: {
+      name: 'Orilla del Canal / Épannes',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada y muy tranquila',
+      ground: 'Hierba / Sombreado / Llano',
+      description: 'Lugar de acampada libre muy tranquilo, situado entre el río La Mère y el canal de La Courance. Plaza íntima de poca capacidad (2 a 3 vehículos máx.). Terreno llano bajo los árboles sin servicios, ideal para un vivac en plena naturaleza.'
+    },
+    de: {
+      name: 'Kanalufer / Épannes',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt und sehr ruhig',
+      ground: 'Gras / Schattig / Eben',
+      description: 'Sehr ruhiger Freistehplatz zwischen dem Fluss La Mère und dem Kanal La Courance. Intimer Platz mit kleiner Kapazität (max. 2 bis 3 Fahrzeuge). Ebenes Gelände unter Bäumen ohne Versorgung, ideal für ein Biwak in der Natur.'
+    }
+  },
+  'Bord de Boutonne / Nuillé': {
+    en: {
+      name: 'Boutonne Riverbank / Nuillé',
+      price: 'Free',
+      stay: 'Overnight allowed and quiet',
+      ground: 'Dirt / Shaded under trees',
+      description: 'Simple spot in the middle of the forest right next to a stream. Shaded, less crowded, and very quiet. Capacity for about 5 vehicles, ideal for an immersive wild camping stay.'
+    },
+    es: {
+      name: 'Orilla del Boutonne / Nuillé',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada y tranquila',
+      ground: 'Tierra / Sombreado bajo los árboles',
+      description: 'Lugar sencillo en pleno bosque justo al lado de un curso de agua. Sombreado, poco concurrido y muy tranquilo. Capacidad de unos 5 vehículos, ideal para pernocta libre en inmersión total.'
+    },
+    de: {
+      name: 'Ufer der Boutonne / Nuillé',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt und ruhig',
+      ground: 'Erde / Schattig unter Bäumen',
+      description: 'Einfacher Platz mitten im Wald direkt an einem Wasserlauf. Schattig, wenig besucht und sehr ruhig. Kapazität für ca. 5 Fahrzeuge, ideal zum naturnahen Freistehen.'
+    }
+  },
+  'Chemin de Pêch Roussel / Cézac': {
+    en: {
+      name: 'Chemin de Pêch Roussel / Cézac',
+      price: 'Free',
+      stay: 'Very quiet and isolated overnight stay',
+      ground: 'Dirt track / Nature',
+      description: 'Wild camping spot located on a quiet, deserted dirt track, about 2 km east of the main road. Preserved natural environment, capacity limited to 2 pitches, ideal for an intimate, peaceful bivouac.'
+    },
+    es: {
+      name: 'Chemin de Pêch Roussel / Cézac',
+      price: 'Gratis',
+      stay: 'Pernocta muy tranquila y aislada',
+      ground: 'Camino de tierra / Naturaleza',
+      description: 'Lugar de acampada libre situado en un camino de tierra tranquilo y desierto, a unos 2 km al este de la carretera principal. Entorno natural preservado, capacidad limitada a 2 plazas, ideal para un vivac íntimo y tranquilo.'
+    },
+    de: {
+      name: 'Chemin de Pêch Roussel / Cézac',
+      price: 'Kostenlos',
+      stay: 'Sehr ruhige und abgelegene Übernachtung',
+      ground: 'Erdweg / Natur',
+      description: 'Freistehplatz an einem ruhigen, verlassenen Erdweg, ca. 2 km östlich der Hauptstraße. Unberührte Natur, Kapazität auf 2 Plätze begrenzt, ideal für ein ruhiges Biwak.'
+    }
+  },
+  'Vue sur le Quercy / Pern': {
+    en: {
+      name: 'View over Quercy / Pern',
+      price: 'Free',
+      stay: 'Very quiet overnight stay',
+      ground: 'Nature / Panoramic',
+      description: 'Great little spot with a breathtaking view of Quercy, located near a very quiet road (zero cars in 24 hours). Capacity of 3 spaces, ideal for wild camping immersed along the Way of St. James (Moissac route).'
+    },
+    es: {
+      name: 'Vista sobre el Quercy / Pern',
+      price: 'Gratis',
+      stay: 'Pernocta muy tranquila',
+      ground: 'Naturaleza / Panorámico',
+      description: 'Estupendo rincón con vistas impresionantes al Quercy, situado junto a una carretera muy tranquila (cero coches en 24 horas). Capacidad de 3 plazas, ideal para pernocta libre en el Camino de Santiago (vía de Moissac).'
+    },
+    de: {
+      name: 'Blick auf das Quercy / Pern',
+      price: 'Kostenlos',
+      stay: 'Sehr ruhige Übernachtung',
+      ground: 'Natur / Panorama',
+      description: 'Toller kleiner Platz mit atemberaubendem Blick auf das Quercy, an einer sehr ruhigen Straße (null Autos in 24 Stunden). Platz für 3 Fahrzeuge, ideal zum Freistehen am Jakobsweg (Route von Moissac).'
+    }
+  },
+  'Panorama du Quercy / Pern': {
+    en: {
+      name: 'Quercy Panorama / Pern',
+      price: 'Free',
+      stay: 'Very quiet overnight stay',
+      ground: 'Stony track / Grass / Panoramic',
+      description: 'Great little spot with breathtaking views, ideal for watching sunsets and sunrises (benches on site). Warning: access via a 50-meter stony, sloped track, reserved for small and agile vehicles (not recommended for large motorhomes). Very silent night.'
+    },
+    es: {
+      name: 'Panorama del Quercy / Pern',
+      price: 'Gratis',
+      stay: 'Pernocta muy tranquila',
+      ground: 'Camino pedregoso / Hierba / Panorámico',
+      description: 'Estupendo rincón con vistas impresionantes, ideal para contemplar atardeceres y amaneceres (hay bancos). Atención: acceso por un camino pedregoso y empinado de 50 metros, reservado a vehículos pequeños y ágiles (desaconsejado para autocaravanas grandes). Noche muy silenciosa.'
+    },
+    de: {
+      name: 'Quercy-Panorama / Pern',
+      price: 'Kostenlos',
+      stay: 'Sehr ruhige Übernachtung',
+      ground: 'Steiniger Weg / Gras / Panorama',
+      description: 'Toller kleiner Platz mit atemberaubender Aussicht, ideal für Sonnenunter- und -aufgänge (Bänke vorhanden). Achtung: Zufahrt über einen 50 m langen, steinigen und steilen Weg, nur für kleine und wendige Fahrzeuge (nicht für große Wohnmobile empfohlen). Sehr ruhige Nacht.'
+    }
+  },
+  'Léhon / Dinan - Aire de Vidange': {
+    en: {
+      name: 'Léhon / Dinan - Waste Disposal Area',
+      price: 'Paid services / Free parking',
+      stay: 'Grey / black water disposal',
+      ground: 'Asphalt',
+      description: 'Grey and black water disposal area. Paid services, free parking.'
+    },
+    es: {
+      name: 'Léhon / Dinan - Área de Vaciado',
+      price: 'Servicios de pago / Estacionamiento gratis',
+      stay: 'Vaciado aguas grises / negras',
+      ground: 'Asfalto',
+      description: 'Zona de vaciado de aguas grises y negras. Servicios de pago, estacionamiento gratuito.'
+    },
+    de: {
+      name: 'Léhon / Dinan - Entsorgungsstation',
+      price: 'Kostenpflichtiger Service / Parken kostenlos',
+      stay: 'Grau- / Schwarzwasserentsorgung',
+      ground: 'Asphalt',
+      description: 'Entsorgungsbereich für Grau- und Schwarzwasser. Kostenpflichtiger Service, kostenloses Parken.'
+    }
+  },
+  'Área de servicios - Almoguera': {
+    en: {
+      name: 'Service Area - Almoguera',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Sloped / Compacted gravel',
+      description: 'Drinking water access point provided free of charge by the town hall. Located on the sloped area (leveling blocks advised). Access recommended by bypassing the village via the chapel for large vehicles.'
+    },
+    es: {
+      name: 'Área de servicios - Almoguera',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'En pendiente / Estabilizado',
+      description: 'Punto de acceso a agua potable puesto a disposición gratuitamente por el ayuntamiento. Situado en la zona en pendiente (se aconsejan calzos). Acceso recomendado rodeando el pueblo por la capilla para vehículos grandes.'
+    },
+    de: {
+      name: 'Servicestation - Almoguera',
+      price: 'Kostenlos',
+      stay: 'Kurzer Service',
+      ground: 'Abschüssig / Schotter',
+      description: 'Kostenlose Trinkwasserstelle der Gemeinde. Befindet sich auf dem abschüssigen Platz (Keile empfohlen). Für große Fahrzeuge wird die Umfahrung des Dorfes über die Kapelle empfohlen.'
+    }
+  },
+  'Marboué - Aire de Vidange': {
+    en: {
+      name: 'Marboué - Waste Disposal Area',
+      price: '€0 (Free)',
+      stay: 'Grey / black water disposal',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free waste disposal area for grey and black water.'
+    },
+    es: {
+      name: 'Marboué - Área de Vaciado',
+      price: '0 € (Gratis)',
+      stay: 'Vaciado aguas grises / negras',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Área de vaciado gratuita para aguas grises y negras.'
+    },
+    de: {
+      name: 'Marboué - Entsorgungsstation',
+      price: '0 € (Kostenlos)',
+      stay: 'Grau- / Schwarzwasserentsorgung',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenlose Entsorgungsstation für Grau- und Schwarzwasser.'
+    }
+  },
+  'Zaragoza - Aire de Vidange': {
+    en: {
+      name: 'Zaragoza - Waste Disposal Area',
+      price: '€0 (Free)',
+      stay: 'Grey / black water disposal',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free waste disposal area for grey and black water.'
+    },
+    es: {
+      name: 'Zaragoza - Área de Vaciado',
+      price: '0 € (Gratis)',
+      stay: 'Vaciado aguas grises / negras',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Área de vaciado gratuita para aguas grises y negras.'
+    },
+    de: {
+      name: 'Saragossa - Entsorgungsstation',
+      price: '0 € (Kostenlos)',
+      stay: 'Grau- / Schwarzwasserentsorgung',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenlose Entsorgungsstation für Grau- und Schwarzwasser.'
+    }
+  },
+  'Malansac - Aire de Vidange': {
+    en: {
+      name: 'Malansac - Waste Disposal Area',
+      price: '€0 (Free)',
+      stay: 'Grey / black water disposal',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free waste disposal area for grey and black water.'
+    },
+    es: {
+      name: 'Malansac - Área de Vaciado',
+      price: '0 € (Gratis)',
+      stay: 'Vaciado aguas grises / negras',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Área de vaciado gratuita para aguas grises y negras.'
+    },
+    de: {
+      name: 'Malansac - Entsorgungsstation',
+      price: '0 € (Kostenlos)',
+      stay: 'Grau- / Schwarzwasserentsorgung',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenlose Entsorgungsstation für Grau- und Schwarzwasser.'
+    }
+  },
+  'Le Guerno - Aire de Vidange': {
+    en: {
+      name: 'Le Guerno - Waste Disposal Area',
+      price: '€0 (Free)',
+      stay: 'Grey / black water disposal',
+      ground: 'Compacted gravel',
+      description: 'Free waste disposal area for grey and black water.'
+    },
+    es: {
+      name: 'Le Guerno - Área de Vaciado',
+      price: '0 € (Gratis)',
+      stay: 'Vaciado aguas grises / negras',
+      ground: 'Estabilizado',
+      description: 'Área de vaciado gratuita para aguas grises y negras.'
+    },
+    de: {
+      name: 'Le Guerno - Entsorgungsstation',
+      price: '0 € (Kostenlos)',
+      stay: 'Grau- / Schwarzwasserentsorgung',
+      ground: 'Schotter',
+      description: 'Kostenlose Entsorgungsstation für Grau- und Schwarzwasser.'
+    }
+  },
+  'Miranda do Corvo - Aire de Vidange': {
+    en: {
+      name: 'Miranda do Corvo - Waste Disposal Area',
+      price: '€0 (Free)',
+      stay: 'Grey / black water disposal',
+      ground: 'Compacted gravel',
+      description: 'Free waste disposal area for grey and black water.'
+    },
+    es: {
+      name: 'Miranda do Corvo - Área de Vaciado',
+      price: '0 € (Gratis)',
+      stay: 'Vaciado aguas grises / negras',
+      ground: 'Estabilizado',
+      description: 'Área de vaciado gratuita para aguas grises y negras.'
+    },
+    de: {
+      name: 'Miranda do Corvo - Entsorgungsstation',
+      price: '0 € (Kostenlos)',
+      stay: 'Grau- / Schwarzwasserentsorgung',
+      ground: 'Schotter',
+      description: 'Kostenlose Entsorgungsstation für Grau- und Schwarzwasser.'
+    }
+  },
+  'Réminiac - Aire de Vidange': {
+    en: {
+      name: 'Réminiac - Waste Disposal Area',
+      price: '€0 (Free)',
+      stay: 'Grey / black water disposal',
+      ground: 'Compacted gravel',
+      description: 'Filling and waste disposal area. The cassette drain cap is located under the tap.'
+    },
+    es: {
+      name: 'Réminiac - Área de Vaciado',
+      price: '0 € (Gratis)',
+      stay: 'Vaciado aguas grises / negras',
+      ground: 'Estabilizado',
+      description: 'Zona de llenado y vaciado. El tapón de vaciado del casete se encuentra debajo del grifo.'
+    },
+    de: {
+      name: 'Réminiac - Entsorgungsstation',
+      price: '0 € (Kostenlos)',
+      stay: 'Grau- / Schwarzwasserentsorgung',
+      ground: 'Schotter',
+      description: 'Befüll- und Entsorgungsbereich. Der Ablassdeckel für die Kassette befindet sich unter dem Wasserhahn.'
+    }
+  },
+  'Le Louroux-Béconnais - Zone de Vidange': {
+    en: {
+      name: 'Le Louroux-Béconnais - Waste Disposal Area',
+      price: 'Free',
+      stay: 'Services / Stopover',
+      ground: 'Asphalt',
+      description: 'Waste disposal area (grey and black water) located in Le Louroux-Béconnais near the lake.'
+    },
+    es: {
+      name: 'Le Louroux-Béconnais - Zona de Vaciado',
+      price: 'Gratis',
+      stay: 'Servicios / Paso',
+      ground: 'Asfalto',
+      description: 'Espacio de vaciado (aguas grises y negras) situado en Le Louroux-Béconnais cerca del lago.'
+    },
+    de: {
+      name: 'Le Louroux-Béconnais - Entsorgungsbereich',
+      price: 'Kostenlos',
+      stay: 'Service / Durchfahrt',
+      ground: 'Asphalt',
+      description: 'Entsorgungsbereich (Grau- und Schwarzwasser) in Le Louroux-Béconnais nahe dem See.'
+    }
+  },
+  'Vidange - Saint-Genest-Lerpt': {
+    en: {
+      name: 'Waste Disposal - Saint-Genest-Lerpt',
+      price: 'Free',
+      stay: 'Occasional service',
+      ground: 'Asphalt / Parking',
+      description: 'Waste disposal area with a water tap draining into a blue square.'
+    },
+    es: {
+      name: 'Vaciado - Saint-Genest-Lerpt',
+      price: 'Gratis',
+      stay: 'Servicio puntual',
+      ground: 'Asfalto / Parking',
+      description: 'Zona de vaciado con grifo de agua que desagua en un cuadrado azul.'
+    },
+    de: {
+      name: 'Entsorgung - Saint-Genest-Lerpt',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt / Parkplatz',
+      description: 'Entsorgungsbereich mit Wasserhahn, der in ein blaues Quadrat abläuft.'
+    }
+  },
+  'Aire Camping-Car - Biar (Vidange)': {
+    en: {
+      name: 'Motorhome Area - Biar (Waste Disposal)',
+      price: 'Free',
+      stay: 'Grey and black water disposal',
+      ground: 'Compacted gravel',
+      description: 'Waste water disposal area at the Biar motorhome area.'
+    },
+    es: {
+      name: 'Área de Autocaravanas - Biar (Vaciado)',
+      price: 'Gratis',
+      stay: 'Vaciado aguas grises y negras',
+      ground: 'Estabilizado',
+      description: 'Zona de vaciado de aguas residuales en el área de Biar.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Biar (Entsorgung)',
+      price: 'Kostenlos',
+      stay: 'Grau- und Schwarzwasserentsorgung',
+      ground: 'Schotter',
+      description: 'Abwasserentsorgungsbereich auf dem Stellplatz in Biar.'
+    }
+  },
+  'Zone de vidange - Almoguera': {
+    en: {
+      name: 'Waste Disposal Area - Almoguera',
+      price: 'Free',
+      stay: 'Quick service (Free access)',
+      ground: 'Asphalt / Concrete',
+      description: 'Complete waste disposal platform at the municipal area. Allows ground disposal of waste water (grey water) and emptying/rinsing of toilet cassettes (black water).'
+    },
+    es: {
+      name: 'Zona de vaciado - Almoguera',
+      price: 'Gratis',
+      stay: 'Servicio rápido (Libre acceso)',
+      ground: 'Asfalto / Hormigón',
+      description: 'Plataforma de vaciado completa en el área municipal. Permite el vaciado de aguas residuales (aguas grises) en el suelo y el vaciado/aclarado de casetes WC (aguas negras).'
+    },
+    de: {
+      name: 'Entsorgungsbereich - Almoguera',
+      price: 'Kostenlos',
+      stay: 'Kurzservice (Freier Zugang)',
+      ground: 'Asphalt / Beton',
+      description: 'Vollständige Entsorgungsplattform auf dem Gemeindeplatz. Ermöglicht das Ablassen von Grauwasser am Boden sowie das Entleeren/Spülen von WC-Kassetten (Schwarzwasser).'
+    }
+  },
+  'Zone de vidange - Guadalajara': {
+    en: {
+      name: 'Waste Disposal Area - Guadalajara',
+      price: 'Free',
+      stay: 'Quick service (Free access)',
+      ground: 'Asphalt / Concrete',
+      description: 'Ergonomic and very functional waste disposal area for grey and black water at the free Guadalajara area.'
+    },
+    es: {
+      name: 'Zona de vaciado - Guadalajara',
+      price: 'Gratis',
+      stay: 'Servicio rápido (Libre acceso)',
+      ground: 'Asfalto / Hormigón',
+      description: 'Zona de vaciado ergonómica y muy funcional para aguas grises y negras en el área gratuita de Guadalajara.'
+    },
+    de: {
+      name: 'Entsorgungsbereich - Guadalajara',
+      price: 'Kostenlos',
+      stay: 'Kurzservice (Freier Zugang)',
+      ground: 'Asphalt / Beton',
+      description: 'Ergonomischer und sehr funktionaler Entsorgungsbereich für Grau- und Schwarzwasser auf dem kostenlosen Platz in Guadalajara.'
+    }
+  },
+  'Aire communale - Guadalajara': {
+    en: {
+      name: 'Municipal Area - Guadalajara',
+      price: 'Free',
+      stay: 'Overnight allowed (Noisy / Near highway)',
+      ground: 'Asphalt',
+      description: 'Free municipal area with 8 pitches. Ergonomic and functional service bay, good water pressure and easy waste disposal. Ideal location for services but noisy at night due to immediate proximity to the highway.'
+    },
+    es: {
+      name: 'Área municipal - Guadalajara',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada (Ruidosa / Cerca de autopista)',
+      ground: 'Asfalto',
+      description: 'Área municipal gratuita de 8 plazas. Zona de servicio ergonómica y funcional, buena presión de agua y vaciados fáciles. Ubicación ideal para servicios pero ruidosa por la noche por la proximidad inmediata de la autopista.'
+    },
+    de: {
+      name: 'Gemeinde-Stellplatz - Guadalajara',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt (Laut / Nahe Autobahn)',
+      ground: 'Asphalt',
+      description: 'Kostenloser Gemeindeplatz mit 8 Stellplätzen. Ergonomische und funktionale Servicestation, guter Wasserdruck und einfache Entsorgung. Ideal für den Service, aber nachts wegen der unmittelbaren Autobahnnähe laut.'
+    }
+  },
+  'Zone de vidange - Cariñena': {
+    en: {
+      name: 'Waste Disposal Area - Cariñena',
+      price: 'Free',
+      stay: 'Quick service (Free access)',
+      ground: 'Asphalt / Concrete',
+      description: 'Free and easy-to-access waste disposal area for grey and black water (toilet cassette).'
+    },
+    es: {
+      name: 'Zona de vaciado - Cariñena',
+      price: 'Gratis',
+      stay: 'Servicio rápido (Libre acceso)',
+      ground: 'Asfalto / Hormigón',
+      description: 'Zona de vaciado gratuita y de fácil acceso para aguas grises y negras (casete WC).'
+    },
+    de: {
+      name: 'Entsorgungsbereich - Cariñena',
+      price: 'Kostenlos',
+      stay: 'Kurzservice (Freier Zugang)',
+      ground: 'Asphalt / Beton',
+      description: 'Kostenloser und leicht zugänglicher Entsorgungsbereich für Grau- und Schwarzwasser (WC-Kassette).'
+    }
+  },
+  'Zone de vidange - Chauvigny (Étang)': {
+    en: {
+      name: 'Waste Disposal Area - Chauvigny (Pond)',
+      price: 'Free',
+      stay: 'Quick service (Except Friday morning)',
+      ground: 'Asphalt / Concrete',
+      description: 'Free waste disposal platform for grey and black water (toilet cassette).'
+    },
+    es: {
+      name: 'Zona de vaciado - Chauvigny (Estanque)',
+      price: 'Gratis',
+      stay: 'Servicio rápido (Excepto viernes por la mañana)',
+      ground: 'Asfalto / Hormigón',
+      description: 'Plataforma de vaciado gratuita para aguas grises y negras (casete WC).'
+    },
+    de: {
+      name: 'Entsorgungsbereich - Chauvigny (Teich)',
+      price: 'Kostenlos',
+      stay: 'Kurzservice (Außer Freitagmorgen)',
+      ground: 'Asphalt / Beton',
+      description: 'Kostenlose Entsorgungsplattform für Grau- und Schwarzwasser (WC-Kassette).'
+    }
+  },
+  'Aire de vidange - Mora de Rubielos': {
+    en: {
+      name: 'Waste Disposal Area - Mora de Rubielos',
+      price: '€0 (Free)',
+      stay: 'Free access',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free waste disposal area for grey and black water at the Mora de Rubielos municipal area.'
+    },
+    es: {
+      name: 'Área de vaciado - Mora de Rubielos',
+      price: '0 € (Gratis)',
+      stay: 'Acceso libre',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Zona de vaciado gratuita para aguas grises y aguas negras en el área municipal de Mora de Rubielos.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Mora de Rubielos',
+      price: '0 € (Kostenlos)',
+      stay: 'Freier Zugang',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenloser Entsorgungsbereich für Grau- und Schwarzwasser auf dem Gemeindeplatz in Mora de Rubielos.'
+    }
+  },
+  'Zone de vidange - Aire de Huesca': {
+    en: {
+      name: 'Waste Disposal Area - Huesca Area',
+      price: 'Free',
+      stay: 'Service access only',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free waste disposal platform for grey water and toilet cassettes at the Huesca municipal area.'
+    },
+    es: {
+      name: 'Zona de vaciado - Área de Huesca',
+      price: 'Gratis',
+      stay: 'Solo acceso de servicio',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Plataforma de vaciado gratuita para aguas grises y casetes WC en el área municipal de Huesca.'
+    },
+    de: {
+      name: 'Entsorgungsbereich - Stellplatz Huesca',
+      price: 'Kostenlos',
+      stay: 'Nur Servicezugang',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenlose Entsorgungsplattform für Grauwasser und WC-Kassetten auf dem Gemeindeplatz in Huesca.'
+    }
+  },
+  'Zone de vidange et eau - Área de Astorga': {
+    en: {
+      name: 'Waste Disposal and Water - Astorga Area',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Waste disposal station and water point at the Astorga municipal area.'
+    },
+    es: {
+      name: 'Zona de vaciado y agua - Área de Astorga',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Estación de vaciado y punto de agua en el área municipal de Astorga.'
+    },
+    de: {
+      name: 'Entsorgung und Wasser - Stellplatz Astorga',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Entsorgungsstation und Wasserstelle auf dem Gemeindeplatz in Astorga.'
+    }
+  },
+  'Zone de vidange - Plage de la Paracou': {
+    en: {
+      name: 'Waste Disposal Area - Paracou Beach',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Grey and black water disposal station at the Paracou site.'
+    },
+    es: {
+      name: 'Zona de vaciado - Playa de la Paracou',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Estación de vaciado de aguas grises y negras en el sitio de la Paracou.'
+    },
+    de: {
+      name: 'Entsorgungsbereich - Strand von Paracou',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Entsorgungsstation für Grau- und Schwarzwasser am Standort La Paracou.'
+    }
+  },
+  'Zone de vidange - Prinquiau': {
+    en: {
+      name: 'Waste Disposal Area - Prinquiau',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Grey and black water disposal station at the Prinquiau area.'
+    },
+    es: {
+      name: 'Zona de vaciado - Prinquiau',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Estación de vaciado de aguas grises y negras en el área de Prinquiau.'
+    },
+    de: {
+      name: 'Entsorgungsbereich - Prinquiau',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Entsorgungsstation für Grau- und Schwarzwasser auf dem Stellplatz Prinquiau.'
+    }
+  },
+  'Zone de vidange - Saint-Gervais-les-Bains': {
+    en: {
+      name: 'Waste Disposal Area - Saint-Gervais-les-Bains',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Free grey and black water disposal station at the Saint-Gervais-les-Bains area.'
+    },
+    es: {
+      name: 'Zona de vaciado - Saint-Gervais-les-Bains',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Estación gratuita de vaciado de aguas grises y negras en el área de Saint-Gervais-les-Bains.'
+    },
+    de: {
+      name: 'Entsorgungsbereich - Saint-Gervais-les-Bains',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Kostenlose Entsorgungsstation für Grau- und Schwarzwasser auf dem Stellplatz Saint-Gervais-les-Bains.'
+    }
+  },
+  'Zone de vidange - Trasmoz': {
+    en: {
+      name: 'Waste Disposal Area - Trasmoz',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Free grey and black water disposal station in Trasmoz.'
+    },
+    es: {
+      name: 'Zona de vaciado - Trasmoz',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Estación gratuita de vaciado de aguas grises y negras en Trasmoz.'
+    },
+    de: {
+      name: 'Entsorgungsbereich - Trasmoz',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Kostenlose Entsorgungsstation für Grau- und Schwarzwasser in Trasmoz.'
+    }
+  },
+  'Aire de vidange - Olite': {
+    en: {
+      name: 'Waste Disposal Area - Olite',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Grey and black water (cassette) disposal platform at the Olite area.'
+    },
+    es: {
+      name: 'Área de vaciado - Olite',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Plataforma de vaciado de aguas grises y negras (casete) en el área de Olite.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Olite',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Entsorgungsplattform für Grau- und Schwarzwasser (Kassette) auf dem Stellplatz Olite.'
+    }
+  },
+  'Borne de vidange - Alcoutim': {
+    en: {
+      name: 'Waste Disposal Terminal - Alcoutim',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Paved slab',
+      description: 'Free disposal slab for grey water and toilet cassette (black water) at the Alcoutim area.'
+    },
+    es: {
+      name: 'Borne de vaciado - Alcoutim',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Plataforma acondicionada',
+      description: 'Plataforma de vaciado gratuita para aguas grises y casete WC (aguas negras) en el área de Alcoutim.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Alcoutim',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Befestigte Platte',
+      description: 'Kostenlose Entsorgungsplatte für Grauwasser und WC-Kassette (Schwarzwasser) auf dem Stellplatz Alcoutim.'
+    }
+  },
+  'Aire de vidange - Vallbona de les Monges': {
+    en: {
+      name: 'Waste Disposal Area - Vallbona de les Monges',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Grey and black water disposal platform (back in service) at the Vallbona de les Monges area.'
+    },
+    es: {
+      name: 'Área de vaciado - Vallbona de les Monges',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Plataforma de vaciado de aguas grises y negras (de nuevo en servicio) en el área de Vallbona de les Monges.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Vallbona de les Monges',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Entsorgungsplattform für Grau- und Schwarzwasser (wieder in Betrieb) auf dem Stellplatz Vallbona de les Monges.'
+    }
+  },
+  'Borne de vidange - Mehun-sur-Yèvre': {
+    en: {
+      name: 'Waste Disposal Terminal - Mehun-sur-Yèvre',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Asphalt access',
+      description: 'Disposal point for grey water and toilet cassettes. No drinking water service available at this facility.'
+    },
+    es: {
+      name: 'Borne de vaciado - Mehun-sur-Yèvre',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Acceso asfaltado',
+      description: 'Punto de vaciado para aguas grises y casetes WC. Sin servicio de agua potable disponible en esta instalación.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Mehun-sur-Yèvre',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphaltzufahrt',
+      description: 'Entsorgungsstelle für Grauwasser und WC-Kassetten. Kein Trinkwasserservice an dieser Anlage verfügbar.'
+    }
+  },
+  'Aire de camping-car Mareuil-sur-Lay - Borne de services': {
+    en: {
+      name: 'Mareuil-sur-Lay Motorhome Area - Service Terminal',
+      price: 'Paid (Water: ~€2/10min - Electricity: ~€3/4h)',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Technical service terminal located on the area. Paid water (~€2 for 10 minutes), paid electricity (~€3 for 4 hours). Grey water and toilet cassette disposal accessible.'
+    },
+    es: {
+      name: 'Área de autocaravanas Mareuil-sur-Lay - Borne de servicios',
+      price: 'De pago (Agua: ~2 €/10min - Electricidad: ~3 €/4h)',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Borne de servicios técnico situado en el área. Agua de pago (~2 € por 10 minutos), electricidad de pago (~3 € por 4 horas). Vaciado de aguas grises y casetes WC accesible.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz Mareuil-sur-Lay - Servicesäule',
+      price: 'Kostenpflichtig (Wasser: ~2 €/10 Min. - Strom: ~3 €/4 Std.)',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Technische Servicesäule auf dem Stellplatz. Kostenpflichtiges Wasser (~2 € für 10 Minuten), kostenpflichtiger Strom (~3 € für 4 Stunden). Grau- und Kassettenentsorgung zugänglich.'
+    }
+  },
+  'Aire d\'Aulnay - Borne de services & Vidange': {
+    en: {
+      name: 'Aulnay Area - Service Terminal & Waste Disposal',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Compacted gravel',
+      description: 'Artisanal/municipal service terminal offering free drinking water as well as free disposal for grey water and toilet cassettes.'
+    },
+    es: {
+      name: 'Área de Aulnay - Borne de servicios y Vaciado',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Estabilizado',
+      description: 'Borne de servicios artesanal/municipal que ofrece agua potable gratuita así como vaciado gratuito de aguas grises y casetes WC.'
+    },
+    de: {
+      name: 'Stellplatz Aulnay - Servicesäule & Entsorgung',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Kommunale Servicesäule mit kostenlosem Trinkwasser sowie kostenloser Entsorgung von Grauwasser und WC-Kassetten.'
+    }
+  },
+  'Aire de services de Léhon - Borne & Eau': {
+    en: {
+      name: 'Léhon Service Area - Terminal & Water',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Compacted gravel',
+      description: 'Completely free service terminal and water point located at the Léhon area. Convenient for refilling and waste disposal.'
+    },
+    es: {
+      name: 'Área de servicios de Léhon - Borne y Agua',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Estabilizado',
+      description: 'Borne de servicios y punto de agua totalmente gratuitos situados en el área de Léhon. Práctico para recargar y vaciar.'
+    },
+    de: {
+      name: 'Servicestation Léhon - Säule & Wasser',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Komplett kostenlose Servicesäule und Wasserstelle auf dem Stellplatz Léhon. Praktisch zum Auffüllen und Entsorgen.'
+    }
+  },
+  'Aire de Marboué - Vidanges & Eau': {
+    en: {
+      name: 'Marboué Area - Waste Disposal & Water',
+      price: 'Paid (water) / Free (waste disposal)',
+      stay: 'Quick service',
+      ground: 'Compacted gravel',
+      description: 'Municipal terminal offering free disposal of grey water and toilet cassettes, with a paid drinking water point.'
+    },
+    es: {
+      name: 'Área de Marboué - Vaciados y Agua',
+      price: 'De pago (agua) / Gratis (vaciados)',
+      stay: 'Servicio rápido',
+      ground: 'Estabilizado',
+      description: 'Borne municipal que ofrece vaciado gratuito de aguas grises y casetes WC, con punto de agua potable de pago.'
+    },
+    de: {
+      name: 'Stellplatz Marboué - Entsorgung & Wasser',
+      price: 'Kostenpflichtig (Wasser) / Kostenlos (Entsorgung)',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Kommunale Säule mit kostenloser Entsorgung für Grauwasser und WC-Kassetten sowie kostenpflichtigem Trinkwasser.'
+    }
+  },
+  'Aire de Saint-Denis-Lanneray - Vidanges': {
+    en: {
+      name: 'Saint-Denis-Lanneray Area - Waste Disposal',
+      price: 'Paid (water) / Free (waste disposal)',
+      stay: 'Quick service',
+      ground: 'Compacted gravel',
+      description: 'Service terminal allowing free disposal of grey water and toilet cassettes.'
+    },
+    es: {
+      name: 'Área de Saint-Denis-Lanneray - Vaciados',
+      price: 'De pago (agua) / Gratis (vaciados)',
+      stay: 'Servicio rápido',
+      ground: 'Estabilizado',
+      description: 'Borne de servicios que permite el vaciado gratuito de aguas grises y casetes WC.'
+    },
+    de: {
+      name: 'Stellplatz Saint-Denis-Lanneray - Entsorgung',
+      price: 'Kostenpflichtig (Wasser) / Kostenlos (Entsorgung)',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Servicesäule zur kostenlosen Entsorgung von Grauwasser und WC-Kassetten.'
+    }
+  },
+  'Aire de Saragosse - Vidanges & Borne': {
+    en: {
+      name: 'Zaragoza Area - Waste Disposal & Terminal',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Free municipal waste disposal area for grey water and toilet cassettes.'
+    },
+    es: {
+      name: 'Área de Zaragoza - Vaciados y Borne',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Área de vaciado municipal gratuita para aguas grises y casetes WC.'
+    },
+    de: {
+      name: 'Stellplatz Saragossa - Entsorgung & Säule',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Kostenlose kommunale Entsorgungsstation für Grauwasser und WC-Kassetten.'
+    }
+  },
+  'Aire de Combrée - Vidanges': {
+    en: {
+      name: 'Combrée Area - Waste Disposal',
+      price: 'Free (waste disposal)',
+      stay: 'Quick service',
+      ground: 'Compacted gravel',
+      description: 'Service terminal allowing free disposal of grey water and toilet cassettes for motorhomes.'
+    },
+    es: {
+      name: 'Área de Combrée - Vaciados',
+      price: 'Gratis (vaciados)',
+      stay: 'Servicio rápido',
+      ground: 'Estabilizado',
+      description: 'Borne de servicios que permite el vaciado gratuito de aguas grises y casetes WC para autocaravanas.'
+    },
+    de: {
+      name: 'Stellplatz Combrée - Entsorgung',
+      price: 'Kostenlos (Entsorgung)',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Servicesäule zur kostenlosen Entsorgung von Grauwasser und WC-Kassetten für Wohnmobile.'
+    }
+  },
+  'Aire de Combrée - Point d\'eau potable': {
+    en: {
+      name: 'Combrée Area - Drinking Water Point',
+      price: 'Free / Paid',
+      stay: 'Quick service',
+      ground: 'Compacted gravel',
+      description: 'Drinking water point available on the Combrée service terminal.'
+    },
+    es: {
+      name: 'Área de Combrée - Punto de agua potable',
+      price: 'Gratis / De pago',
+      stay: 'Servicio rápido',
+      ground: 'Estabilizado',
+      description: 'Punto de agua potable disponible en el borne de servicios de Combrée.'
+    },
+    de: {
+      name: 'Stellplatz Combrée - Trinkwasserstelle',
+      price: 'Kostenlos / Kostenpflichtig',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Trinkwasserstelle an der Servicesäule in Combrée.'
+    }
+  },
+  'Aire de Marolles-les-Braults - Vidanges & Eau': {
+    en: {
+      name: 'Marolles-les-Braults Area - Waste Disposal & Water',
+      price: '€2 (water) / Free (waste disposal)',
+      stay: 'Quick service',
+      ground: 'Compacted gravel',
+      description: 'Service terminal for grey water and toilet cassette disposal. Drinking water point available for €2.'
+    },
+    es: {
+      name: 'Área de Marolles-les-Braults - Vaciados y Agua',
+      price: '2 € (agua) / Gratis (vaciados)',
+      stay: 'Servicio rápido',
+      ground: 'Estabilizado',
+      description: 'Borne de servicios para el vaciado de aguas grises y casetes WC. Punto de agua potable disponible por 2 €.'
+    },
+    de: {
+      name: 'Stellplatz Marolles-les-Braults - Entsorgung & Wasser',
+      price: '2 € (Wasser) / Kostenlos (Entsorgung)',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Servicesäule zur Entsorgung von Grauwasser und WC-Kassetten. Trinkwasserstelle für 2 € verfügbar.'
+    }
+  },
+  'Aire de Thoard (La Chaunasse) - Vidanges': {
+    en: {
+      name: 'Thoard Area (La Chaunasse) - Waste Disposal',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Compacted gravel',
+      description: 'Area dedicated to free disposal of grey water and toilet cassettes for motorhomes.'
+    },
+    es: {
+      name: 'Área de Thoard (La Chaunasse) - Vaciados',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Estabilizado',
+      description: 'Zona dedicada al vaciado gratuito de aguas grises y casetes WC para autocaravanas.'
+    },
+    de: {
+      name: 'Stellplatz Thoard (La Chaunasse) - Entsorgung',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Bereich zur kostenlosen Entsorgung von Grauwasser und WC-Kassetten für Wohnmobile.'
+    }
+  },
+  'Aire de Cormeilles - Borne de Vidange': {
+    en: {
+      name: 'Cormeilles Area - Waste Disposal Terminal',
+      price: 'Free (Waste disposal)',
+      stay: 'Quick service',
+      ground: 'Compacted gravel',
+      description: 'Area dedicated to grey water and toilet cassette disposal for motorhomes (free access).'
+    },
+    es: {
+      name: 'Área de Cormeilles - Borne de Vaciado',
+      price: 'Gratis (Vaciados)',
+      stay: 'Servicio rápido',
+      ground: 'Estabilizado',
+      description: 'Zona dedicada al vaciado de aguas grises y casete WC para autocaravanas (acceso libre y gratuito).'
+    },
+    de: {
+      name: 'Stellplatz Cormeilles - Entsorgungssäule',
+      price: 'Kostenlos (Entsorgung)',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Bereich zur Entsorgung von Grauwasser und WC-Kassette für Wohnmobile (freier und kostenloser Zugang).'
+    }
+  },
+  'Aire d\'Esquelbecq - Borne de Vidange Eaux Grises': {
+    en: {
+      name: 'Esquelbecq Area - Grey Water Disposal Terminal',
+      price: 'Free (Waste disposal)',
+      stay: 'Quick service',
+      ground: 'Compacted gravel',
+      description: 'Area dedicated to grey water disposal (over grate) and toilet cassette emptying for motorhomes (free access).'
+    },
+    es: {
+      name: 'Área de Esquelbecq - Borne de Vaciado Aguas Grises',
+      price: 'Gratis (Vaciado)',
+      stay: 'Servicio rápido',
+      ground: 'Estabilizado',
+      description: 'Zona dedicada al vaciado de aguas grises (sobre rejilla) y del casete WC para autocaravanas (acceso libre y gratuito).'
+    },
+    de: {
+      name: 'Stellplatz Esquelbecq - Grauwasser-Entsorgungssäule',
+      price: 'Kostenlos (Entsorgung)',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Bereich zur Grauwasserentsorgung (über Bodeneinlass) und Entleerung der WC-Kassette für Wohnmobile (freier und kostenloser Zugang).'
+    }
+  },
+  'Área de servicios - Borne de Vidange Almoguera': {
+    en: {
+      name: 'Service Area - Almoguera Waste Disposal Terminal',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Sloped / Compacted gravel',
+      description: 'Area dedicated to free disposal of grey water and toilet cassettes. Watch out for the slope of the ground when maneuvering. It is advisable to avoid the village center by going via the chapel.'
+    },
+    es: {
+      name: 'Área de servicios - Borne de Vaciado Almoguera',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'En pendiente / Estabilizado',
+      description: 'Zona dedicada al vaciado gratuito de aguas grises y casetes WC. Atención a la pendiente del terreno al maniobrar. Se aconseja evitar el centro del pueblo pasando por la capilla.'
+    },
+    de: {
+      name: 'Servicestation - Entsorgungssäule Almoguera',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Abschüssig / Schotter',
+      description: 'Bereich zur kostenlosen Entsorgung von Grauwasser und WC-Kassetten. Beim Rangieren auf das Gefälle achten. Es wird empfohlen, das Dorfzentrum über die Kapelle zu umfahren.'
+    }
+  },
+  'Aire de Matha - Borne de Vidange': {
+    en: {
+      name: 'Matha Area - Waste Disposal Terminal',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Compacted gravel',
+      description: 'Free waste disposal area for grey water and toilet cassettes.'
+    },
+    es: {
+      name: 'Área de Matha - Borne de Vaciado',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Estabilizado',
+      description: 'Zona de vaciado gratuita para aguas grises y casetes WC.'
+    },
+    de: {
+      name: 'Stellplatz Matha - Entsorgungssäule',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Kostenloser Entsorgungsbereich für Grauwasser und WC-Kassetten.'
+    }
+  },
+  'Borne de vidange et robinet - Val-de-Cognac': {
+    en: {
+      name: 'Waste Disposal Terminal and Tap - Val-de-Cognac',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Asphalt access / Disposal slab',
+      description: 'Service terminal with disposal slab and water point (tap). Free. Warning: water is shut off due to frost from November to mid-April.'
+    },
+    es: {
+      name: 'Borne de vaciado y grifo - Val-de-Cognac',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Acceso asfaltado / Plataforma de vaciado',
+      description: 'Borne de servicio con plataforma de vaciado y punto de agua (grifo). Gratis. Atención: el agua está cortada por heladas de noviembre a mediados de abril.'
+    },
+    de: {
+      name: 'Entsorgungssäule und Wasserhahn - Val-de-Cognac',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphaltzufahrt / Entsorgungsplatte',
+      description: 'Servicesäule mit Entsorgungsplatte und Wasserstelle (Hahn). Kostenlos. Achtung: Wasser ist wegen Frostgefahr von November bis Mitte April abgestellt.'
+    }
+  },
+  'Borne de vidange - Astorga (Plaza de Toros)': {
+    en: {
+      name: 'Waste Disposal Terminal - Astorga (Plaza de Toros)',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Concrete slab / Compacted gravel',
+      description: 'Disposal slab for grey water and black water receptacle (WC). Free and easily accessible at the municipal area.'
+    },
+    es: {
+      name: 'Borne de vaciado - Astorga (Plaza de Toros)',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Plataforma de hormigón / Estabilizado',
+      description: 'Plataforma de vaciado para aguas grises y receptáculo de aguas negras (WC). Gratuito y de fácil acceso en el área municipal.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Astorga (Plaza de Toros)',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Betonplatte / Schotter',
+      description: 'Entsorgungsplatte für Grauwasser und Schwarzwasser-Auffangbecken (WC). Kostenlos und leicht zugänglich auf dem Gemeindeplatz.'
+    }
+  },
+  'Borne de vidange - Trasmoz': {
+    en: {
+      name: 'Waste Disposal Terminal - Trasmoz',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Concrete slab / Compacted gravel',
+      description: 'Free disposal slab for grey water discharge and cleaning of black water cassettes (WC) at the municipal area.'
+    },
+    es: {
+      name: 'Borne de vaciado - Trasmoz',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Plataforma de hormigón / Estabilizado',
+      description: 'Plataforma de vaciado gratuita para la evacuación de aguas grises y limpieza de casetes de aguas negras (WC) en el área municipal.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Trasmoz',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Betonplatte / Schotter',
+      description: 'Kostenlose Entsorgungsplatte für Grauwasser und Reinigung von Schwarzwasser-Kassetten (WC) auf dem Gemeindeplatz.'
+    }
+  },
+  'Zone de vidange - Pomarão': {
+    en: {
+      name: 'Waste Disposal Area - Pomarão',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Concrete / Rustic',
+      description: 'Rudimentary disposal point for grey water and toilet cassettes. Basic and simple installation, to be used as a backup. No drinking water for rinsing or refilling.'
+    },
+    es: {
+      name: 'Zona de vaciado - Pomarão',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Hormigón / Rústico',
+      description: 'Punto de vaciado rudimentario para aguas grises y casetes WC. Instalación básica y sencilla, para usar en caso de apuro. Sin agua potable para aclarar o llenar.'
+    },
+    de: {
+      name: 'Entsorgungsbereich - Pomarão',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Beton / Einfach',
+      description: 'Einfache Entsorgungsstelle für Grauwasser und WC-Kassetten. Sehr einfache Anlage, nur als Notlösung gedacht. Kein Trinkwasser zum Spülen oder Auffüllen.'
+    }
+  },
+  'Borne de vidange - Marmagne': {
+    en: {
+      name: 'Waste Disposal Terminal - Marmagne',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Paved slab',
+      description: 'Free disposal slab for grey water and toilet cassettes (black water) located at the Marmagne municipal area.'
+    },
+    es: {
+      name: 'Borne de vaciado - Marmagne',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Plataforma acondicionada',
+      description: 'Plataforma de vaciado gratuita para aguas grises y casetes WC (aguas negras) situada en el área municipal de Marmagne.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Marmagne',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Befestigte Platte',
+      description: 'Kostenlose Entsorgungsplatte für Grauwasser und WC-Kassetten (Schwarzwasser) auf dem Gemeindeplatz Marmagne.'
+    }
+  },
+  'Borne de vidange - Châteauroux': {
+    en: {
+      name: 'Waste Disposal Terminal - Châteauroux',
+      price: 'Free / Municipal',
+      stay: 'Service only',
+      ground: 'Paved slab',
+      description: 'Disposal slab for grey water and toilet cassettes located at the Avenue Daniel Bernardet area.'
+    },
+    es: {
+      name: 'Borne de vaciado - Châteauroux',
+      price: 'Gratis / Municipal',
+      stay: 'Solo servicio',
+      ground: 'Plataforma acondicionada',
+      description: 'Plataforma de vaciado para aguas grises y casetes WC situada en el área de la avenida Daniel Bernardet.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Châteauroux',
+      price: 'Kostenlos / Kommunal',
+      stay: 'Nur Service',
+      ground: 'Befestigte Platte',
+      description: 'Entsorgungsplatte für Grauwasser und WC-Kassetten auf dem Stellplatz an der Avenue Daniel Bernardet.'
+    }
+  },
+  'Borne de vidange - Monts de Guéret': {
+    en: {
+      name: 'Waste Disposal Terminal - Monts de Guéret',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Paved slab',
+      description: 'Disposal area for grey water and toilet cassettes located at the Monts de Guéret area.'
+    },
+    es: {
+      name: 'Borne de vaciado - Monts de Guéret',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Plataforma acondicionada',
+      description: 'Zona de vaciado para aguas grises y casetes WC situada en el área de Monts de Guéret.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Monts de Guéret',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Befestigte Platte',
+      description: 'Entsorgungsbereich für Grauwasser und WC-Kassetten auf dem Stellplatz Monts de Guéret.'
+    }
+  },
+  'Borne de vidange - Vierzon': {
+    en: {
+      name: 'Waste Disposal Terminal - Vierzon',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Paved slab',
+      description: 'Grey water and toilet cassette disposal available free of charge.'
+    },
+    es: {
+      name: 'Borne de vaciado - Vierzon',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Plataforma acondicionada',
+      description: 'Vaciado de aguas grises y casetes WC disponible gratuitamente.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Vierzon',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Befestigte Platte',
+      description: 'Kostenlose Entsorgung von Grauwasser und WC-Kassetten verfügbar.'
+    }
+  },
+  'Borne de vidange - Aubusson': {
+    en: {
+      name: 'Waste Disposal Terminal - Aubusson',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Paved slab',
+      description: 'Free waste disposal area for grey and black water. Bring a flexible hose if needed for drainage.'
+    },
+    es: {
+      name: 'Borne de vaciado - Aubusson',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Plataforma acondicionada',
+      description: 'Área de vaciado gratuita para aguas grises y negras. Prever una manguera flexible según el caso para la evacuación.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Aubusson',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Befestigte Platte',
+      description: 'Kostenlose Entsorgungsstation für Grau- und Schwarzwasser. Je nach Bedarf einen flexiblen Schlauch zur Entleerung bereithalten.'
+    }
+  },
+  'Borne de vidange - Romorantin-Lanthenay / Marmagne': {
+    en: {
+      name: 'Waste Disposal Terminal - Romorantin-Lanthenay / Marmagne',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Paved slab',
+      description: 'Free waste disposal area for grey water and toilet cassettes.'
+    },
+    es: {
+      name: 'Borne de vaciado - Romorantin-Lanthenay / Marmagne',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Plataforma acondicionada',
+      description: 'Área de vaciado gratuita para aguas grises y casetes WC.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Romorantin-Lanthenay / Marmagne',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Befestigte Platte',
+      description: 'Kostenlose Entsorgungsstation für Grauwasser und WC-Kassetten.'
+    }
+  },
+  'Borne de vidange - Issoudun (Rte de Reuilly)': {
+    en: {
+      name: 'Waste Disposal Terminal - Issoudun (Rte de Reuilly)',
+      price: 'Free',
+      stay: 'Service only (overnight parking prohibited)',
+      ground: 'Paved slab',
+      description: 'Free waste disposal area for grey water and toilet cassettes. Technical stop only.'
+    },
+    es: {
+      name: 'Borne de vaciado - Issoudun (Rte de Reuilly)',
+      price: 'Gratis',
+      stay: 'Solo servicio (pernocta prohibida)',
+      ground: 'Plataforma acondicionada',
+      description: 'Área de vaciado gratuita para aguas grises y casetes WC. Solo paso técnico.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Issoudun (Rte de Reuilly)',
+      price: 'Kostenlos',
+      stay: 'Nur Service (Übernachtung verboten)',
+      ground: 'Befestigte Platte',
+      description: 'Kostenlose Entsorgungsstation für Grauwasser und WC-Kassetten. Nur technischer Halt.'
+    }
+  },
+  'Borne de vidange - Saint-Georges-sur-Arnon (Les Soudis)': {
+    en: {
+      name: 'Waste Disposal Terminal - Saint-Georges-sur-Arnon (Les Soudis)',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Access slab',
+      description: 'Free disposal platform for grey water only (no cassette emptying or water refill).'
+    },
+    es: {
+      name: 'Borne de vaciado - Saint-Georges-sur-Arnon (Les Soudis)',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Plataforma de acceso',
+      description: 'Plataforma de vaciado gratuita solo para aguas grises (sin vaciado de casete ni recarga de agua).'
+    },
+    de: {
+      name: 'Entsorgungssäule - Saint-Georges-sur-Arnon (Les Soudis)',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Zufahrtsplatte',
+      description: 'Kostenlose Entsorgungsplattform nur für Grauwasser (keine Kassettenentleerung und kein Frischwasser).'
+    }
+  },
+  'Borne de vidange - Nancray': {
+    en: {
+      name: 'Waste Disposal Terminal - Nancray',
+      price: 'Free (water paid by token)',
+      stay: 'Service only',
+      ground: 'Access slab',
+      description: 'Free disposal platform for grey water and cassettes. Water refill possible via tokens sold at the Musée des Maisons Comtoises.'
+    },
+    es: {
+      name: 'Borne de vaciado - Nancray',
+      price: 'Gratis (agua de pago con ficha)',
+      stay: 'Solo servicio',
+      ground: 'Plataforma de acceso',
+      description: 'Plataforma de vaciado gratuita para aguas grises y casetes. Recarga de agua posible mediante fichas a la venta en el Musée des Maisons Comtoises.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Nancray',
+      price: 'Kostenlos (Wasser per Jeton kostenpflichtig)',
+      stay: 'Nur Service',
+      ground: 'Zufahrtsplatte',
+      description: 'Kostenlose Entsorgungsplattform für Grauwasser und Kassetten. Wasserbefüllung per Jeton möglich, erhältlich im Musée des Maisons Comtoises.'
+    }
+  },
+  'Borne de vidange - Gray': {
+    en: {
+      name: 'Waste Disposal Terminal - Gray',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Access slab',
+      description: 'Disposal platform for grey water accessible from Rue de la Plage.'
+    },
+    es: {
+      name: 'Borne de vaciado - Gray',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Plataforma de acceso',
+      description: 'Plataforma de vaciado para aguas grises accesible desde la rue de la Plage.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Gray',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Zufahrtsplatte',
+      description: 'Entsorgungsplattform für Grauwasser, zugänglich über die Rue de la Plage.'
+    }
+  },
+  'Borne de vidange - Villers-Cotterêts': {
+    en: {
+      name: 'Waste Disposal Terminal - Villers-Cotterêts',
+      price: 'Free (water paid at terminal)',
+      stay: 'Service only',
+      ground: 'Access slab',
+      description: 'Disposal platform located about 100 m from the parking area, on the other side of the intermunicipal swimming pool. Free waste water and cassette disposal; paid drinking water refill via terminal (€3).'
+    },
+    es: {
+      name: 'Borne de vaciado - Villers-Cotterêts',
+      price: 'Gratis (agua de pago en el borne)',
+      stay: 'Solo servicio',
+      ground: 'Plataforma de acceso',
+      description: 'Plataforma de vaciado situada a unos 100 m del área de estacionamiento, al otro lado de la piscina intercomunal. Vaciado de aguas residuales y casetes gratuito; recarga de agua potable de pago mediante borne (3 €).'
+    },
+    de: {
+      name: 'Entsorgungssäule - Villers-Cotterêts',
+      price: 'Kostenlos (Wasser an der Säule kostenpflichtig)',
+      stay: 'Nur Service',
+      ground: 'Zufahrtsplatte',
+      description: 'Entsorgungsplattform ca. 100 m vom Stellplatz entfernt, auf der anderen Seite des Schwimmbads. Abwasser- und Kassettenentsorgung kostenlos; Trinkwasser kostenpflichtig an der Säule (3 €).'
+    }
+  },
+  'Borne de services - Saint-Georges-du-Rosay': {
+    en: {
+      name: 'Service Terminal - Saint-Georges-du-Rosay',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Access slab',
+      description: 'Free municipal service terminal including waste water/cassette disposal as well as drinking water refill.'
+    },
+    es: {
+      name: 'Borne de servicios - Saint-Georges-du-Rosay',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Plataforma de acceso',
+      description: 'Borne de servicios municipal gratuito que incluye vaciado de aguas residuales/casetes así como recarga de agua potable.'
+    },
+    de: {
+      name: 'Servicesäule - Saint-Georges-du-Rosay',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Zufahrtsplatte',
+      description: 'Kostenlose kommunale Servicesäule mit Abwasser-/Kassettenentsorgung sowie Trinkwasserbefüllung.'
+    }
+  },
+  'Borne de vidange - Bergues': {
+    en: {
+      name: 'Waste Disposal Terminal - Bergues',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Access slab',
+      description: 'Municipal disposal platform for waste water (grey water and toilet cassettes) and trash bins, freely accessible on site.'
+    },
+    es: {
+      name: 'Borne de vaciado - Bergues',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Plataforma de acceso',
+      description: 'Plataforma municipal de vaciado de aguas residuales (aguas grises y casetes WC) y papeleras, de acceso gratuito en el lugar.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Bergues',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Zufahrtsplatte',
+      description: 'Kommunale Entsorgungsplattform für Abwasser (Grauwasser und WC-Kassetten) sowie Mülleimer, vor Ort kostenlos zugänglich.'
+    }
+  },
+  'Aire de vidange - Acquasparta': {
+    en: {
+      name: 'Waste Disposal Area - Acquasparta',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt / Concrete',
+      description: 'Free waste water and black water cassette disposal area at the Acquasparta municipal parking.'
+    },
+    es: {
+      name: 'Área de vaciado - Acquasparta',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto / Hormigón',
+      description: 'Zona gratuita de vaciado de aguas residuales y casetes negras en el parking municipal de Acquasparta.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Acquasparta',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt / Beton',
+      description: 'Kostenloser Entsorgungsbereich für Abwasser und Schwarzwasserkassetten auf dem Gemeindeparkplatz Acquasparta.'
+    }
+  },
+  'Aire de vidange - Castel Ritaldi': {
+    en: {
+      name: 'Waste Disposal Area - Castel Ritaldi',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt / Concrete',
+      description: 'Free waste water disposal area at the olive oil mill site.'
+    },
+    es: {
+      name: 'Área de vaciado - Castel Ritaldi',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto / Hormigón',
+      description: 'Zona gratuita de vaciado de aguas residuales en el recinto de la almazara.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Castel Ritaldi',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt / Beton',
+      description: 'Kostenloser Entsorgungsbereich für Abwasser auf dem Gelände der Ölmühle.'
+    }
+  },
+  'Aire de vidange - Fivizzano': {
+    en: {
+      name: 'Waste Disposal Area - Fivizzano',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt / Concrete',
+      description: 'Free waste water and black water cassette disposal platform at the Fivizzano municipal area.'
+    },
+    es: {
+      name: 'Área de vaciado - Fivizzano',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto / Hormigón',
+      description: 'Plataforma gratuita de vaciado de aguas residuales y casetes negras en el área municipal de Fivizzano.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Fivizzano',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt / Beton',
+      description: 'Kostenlose Entsorgungsplattform für Abwasser und Schwarzwasserkassetten auf dem Gemeindeplatz Fivizzano.'
+    }
+  },
+  'Aire de vidange - Collodi': {
+    en: {
+      name: 'Waste Disposal Area - Collodi',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Free waste water and cassette disposal area at the Collodi municipal area.'
+    },
+    es: {
+      name: 'Área de vaciado - Collodi',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Zona gratuita de vaciado de aguas residuales y casetes en el área municipal de Collodi.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Collodi',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Kostenloser Entsorgungsbereich für Abwasser und Kassetten auf dem Gemeindeplatz Collodi.'
+    }
+  },
+  'Aire de vidange - Livourne': {
+    en: {
+      name: 'Waste Disposal Area - Livorno',
+      price: 'Free',
+      stay: 'Services only',
+      ground: 'Asphalt',
+      description: 'Free disposal platform for waste water (grey) and toilet cassettes (black).'
+    },
+    es: {
+      name: 'Área de vaciado - Livorno',
+      price: 'Gratis',
+      stay: 'Solo servicios',
+      ground: 'Asfalto',
+      description: 'Plataforma de vaciado gratuita para aguas residuales (grises) y casetes WC (negras).'
+    },
+    de: {
+      name: 'Entsorgungsstation - Livorno',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphalt',
+      description: 'Kostenlose Entsorgungsplattform für Abwasser (Grau) und WC-Kassetten (Schwarz).'
+    }
+  },
+  'Aire de vidange - Bagni di Lucca': {
+    en: {
+      name: 'Waste Disposal Area - Bagni di Lucca',
+      price: 'Free',
+      stay: 'Services only',
+      ground: 'Compacted gravel',
+      description: 'Disposal terminal for waste water and toilet cassettes at the Via Lima area.'
+    },
+    es: {
+      name: 'Área de vaciado - Bagni di Lucca',
+      price: 'Gratis',
+      stay: 'Solo servicios',
+      ground: 'Estabilizado',
+      description: 'Borne de vaciado para aguas residuales y casetes WC en el área de Via Lima.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Bagni di Lucca',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Entsorgungssäule für Abwasser und WC-Kassetten auf dem Stellplatz Via Lima.'
+    }
+  },
+  'Aire de vidange - Gambassi Terme': {
+    en: {
+      name: 'Waste Disposal Area - Gambassi Terme',
+      price: 'Free',
+      stay: 'Services only',
+      ground: 'Asphalt',
+      description: 'Free shared disposal platform for grey and black water.'
+    },
+    es: {
+      name: 'Área de vaciado - Gambassi Terme',
+      price: 'Gratis',
+      stay: 'Solo servicios',
+      ground: 'Asfalto',
+      description: 'Plataforma de vaciado colectiva gratuita para aguas grises y negras.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Gambassi Terme',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphalt',
+      description: 'Kostenlose gemeinsame Entsorgungsplattform für Grau- und Schwarzwasser.'
+    }
+  },
+  'Aire de vidange - Leidersbach': {
+    en: {
+      name: 'Waste Disposal Area - Leidersbach',
+      price: 'Free',
+      stay: 'Services only',
+      ground: 'Asphalt',
+      description: 'Free disposal area for waste water and toilet cassettes at the Hofwiese area.'
+    },
+    es: {
+      name: 'Área de vaciado - Leidersbach',
+      price: 'Gratis',
+      stay: 'Solo servicios',
+      ground: 'Asfalto',
+      description: 'Zona gratuita de vaciado para aguas residuales y casetes WC en el área de Hofwiese.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Leidersbach',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphalt',
+      description: 'Kostenloser Entsorgungsbereich für Abwasser und WC-Kassetten auf dem Stellplatz an der Hofwiese.'
+    }
+  },
+  'Aire de vidange - Ramstein-Miesenbach': {
+    en: {
+      name: 'Waste Disposal Area - Ramstein-Miesenbach',
+      price: 'Free',
+      stay: 'Services only',
+      ground: 'Asphalt',
+      description: 'Free disposal area for grey water and toilet cassettes near the Seewoog.'
+    },
+    es: {
+      name: 'Área de vaciado - Ramstein-Miesenbach',
+      price: 'Gratis',
+      stay: 'Solo servicios',
+      ground: 'Asfalto',
+      description: 'Zona gratuita de vaciado para aguas grises y casetes WC cerca del Seewoog.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Ramstein-Miesenbach',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphalt',
+      description: 'Kostenloser Entsorgungsbereich für Grauwasser und WC-Kassetten nahe dem Seewoog.'
+    }
+  },
+  'Aire de vidange - Niederstetten': {
+    en: {
+      name: 'Waste Disposal Area - Niederstetten',
+      price: 'Free',
+      stay: 'Services only',
+      ground: 'Asphalt',
+      description: 'Free disposal area for waste water and toilet cassettes at the Frickentalplatz area.'
+    },
+    es: {
+      name: 'Área de vaciado - Niederstetten',
+      price: 'Gratis',
+      stay: 'Solo servicios',
+      ground: 'Asfalto',
+      description: 'Zona gratuita de vaciado para aguas residuales y casetes WC en el área de Frickentalplatz.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Niederstetten',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphalt',
+      description: 'Kostenloser Entsorgungsbereich für Abwasser und WC-Kassetten auf dem Stellplatz Frickentalplatz.'
+    }
+  },
+  'Aire de vidange - Bad Camberg': {
+    en: {
+      name: 'Waste Disposal Area - Bad Camberg',
+      price: 'Free',
+      stay: 'Services only',
+      ground: 'Asphalt',
+      description: 'Free disposal area for grey water and toilet cassette at P1.'
+    },
+    es: {
+      name: 'Área de vaciado - Bad Camberg',
+      price: 'Gratis',
+      stay: 'Solo servicios',
+      ground: 'Asfalto',
+      description: 'Zona gratuita de vaciado para aguas grises y casete WC en el P1.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Bad Camberg',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphalt',
+      description: 'Kostenloser Entsorgungsbereich für Grauwasser und WC-Kassette auf dem P1.'
+    }
+  },
+  'Aire de vidange - Bilzen': {
+    en: {
+      name: 'Waste Disposal Area - Bilzen',
+      price: 'Free',
+      stay: 'Services only',
+      ground: 'Asphalt',
+      description: 'Free disposal area for waste water and toilet cassettes at the Lanakerdij area.'
+    },
+    es: {
+      name: 'Área de vaciado - Bilzen',
+      price: 'Gratis',
+      stay: 'Solo servicios',
+      ground: 'Asfalto',
+      description: 'Zona gratuita de vaciado para aguas residuales y casetes WC en el área de Lanakerdij.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Bilzen',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphalt',
+      description: 'Kostenloser Entsorgungsbereich für Abwasser und WC-Kassetten auf dem Stellplatz Lanakerdij.'
+    }
+  },
+  'Aire de vidange - Haren (De Lijte)': {
+    en: {
+      name: 'Waste Disposal Area - Haren (De Lijte)',
+      price: 'Free',
+      stay: 'Services only',
+      ground: 'Asphalt',
+      description: 'Floor hatch for free disposal of grey water and toilet cassettes.'
+    },
+    es: {
+      name: 'Área de vaciado - Haren (De Lijte)',
+      price: 'Gratis',
+      stay: 'Solo servicios',
+      ground: 'Asfalto',
+      description: 'Trampilla en el suelo para el vaciado gratuito de aguas grises y casetes WC.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Haren (De Lijte)',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphalt',
+      description: 'Bodenklappe zur kostenlosen Entsorgung von Grauwasser und WC-Kassetten.'
+    }
+  },
+  'Borne de vidange - Løkken Verk': {
+    en: {
+      name: 'Waste Disposal Terminal - Løkken Verk',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Motorhome waste disposal point located at the Løkken Verk area, free access.'
+    },
+    es: {
+      name: 'Borne de vaciado - Løkken Verk',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Punto de vaciado para autocaravanas situado en el área de Løkken Verk, acceso libre y gratuito.'
+    },
+    de: {
+      name: 'Entsorgungssäule - Løkken Verk',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Wohnmobil-Entsorgungsstelle auf dem Stellplatz Løkken Verk, freier und kostenloser Zugang.'
+    }
+  },
+  'Guadix - Vidange & Services': {
+    en: {
+      name: 'Guadix - Waste Disposal & Services',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Roadside / Asphalt',
+      description: 'Waste disposal point (grey and black water) and clean water tap located outside the large Zona Ferial parking lot, along the avenue.'
+    },
+    es: {
+      name: 'Guadix - Vaciado y Servicios',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Borde de carretera / Asfalto',
+      description: 'Punto de vaciado (aguas grises y negras) y toma de agua limpia situado en el exterior del gran parking de la Zona Ferial, a lo largo de la avenida.'
+    },
+    de: {
+      name: 'Guadix - Entsorgung & Service',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Straßenrand / Asphalt',
+      description: 'Entsorgungsstelle (Grau- und Schwarzwasser) und Frischwasseranschluss außerhalb des großen Parkplatzes der Zona Ferial, entlang der Allee.'
+    }
+  },
+  'Cornas - Point Vidange': {
+    en: {
+      name: 'Cornas - Waste Disposal Point',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Waste disposal area for grey water and toilet cassettes (black water) on the motorhome area. Free-access floor grate and cassette drain.'
+    },
+    es: {
+      name: 'Cornas - Punto de Vaciado',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Zona de vaciado para aguas grises y casetes WC (aguas negras) en el área de autocaravanas. Rejilla en el suelo y vaciado de casete de acceso libre.'
+    },
+    de: {
+      name: 'Cornas - Entsorgungsstelle',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphalt / Schotter',
+      description: 'Entsorgungsbereich für Grauwasser und WC-Kassetten (Schwarzwasser) auf dem Wohnmobilstellplatz. Bodeneinlass und Kassettenentsorgung frei zugänglich.'
+    }
+  },
+  'Montvendre - Point Vidange': {
+    en: {
+      name: 'Montvendre - Waste Disposal Point',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Grey and black water disposal platform located at the municipal area.'
+    },
+    es: {
+      name: 'Montvendre - Punto de Vaciado',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Plataforma de vaciado de aguas grises y negras situada en el área municipal.'
+    },
+    de: {
+      name: 'Montvendre - Entsorgungsstelle',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Entsorgungsplattform für Grau- und Schwarzwasser auf dem Gemeindeplatz.'
+    }
+  },
+  'Aire de vidange - Lemberg': {
+    en: {
+      name: 'Waste Disposal Area - Lemberg',
+      price: 'Free',
+      stay: 'Services only',
+      ground: 'Cobblestones / Asphalt',
+      description: 'Free disposal area for waste water and toilet cassettes at the Talstraße area.'
+    },
+    es: {
+      name: 'Área de vaciado - Lemberg',
+      price: 'Gratis',
+      stay: 'Solo servicios',
+      ground: 'Adoquines / Asfalto',
+      description: 'Zona de vaciado gratuita para aguas residuales y casetes WC en el área de la Talstraße.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Lemberg',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Pflaster / Asphalt',
+      description: 'Kostenloser Entsorgungsbereich für Abwasser und WC-Kassetten auf dem Stellplatz Talstraße.'
+    }
+  },
+  'Saint-Victor-sur-Loire - Zone de vidange': {
+    en: {
+      name: 'Saint-Victor-sur-Loire - Waste Disposal Area',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Free-access waste disposal station dedicated to grey and black water discharge, located near the parking area.'
+    },
+    es: {
+      name: 'Saint-Victor-sur-Loire - Zona de vaciado',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Estación de vaciado de acceso libre dedicada a la evacuación de aguas grises y negras, situada cerca del área de estacionamiento.'
+    },
+    de: {
+      name: 'Saint-Victor-sur-Loire - Entsorgungsbereich',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Frei zugängliche Entsorgungsstation für Grau- und Schwarzwasser in der Nähe des Stellplatzes.'
+    }
+  },
+  'Ville-sous-Anjou - Zone de vidange': {
+    en: {
+      name: 'Ville-sous-Anjou - Waste Disposal Area',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Free-access grey and black water disposal platform at the municipal parking lot.'
+    },
+    es: {
+      name: 'Ville-sous-Anjou - Zona de vaciado',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Plataforma de vaciado de aguas grises y negras gratuita y de libre acceso en el parking municipal.'
+    },
+    de: {
+      name: 'Ville-sous-Anjou - Entsorgungsbereich',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Kostenlose, frei zugängliche Entsorgungsplattform für Grau- und Schwarzwasser auf dem Gemeindeparkplatz.'
+    }
+  },
+  'Saint-Jean-en-Royans - Zone de vidange': {
+    en: {
+      name: 'Saint-Jean-en-Royans - Waste Disposal Area',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Free disposal platform for grey and black water. Waste sorting trash containers available.'
+    },
+    es: {
+      name: 'Saint-Jean-en-Royans - Zona de vaciado',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Plataforma de vaciado gratuita para aguas grises y negras. Contenedores de basura con reciclaje a disposición.'
+    },
+    de: {
+      name: 'Saint-Jean-en-Royans - Entsorgungsbereich',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Kostenlose Entsorgungsplattform für Grau- und Schwarzwasser. Müllcontainer mit Mülltrennung vorhanden.'
+    }
+  },
+  'Saint-Marcellin - Zone de vidange': {
+    en: {
+      name: 'Saint-Marcellin - Waste Disposal Area',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Free disposal platform for grey water and black water cassette, accessible year-round near the Friday market.'
+    },
+    es: {
+      name: 'Saint-Marcellin - Zona de vaciado',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Plataforma de vaciado gratuita para aguas grises y casete negro, accesible todo el año cerca del mercado de los viernes.'
+    },
+    de: {
+      name: 'Saint-Marcellin - Entsorgungsbereich',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Kostenlose Entsorgungsplattform für Grauwasser und Schwarzwasser-Kassette, ganzjährig zugänglich nahe dem Freitagsmarkt.'
+    }
+  },
+  'Aire de vidange - Bernex': {
+    en: {
+      name: 'Waste Disposal Area - Bernex',
+      price: 'Paid (Flot Bleu terminal)',
+      stay: 'Occasional access',
+      ground: 'Compacted gravel',
+      description: 'Grey and black water disposal station associated with the Flot Bleu terminal.'
+    },
+    es: {
+      name: 'Área de vaciado - Bernex',
+      price: 'De pago (Borne Flot Bleu)',
+      stay: 'Acceso puntual',
+      ground: 'Estabilizado',
+      description: 'Estación de vaciado de aguas grises y negras asociada al borne Flot Bleu.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Bernex',
+      price: 'Kostenpflichtig (Flot-Bleu-Säule)',
+      stay: 'Kurzzeitiger Zugang',
+      ground: 'Schotter',
+      description: 'Entsorgungsstation für Grau- und Schwarzwasser an der Flot-Bleu-Säule.'
+    }
+  },
+  'Aire de vidange - Bourg-en-Bresse': {
+    en: {
+      name: 'Waste Disposal Area - Bourg-en-Bresse',
+      price: 'Free',
+      stay: 'Occasional access',
+      ground: 'Compacted gravel',
+      description: 'Grey and black water disposal area associated with the motorhome area.'
+    },
+    es: {
+      name: 'Área de vaciado - Bourg-en-Bresse',
+      price: 'Gratis',
+      stay: 'Acceso puntual',
+      ground: 'Estabilizado',
+      description: 'Zona de vaciado de aguas grises y negras asociada al área.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Bourg-en-Bresse',
+      price: 'Kostenlos',
+      stay: 'Kurzzeitiger Zugang',
+      ground: 'Schotter',
+      description: 'Entsorgungsbereich für Grau- und Schwarzwasser am Stellplatz.'
+    }
+  },
+  'Aire de vidange - La Chapelle-de-Guinchay': {
+    en: {
+      name: 'Waste Disposal Area - La Chapelle-de-Guinchay',
+      price: 'Free',
+      stay: 'Occasional access',
+      ground: 'Compacted gravel',
+      description: 'Free grey and black water disposal area associated with the motorhome area.'
+    },
+    es: {
+      name: 'Área de vaciado - La Chapelle-de-Guinchay',
+      price: 'Gratis',
+      stay: 'Acceso puntual',
+      ground: 'Estabilizado',
+      description: 'Zona de vaciado gratuita de aguas grises y negras asociada al área.'
+    },
+    de: {
+      name: 'Entsorgungsstation - La Chapelle-de-Guinchay',
+      price: 'Kostenlos',
+      stay: 'Kurzzeitiger Zugang',
+      ground: 'Schotter',
+      description: 'Kostenloser Entsorgungsbereich für Grau- und Schwarzwasser am Stellplatz.'
+    }
+  },
+  'Aire de vidange - Nancray': {
+    en: {
+      name: 'Waste Disposal Area - Nancray',
+      price: 'Free (Disposal / Water paid by token)',
+      stay: 'Occasional access',
+      ground: 'Large meadow / Sloped ground',
+      description: 'Disposal area associated with the museum parking lot. Paid water by token available at the museum (seasonal opening).'
+    },
+    es: {
+      name: 'Área de vaciado - Nancray',
+      price: 'Gratis (Vaciado / Agua de pago con ficha)',
+      stay: 'Acceso puntual',
+      ground: 'Gran pradera / Terreno en pendiente',
+      description: 'Zona de vaciado asociada al parking del museo. Agua de pago con ficha disponible en el museo (apertura estacional).'
+    },
+    de: {
+      name: 'Entsorgungsstation - Nancray',
+      price: 'Kostenlos (Entsorgung / Wasser per Jeton kostenpflichtig)',
+      stay: 'Kurzzeitiger Zugang',
+      ground: 'Große Wiese / Abschüssiges Gelände',
+      description: 'Entsorgungsbereich am Museumsparkplatz. Wasser kostenpflichtig per Jeton im Museum erhältlich (saisonale Öffnung).'
+    }
+  },
+  'Aire de vidange - Dudelange': {
+    en: {
+      name: 'Waste Disposal Area - Dudelange',
+      price: 'Free',
+      stay: 'Occasional access',
+      ground: 'Compacted gravel',
+      description: 'Free grey and black water disposal area associated with the motorhome area.'
+    },
+    es: {
+      name: 'Área de vaciado - Dudelange',
+      price: 'Gratis',
+      stay: 'Acceso puntual',
+      ground: 'Estabilizado',
+      description: 'Zona de vaciado gratuita de aguas grises y negras asociada al área.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Dudelange',
+      price: 'Kostenlos',
+      stay: 'Kurzzeitiger Zugang',
+      ground: 'Schotter',
+      description: 'Kostenloser Entsorgungsbereich für Grau- und Schwarzwasser am Stellplatz.'
+    }
+  },
+  'Aire de vidange - Rodemack': {
+    en: {
+      name: 'Waste Disposal Area - Rodemack',
+      price: 'Free',
+      stay: 'Occasional access',
+      ground: 'Unpaved',
+      description: 'Free grey and black water disposal area.'
+    },
+    es: {
+      name: 'Área de vaciado - Rodemack',
+      price: 'Gratis',
+      stay: 'Acceso puntual',
+      ground: 'Sin pavimentar',
+      description: 'Zona de vaciado gratuita de aguas grises y negras.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Rodemack',
+      price: 'Kostenlos',
+      stay: 'Kurzzeitiger Zugang',
+      ground: 'Unbefestigt',
+      description: 'Kostenloser Entsorgungsbereich für Grau- und Schwarzwasser.'
+    }
+  },
+  'Aire de vidange - Koerich': {
+    en: {
+      name: 'Waste Disposal Area - Koerich',
+      price: 'Free',
+      stay: 'Occasional access',
+      ground: 'Paved ground',
+      description: 'Fully accessible and free disposal area for grey and black water, located on the paved ground at the entrance of the municipal area.'
+    },
+    es: {
+      name: 'Área de vaciado - Koerich',
+      price: 'Gratis',
+      stay: 'Acceso puntual',
+      ground: 'Suelo pavimentado',
+      description: 'Espacio de vaciado para aguas grises y negras totalmente accesible y gratuito, situado en el suelo pavimentado a la entrada del área municipal.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Koerich',
+      price: 'Kostenlos',
+      stay: 'Kurzzeitiger Zugang',
+      ground: 'Gepflasterter Boden',
+      description: 'Frei zugänglicher und kostenloser Entsorgungsbereich für Grau- und Schwarzwasser auf dem gepflasterten Boden am Eingang des Gemeindeplatzes.'
+    }
+  },
+  'Aire de vidange - Boulaide': {
+    en: {
+      name: 'Waste Disposal Area - Boulaide',
+      price: 'Free',
+      stay: 'Occasional access',
+      ground: 'Compacted gravel',
+      description: 'Grey and black water disposal area accessible at the municipal area.'
+    },
+    es: {
+      name: 'Área de vaciado - Boulaide',
+      price: 'Gratis',
+      stay: 'Acceso puntual',
+      ground: 'Estabilizado',
+      description: 'Zona de vaciado de aguas grises y negras accesible en el área municipal.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Boulaide',
+      price: 'Kostenlos',
+      stay: 'Kurzzeitiger Zugang',
+      ground: 'Schotter',
+      description: 'Entsorgungsbereich für Grau- und Schwarzwasser auf dem Gemeindeplatz.'
+    }
+  },
+  'Aire de Vidange - Connerré': {
+    en: {
+      name: 'Waste Disposal Area - Connerré',
+      price: 'Free',
+      stay: 'Free access 24/7, year-round',
+      ground: 'Asphalt',
+      description: 'Free disposal platform for waste water (grey water) and toilet cassette receptacle (black water). Located at the back of the municipal parking lot.'
+    },
+    es: {
+      name: 'Área de Vaciado - Connerré',
+      price: 'Gratis',
+      stay: 'Acceso libre 24h, todo el año',
+      ground: 'Asfalto',
+      description: 'Plataforma de vaciado gratuita para aguas residuales (aguas grises) y receptáculo para casete WC (aguas negras). Situada al fondo del parking municipal.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Connerré',
+      price: 'Kostenlos',
+      stay: 'Freier Zugang rund um die Uhr, ganzjährig',
+      ground: 'Asphalt',
+      description: 'Kostenlose Entsorgungsplattform für Abwasser (Grauwasser) und Auffangbecken für WC-Kassetten (Schwarzwasser). Am Ende des Gemeindeparkplatzes gelegen.'
+    }
+  },
+  'Aire de Vidange - Spay': {
+    en: {
+      name: 'Waste Disposal Area - Spay',
+      price: 'Free',
+      stay: 'Free access 24/7, year-round',
+      ground: 'Asphalt',
+      description: 'Waste water (grey) disposal and toilet cassette rinsing/emptying area. Easy access for large vehicles. Trash containers nearby.'
+    },
+    es: {
+      name: 'Área de Vaciado - Spay',
+      price: 'Gratis',
+      stay: 'Acceso libre 24h, todo el año',
+      ground: 'Asfalto',
+      description: 'Zona de vaciado de aguas residuales (grises) y de aclarado/vaciado de casetes WC. Fácil acceso para vehículos grandes. Contenedores de basura cerca.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Spay',
+      price: 'Kostenlos',
+      stay: 'Freier Zugang rund um die Uhr, ganzjährig',
+      ground: 'Asphalt',
+      description: 'Entsorgungsbereich für Abwasser (Grauwasser) sowie zum Spülen/Entleeren von WC-Kassetten. Einfache Zufahrt für große Fahrzeuge. Müllcontainer in der Nähe.'
+    }
+  },
+  'Aire de Vidange - Saint-Urbain': {
+    en: {
+      name: 'Waste Disposal Area - Saint-Urbain',
+      price: 'Free',
+      stay: 'Free access 24/7',
+      ground: 'Compacted gravel',
+      description: 'Very well-designed grey water disposal platform and toilet cassette rinser to make the chore easier. Spacious pitch with easy maneuvering.'
+    },
+    es: {
+      name: 'Área de Vaciado - Saint-Urbain',
+      price: 'Gratis',
+      stay: 'Acceso libre 24h',
+      ground: 'Estabilizado',
+      description: 'Plataforma de vaciado de aguas grises y aclarador de casete WC muy bien acondicionados para facilitar la tarea. Espacio amplio y maniobras fáciles.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Saint-Urbain',
+      price: 'Kostenlos',
+      stay: 'Freier Zugang rund um die Uhr',
+      ground: 'Schotter',
+      description: 'Sehr gut ausgestattete Grauwasser-Entsorgungsplattform und WC-Kassettenspüler für eine einfache Handhabung. Großzügiger Platz und einfaches Rangieren.'
+    }
+  },
+  'Aire de Vidange - Savenay (Hyper U)': {
+    en: {
+      name: 'Waste Disposal Area - Savenay (Hyper U)',
+      price: 'Free',
+      stay: 'Free access during the day (3 to 4 spaces max)',
+      ground: 'Asphalt',
+      description: 'Free grey and black water disposal platform near the U gas station. Limited space for 3 to 4 vehicles, reserved for daytime stops.'
+    },
+    es: {
+      name: 'Área de Vaciado - Savenay (Hyper U)',
+      price: 'Gratis',
+      stay: 'Acceso libre de día (3 a 4 plazas máx.)',
+      ground: 'Asfalto',
+      description: 'Plataforma de vaciado gratuita de aguas grises y negras cerca de la gasolinera U. Espacio reducido para 3 a 4 vehículos, reservado a paradas diurnas.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Savenay (Hyper U)',
+      price: 'Kostenlos',
+      stay: 'Freier Zugang tagsüber (max. 3 bis 4 Plätze)',
+      ground: 'Asphalt',
+      description: 'Kostenlose Entsorgungsplattform für Grau- und Schwarzwasser nahe der U-Tankstelle. Begrenzter Platz für 3 bis 4 Fahrzeuge, nur für Tageshalte.'
+    }
+  },
+  'Aire de Vidange - Parcé-sur-Sarthe': {
+    en: {
+      name: 'Waste Disposal Area - Parcé-sur-Sarthe',
+      price: 'Free',
+      stay: 'Free access',
+      ground: 'Compacted gravel',
+      description: 'Free disposal area for grey water and toilet cassette, located at the shaded motorhome area on Allée Marcel Pagnol.'
+    },
+    es: {
+      name: 'Área de Vaciado - Parcé-sur-Sarthe',
+      price: 'Gratis',
+      stay: 'Acceso libre',
+      ground: 'Estabilizado',
+      description: 'Zona de vaciado gratuita para aguas grises y casete WC, situada en el área sombreada para autocaravanas de Allée Marcel Pagnol.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Parcé-sur-Sarthe',
+      price: 'Kostenlos',
+      stay: 'Freier Zugang',
+      ground: 'Schotter',
+      description: 'Kostenloser Entsorgungsbereich für Grauwasser und WC-Kassette auf dem schattigen Wohnmobilstellplatz in der Allée Marcel Pagnol.'
+    }
+  },
+  'Aire de Vidange - Camping Municipal de l\'Hippodrome': {
+    en: {
+      name: 'Waste Disposal Area - Municipal Campsite de l\'Hippodrome',
+      price: 'Free waste disposal / Paid water',
+      stay: 'Technical stop only (no parking)',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Service point located at the entrance of the Hippodrome municipal campsite. Free grey water and toilet cassette disposal. Paid drinking water refill.'
+    },
+    es: {
+      name: 'Área de Vaciado - Camping Municipal de l\'Hippodrome',
+      price: 'Vaciado gratis / Agua de pago',
+      stay: 'Parada técnica únicamente (sin estacionamiento)',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Punto de servicio situado a la entrada del camping municipal de l\'Hippodrome. Vaciado gratuito de aguas grises y casetes WC. Recarga de agua potable de pago.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Städtischer Campingplatz de l\'Hippodrome',
+      price: 'Entsorgung kostenlos / Wasser kostenpflichtig',
+      stay: 'Nur technischer Halt (kein Parken)',
+      ground: 'Asphalt / Schotter',
+      description: 'Servicestation am Eingang des städtischen Campingplatzes de l\'Hippodrome. Kostenlose Entsorgung von Grauwasser und WC-Kassetten. Trinkwasser kostenpflichtig.'
+    }
+  },
+  'Aire de Vidange - Espace Saint-Fiacre': {
+    en: {
+      name: 'Waste Disposal Area - Espace Saint-Fiacre',
+      price: 'Free',
+      stay: 'Free access',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free service and waste disposal point (grey water and toilet cassette) located behind Espace Saint-Fiacre, next to the motorhome area.'
+    },
+    es: {
+      name: 'Área de Vaciado - Espace Saint-Fiacre',
+      price: 'Gratis',
+      stay: 'Acceso libre',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Punto de servicio y vaciado gratuito (aguas grises y casete WC) situado detrás de Espace Saint-Fiacre, junto al área de autocaravanas.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Espace Saint-Fiacre',
+      price: 'Kostenlos',
+      stay: 'Freier Zugang',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenlose Service- und Entsorgungsstelle (Grauwasser und WC-Kassette) hinter dem Espace Saint-Fiacre, neben dem Wohnmobilstellplatz.'
+    }
+  },
+  'Aire de Vidange - Base de Loisirs de La Rincerie': {
+    en: {
+      name: 'Waste Disposal Area - La Rincerie Leisure Center',
+      price: 'Free waste disposal / Paid refill',
+      stay: 'Free access',
+      ground: 'Compacted gravel',
+      description: 'Service terminal at the La Rincerie leisure center. Allows grey and black water disposal. Water and electricity refill via terminal (€2 per 100L).'
+    },
+    es: {
+      name: 'Área de Vaciado - Centro de Ocio de La Rincerie',
+      price: 'Vaciado gratis / Recarga de pago',
+      stay: 'Acceso libre',
+      ground: 'Estabilizado',
+      description: 'Borne de servicio del centro de ocio de La Rincerie. Permite el vaciado de aguas grises y negras. Recarga de agua y electricidad mediante borne (2 € los 100L).'
+    },
+    de: {
+      name: 'Entsorgungsstation - Freizeitanlage La Rincerie',
+      price: 'Entsorgung kostenlos / Versorgung kostenpflichtig',
+      stay: 'Freier Zugang',
+      ground: 'Schotter',
+      description: 'Servicesäule der Freizeitanlage La Rincerie. Ermöglicht die Entsorgung von Grau- und Schwarzwasser. Wasser und Strom über Säule (2 € pro 100L).'
+    }
+  },
+  'Aire de Vidange - Place du Port Segré': {
+    en: {
+      name: 'Waste Disposal Area - Place du Port Segré',
+      price: 'Free',
+      stay: 'Free access',
+      ground: 'Compacted gravel',
+      description: 'Free disposal area for grey water and toilet cassette located on Place du Port.'
+    },
+    es: {
+      name: 'Área de Vaciado - Place du Port Segré',
+      price: 'Gratis',
+      stay: 'Acceso libre',
+      ground: 'Estabilizado',
+      description: 'Zona de vaciado gratuita para aguas grises y casete WC situada en la Place du Port.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Place du Port Segré',
+      price: 'Kostenlos',
+      stay: 'Freier Zugang',
+      ground: 'Schotter',
+      description: 'Kostenloser Entsorgungsbereich für Grauwasser und WC-Kassette auf dem Place du Port.'
+    }
+  },
+  'Aire de Vidange - Camperplaats Amposta': {
+    en: {
+      name: 'Waste Disposal Area - Camperplaats Amposta',
+      price: 'Free',
+      stay: 'Free access',
+      ground: 'Compacted gravel',
+      description: 'Free disposal area for grey water and toilet cassette at the Amposta area, with trash containers nearby.'
+    },
+    es: {
+      name: 'Área de Vaciado - Camperplaats Amposta',
+      price: 'Gratis',
+      stay: 'Acceso libre',
+      ground: 'Estabilizado',
+      description: 'Zona de vaciado gratuita para aguas grises y casete WC en el área de Amposta, con contenedores de basura cerca.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Camperplaats Amposta',
+      price: 'Kostenlos',
+      stay: 'Freier Zugang',
+      ground: 'Schotter',
+      description: 'Kostenloser Entsorgungsbereich für Grauwasser und WC-Kassette auf dem Stellplatz Amposta, mit Müllcontainern in der Nähe.'
+    }
+  },
+  'Aire de Vidange - Camper Area L\'Encanyissada': {
+    en: {
+      name: 'Waste Disposal Area - Camper Area L\'Encanyissada',
+      price: 'Area access',
+      stay: 'Free access',
+      ground: 'Compacted gravel',
+      description: 'Grey water and toilet cassette disposal area associated with the L\'Encanyissada area.'
+    },
+    es: {
+      name: 'Área de Vaciado - Camper Area L\'Encanyissada',
+      price: 'Acceso área',
+      stay: 'Acceso libre',
+      ground: 'Estabilizado',
+      description: 'Zona de vaciado de aguas grises y casete WC asociada al área de L\'Encanyissada.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Camper Area L\'Encanyissada',
+      price: 'Stellplatzzugang',
+      stay: 'Freier Zugang',
+      ground: 'Schotter',
+      description: 'Entsorgungsbereich für Grauwasser und WC-Kassette am Stellplatz L\'Encanyissada.'
+    }
+  },
+  'Aire de Vidange - Àrea d\'Autocaravanes l\'Aldea': {
+    en: {
+      name: 'Waste Disposal Area - Àrea d\'Autocaravanes l\'Aldea',
+      price: 'Free',
+      stay: 'Free access',
+      ground: 'Compacted gravel',
+      description: 'Free disposal area for grey water and toilet cassette provided by the municipality of l\'Aldea.'
+    },
+    es: {
+      name: 'Área de Vaciado - Àrea d\'Autocaravanes l\'Aldea',
+      price: 'Gratis',
+      stay: 'Acceso libre',
+      ground: 'Estabilizado',
+      description: 'Zona de vaciado gratuita para aguas grises y casete WC habilitada por el municipio de l\'Aldea.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Àrea d\'Autocaravanes l\'Aldea',
+      price: 'Kostenlos',
+      stay: 'Freier Zugang',
+      ground: 'Schotter',
+      description: 'Kostenloser Entsorgungsbereich für Grauwasser und WC-Kassette, bereitgestellt von der Gemeinde l\'Aldea.'
+    }
+  },
+  'Aire de Vidange - Malestroit': {
+    en: {
+      name: 'Waste Disposal Area - Malestroit',
+      price: 'Free',
+      stay: 'Free access',
+      ground: 'Compacted gravel',
+      description: 'Free disposal area for grey water and toilet cassette provided by the municipality.'
+    },
+    es: {
+      name: 'Área de Vaciado - Malestroit',
+      price: 'Gratis',
+      stay: 'Acceso libre',
+      ground: 'Estabilizado',
+      description: 'Zona de vaciado gratuita para aguas grises y casete WC puesta a disposición por el municipio.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Malestroit',
+      price: 'Kostenlos',
+      stay: 'Freier Zugang',
+      ground: 'Schotter',
+      description: 'Kostenloser Entsorgungsbereich für Grauwasser und WC-Kassette, bereitgestellt von der Gemeinde.'
+    }
+  },
+  'Aire de Vidange - Yecla': {
+    en: {
+      name: 'Waste Disposal Area - Yecla',
+      price: 'Free',
+      stay: 'Free access',
+      ground: 'Compacted gravel',
+      description: 'Free disposal area for grey water at the Yecla bus station area.'
+    },
+    es: {
+      name: 'Área de Vaciado - Yecla',
+      price: 'Gratis',
+      stay: 'Acceso libre',
+      ground: 'Estabilizado',
+      description: 'Zona de vaciado gratuita para aguas grises en el área de la estación de autobuses de Yecla.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Yecla',
+      price: 'Kostenlos',
+      stay: 'Freier Zugang',
+      ground: 'Schotter',
+      description: 'Kostenloser Entsorgungsbereich für Grauwasser auf dem Stellplatz am Busbahnhof von Yecla.'
+    }
+  },
+  'Aire de Vidange - Pontchâteau': {
+    en: {
+      name: 'Waste Disposal Area - Pontchâteau',
+      price: 'Free',
+      stay: 'Free access',
+      ground: 'Compacted gravel',
+      description: 'Free disposal platform for grey water and toilet cassettes located at the Allée du Brivet area.'
+    },
+    es: {
+      name: 'Área de Vaciado - Pontchâteau',
+      price: 'Gratis',
+      stay: 'Acceso libre',
+      ground: 'Estabilizado',
+      description: 'Plataforma de vaciado gratuita para aguas grises y casetes WC situada en el área de Allée du Brivet.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Pontchâteau',
+      price: 'Kostenlos',
+      stay: 'Freier Zugang',
+      ground: 'Schotter',
+      description: 'Kostenlose Entsorgungsplattform für Grauwasser und WC-Kassetten auf dem Stellplatz Allée du Brivet.'
+    }
+  },
+  'Aire de Vidange - Station Service Samir Azilal': {
+    en: {
+      name: 'Waste Disposal Area - Samir Gas Station Azilal',
+      price: 'Voluntary contribution',
+      stay: 'Free access',
+      ground: 'Compacted gravel',
+      description: 'Grey water and toilet cassette disposal available at the gas station. Please leave a coin for the staff.'
+    },
+    es: {
+      name: 'Área de Vaciado - Gasolinera Samir Azilal',
+      price: 'Aportación libre',
+      stay: 'Acceso libre',
+      ground: 'Estabilizado',
+      description: 'Vaciado de aguas grises y casete WC disponible en la gasolinera. Se agradece dejar una moneda al personal.'
+    },
+    de: {
+      name: 'Entsorgungsstation - Tankstelle Samir Azilal',
+      price: 'Freiwillige Spende',
+      stay: 'Freier Zugang',
+      ground: 'Schotter',
+      description: 'Grauwasser- und WC-Kassettenentsorgung an der Tankstelle verfügbar. Bitte dem Personal eine Münze dalassen.'
+    }
+  },
+  'Aire de Vidange - La Rivière-Saint-Sauveur': {
+    en: {
+      name: 'Waste Disposal Area - La Rivière-Saint-Sauveur',
+      price: 'Free',
+      stay: 'Free access',
+      ground: 'Compacted gravel',
+      description: 'Free grey water and toilet cassette disposal accessible with no time restrictions. Paid clean water by token available at the village shops.'
+    },
+    es: {
+      name: 'Área de Vaciado - La Rivière-Saint-Sauveur',
+      price: 'Gratis',
+      stay: 'Acceso libre',
+      ground: 'Estabilizado',
+      description: 'Vaciado de aguas grises y casete WC gratuito y accesible sin restricción horaria. Agua limpia de pago con ficha disponible en los comercios del pueblo.'
+    },
+    de: {
+      name: 'Entsorgungsstation - La Rivière-Saint-Sauveur',
+      price: 'Kostenlos',
+      stay: 'Freier Zugang',
+      ground: 'Schotter',
+      description: 'Kostenlose Grau- und WC-Kassettenentsorgung ohne zeitliche Einschränkung. Frischwasser kostenpflichtig per Jeton in den Dorfgeschäften erhältlich.'
+    }
+  },
+  'Marboué - Point d\'Eau': {
+    en: {
+      name: 'Marboué - Water Point',
+      price: '€0 (Free)',
+      stay: 'Water refill',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Drinking water supply point.'
+    },
+    es: {
+      name: 'Marboué - Punto de Agua',
+      price: '0 € (Gratis)',
+      stay: 'Recarga de agua',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Punto de suministro de agua potable.'
+    },
+    de: {
+      name: 'Marboué - Wasserstelle',
+      price: '0 € (Kostenlos)',
+      stay: 'Wasserversorgung',
+      ground: 'Asphalt / Schotter',
+      description: 'Trinkwasserversorgungsstelle.'
+    }
+  },
+  'Zaragoza - Point d\'Eau': {
+    en: {
+      name: 'Zaragoza - Water Point',
+      price: '€0 (Free)',
+      stay: 'Water refill',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Drinking water supply point.'
+    },
+    es: {
+      name: 'Zaragoza - Punto de Agua',
+      price: '0 € (Gratis)',
+      stay: 'Recarga de agua',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Punto de suministro de agua potable.'
+    },
+    de: {
+      name: 'Saragossa - Wasserstelle',
+      price: '0 € (Kostenlos)',
+      stay: 'Wasserversorgung',
+      ground: 'Asphalt / Schotter',
+      description: 'Trinkwasserversorgungsstelle.'
+    }
+  },
+  'Malansac - Point d\'Eau': {
+    en: {
+      name: 'Malansac - Water Point',
+      price: '€0 (Free)',
+      stay: 'Water refill',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Drinking water supply point.'
+    },
+    es: {
+      name: 'Malansac - Punto de Agua',
+      price: '0 € (Gratis)',
+      stay: 'Recarga de agua',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Punto de suministro de agua potable.'
+    },
+    de: {
+      name: 'Malansac - Wasserstelle',
+      price: '0 € (Kostenlos)',
+      stay: 'Wasserversorgung',
+      ground: 'Asphalt / Schotter',
+      description: 'Trinkwasserversorgungsstelle.'
+    }
+  },
+  'Le Guerno - Point d\'Eau': {
+    en: {
+      name: 'Le Guerno - Water Point',
+      price: '€0 (Free)',
+      stay: 'Water refill',
+      ground: 'Compacted gravel',
+      description: 'Drinking water supply point.'
+    },
+    es: {
+      name: 'Le Guerno - Punto de Agua',
+      price: '0 € (Gratis)',
+      stay: 'Recarga de agua',
+      ground: 'Estabilizado',
+      description: 'Punto de suministro de agua potable.'
+    },
+    de: {
+      name: 'Le Guerno - Wasserstelle',
+      price: '0 € (Kostenlos)',
+      stay: 'Wasserversorgung',
+      ground: 'Schotter',
+      description: 'Trinkwasserversorgungsstelle.'
+    }
+  },
+  'Miranda do Corvo - Point d\'Eau & Électricité': {
+    en: {
+      name: 'Miranda do Corvo - Water & Electricity Point',
+      price: '€0 (Free)',
+      stay: 'Water and electricity refill',
+      ground: 'Compacted gravel',
+      description: 'Water and electricity supply point available.'
+    },
+    es: {
+      name: 'Miranda do Corvo - Punto de Agua y Electricidad',
+      price: '0 € (Gratis)',
+      stay: 'Recarga de agua y electricidad',
+      ground: 'Estabilizado',
+      description: 'Punto de suministro de agua y electricidad disponible.'
+    },
+    de: {
+      name: 'Miranda do Corvo - Wasser- & Stromstelle',
+      price: '0 € (Kostenlos)',
+      stay: 'Wasser- und Stromversorgung',
+      ground: 'Schotter',
+      description: 'Wasser- und Stromversorgungsstelle verfügbar.'
+    }
+  },
+  'Réminiac - Point d\'Eau': {
+    en: {
+      name: 'Réminiac - Water Point',
+      price: '€0 (Free)',
+      stay: 'Water refill',
+      ground: 'Compacted gravel',
+      description: 'Drinking water supply point.'
+    },
+    es: {
+      name: 'Réminiac - Punto de Agua',
+      price: '0 € (Gratis)',
+      stay: 'Recarga de agua',
+      ground: 'Estabilizado',
+      description: 'Punto de suministro de agua potable.'
+    },
+    de: {
+      name: 'Réminiac - Wasserstelle',
+      price: '0 € (Kostenlos)',
+      stay: 'Wasserversorgung',
+      ground: 'Schotter',
+      description: 'Trinkwasserversorgungsstelle.'
+    }
+  },
+  'Le Louroux-Béconnais - Aire du Plan d\'eau': {
+    en: {
+      name: 'Le Louroux-Béconnais - Lake Area',
+      price: 'Free',
+      stay: 'Overnight & Services (6-7 spaces)',
+      ground: 'Asphalt / Flat',
+      description: 'Free municipal area (6 to 7 spaces) by a lake with a park, children\'s playground, and restrooms. Flat asphalt pitches close to the village center. Equipped for drinking water and waste disposal.'
+    },
+    es: {
+      name: 'Le Louroux-Béconnais - Área del Lago',
+      price: 'Gratis',
+      stay: 'Pernocta y Servicios (6-7 plazas)',
+      ground: 'Asfalto / Llano',
+      description: 'Área municipal gratuita (6 a 7 plazas) junto a un lago con parque, juegos infantiles y aseos. Plazas asfaltadas y llanas cerca del centro del pueblo. Equipada para agua potable y vaciados.'
+    },
+    de: {
+      name: 'Le Louroux-Béconnais - See-Stellplatz',
+      price: 'Kostenlos',
+      stay: 'Übernachtung & Service (6-7 Plätze)',
+      ground: 'Asphalt / Eben',
+      description: 'Kostenloser Gemeindeplatz (6 bis 7 Plätze) an einem See mit Park, Kinderspielplatz und Toiletten. Ebene Asphaltplätze nahe dem Ortszentrum. Ausgestattet mit Trinkwasser und Entsorgung.'
+    }
+  },
+  'Eau Propre et Électricité - Saint-Genest-Lerpt': {
+    en: {
+      name: 'Clean Water and Electricity - Saint-Genest-Lerpt',
+      price: 'Free',
+      stay: 'Occasional service',
+      ground: 'Asphalt / Parking',
+      description: 'Clean water point and electricity available at the motorhome area.'
+    },
+    es: {
+      name: 'Agua Limpia y Electricidad - Saint-Genest-Lerpt',
+      price: 'Gratis',
+      stay: 'Servicio puntual',
+      ground: 'Asfalto / Parking',
+      description: 'Punto de agua limpia y electricidad disponibles en el área de autocaravanas.'
+    },
+    de: {
+      name: 'Frischwasser und Strom - Saint-Genest-Lerpt',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt / Parkplatz',
+      description: 'Frischwasserstelle und Strom auf dem Wohnmobilstellplatz verfügbar.'
+    }
+  },
+  'Aire Camping-Car - Biar (Eau & Électricité)': {
+    en: {
+      name: 'Motorhome Area - Biar (Water & Electricity)',
+      price: 'Free',
+      stay: 'Water and electricity refill',
+      ground: 'Compacted gravel',
+      description: 'Water point and electricity available at the Biar area.'
+    },
+    es: {
+      name: 'Área de Autocaravanas - Biar (Agua y Electricidad)',
+      price: 'Gratis',
+      stay: 'Recarga de agua y electricidad',
+      ground: 'Estabilizado',
+      description: 'Punto de agua y electricidad disponibles en el área de Biar.'
+    },
+    de: {
+      name: 'Wohnmobilstellplatz - Biar (Wasser & Strom)',
+      price: 'Kostenlos',
+      stay: 'Wasser- und Stromversorgung',
+      ground: 'Schotter',
+      description: 'Wasserstelle und Strom auf dem Stellplatz in Biar verfügbar.'
+    }
+  },
+  'Point d\'eau et électricité - Almoguera': {
+    en: {
+      name: 'Water and Electricity Point - Almoguera',
+      price: 'Free',
+      stay: 'Occasional service',
+      ground: 'Compacted gravel',
+      description: 'Drinking water and electricity refill point located at the Almoguera municipal area. Accessible to motorhomes and vans.'
+    },
+    es: {
+      name: 'Punto de agua y electricidad - Almoguera',
+      price: 'Gratis',
+      stay: 'Servicio puntual',
+      ground: 'Estabilizado',
+      description: 'Punto de recarga de agua potable y electricidad situado en el área municipal de Almoguera. Accesible para autocaravanas y furgonetas.'
+    },
+    de: {
+      name: 'Wasser- und Stromstelle - Almoguera',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Trinkwasser- und Stromversorgungsstelle auf dem Gemeindeplatz Almoguera. Zugänglich für Wohnmobile und Vans.'
+    }
+  },
+  'Point d\'eau - Guadalajara': {
+    en: {
+      name: 'Water Point - Guadalajara',
+      price: 'Free',
+      stay: 'Occasional service',
+      ground: 'Asphalt',
+      description: 'Free drinking water point with good pressure on the service bay of the Guadalajara area.'
+    },
+    es: {
+      name: 'Punto de agua - Guadalajara',
+      price: 'Gratis',
+      stay: 'Servicio puntual',
+      ground: 'Asfalto',
+      description: 'Punto de agua potable gratuito con buena presión en la zona de servicio del área de Guadalajara.'
+    },
+    de: {
+      name: 'Wasserstelle - Guadalajara',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Kostenlose Trinkwasserstelle mit gutem Druck auf der Servicefläche des Stellplatzes Guadalajara.'
+    }
+  },
+  'Point d\'eau - Cariñena': {
+    en: {
+      name: 'Water Point - Cariñena',
+      price: 'Free',
+      stay: 'Occasional service',
+      ground: 'Asphalt',
+      description: 'Free drinking water terminal at the Cariñena municipal area.'
+    },
+    es: {
+      name: 'Punto de agua - Cariñena',
+      price: 'Gratis',
+      stay: 'Servicio puntual',
+      ground: 'Asfalto',
+      description: 'Borne de agua potable gratuito en el área municipal de Cariñena.'
+    },
+    de: {
+      name: 'Wasserstelle - Cariñena',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Kostenlose Trinkwassersäule auf dem Gemeindeplatz Cariñena.'
+    }
+  },
+  'Point d\'eau - Chauvigny (Étang)': {
+    en: {
+      name: 'Water Point - Chauvigny (Pond)',
+      price: 'Free',
+      stay: 'Occasional service',
+      ground: 'Asphalt',
+      description: 'Free drinking water point available on the area near the pond.'
+    },
+    es: {
+      name: 'Punto de agua - Chauvigny (Estanque)',
+      price: 'Gratis',
+      stay: 'Servicio puntual',
+      ground: 'Asfalto',
+      description: 'Punto de agua potable disponible gratuitamente en el área cerca del estanque.'
+    },
+    de: {
+      name: 'Wasserstelle - Chauvigny (Teich)',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Kostenlose Trinkwasserstelle auf dem Stellplatz nahe dem Teich.'
+    }
+  },
+  'Point d\'eau - Mora de Rubielos': {
+    en: {
+      name: 'Water Point - Mora de Rubielos',
+      price: '€0 (Free)',
+      stay: 'Free access',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free drinking water supply point at the Mora de Rubielos municipal area.'
+    },
+    es: {
+      name: 'Punto de agua - Mora de Rubielos',
+      price: '0 € (Gratis)',
+      stay: 'Acceso libre',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Punto de suministro de agua potable gratuito en el área municipal de Mora de Rubielos.'
+    },
+    de: {
+      name: 'Wasserstelle - Mora de Rubielos',
+      price: '0 € (Kostenlos)',
+      stay: 'Freier Zugang',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenlose Trinkwasserversorgungsstelle auf dem Gemeindeplatz Mora de Rubielos.'
+    }
+  },
+  'Point d\'eau - Aire de Huesca': {
+    en: {
+      name: 'Water Point - Huesca Area',
+      price: 'Free',
+      stay: 'Service access only',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Free drinking water refill terminal located at the Huesca municipal area.'
+    },
+    es: {
+      name: 'Punto de agua - Área de Huesca',
+      price: 'Gratis',
+      stay: 'Solo acceso de servicio',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Borne de llenado de agua potable gratuito situado en el área municipal de Huesca.'
+    },
+    de: {
+      name: 'Wasserstelle - Stellplatz Huesca',
+      price: 'Kostenlos',
+      stay: 'Nur Servicezugang',
+      ground: 'Asphalt / Schotter',
+      description: 'Kostenlose Trinkwassersäule auf dem Gemeindeplatz in Huesca.'
+    }
+  },
+  'Point d\'eau - Aire de Fénery': {
+    en: {
+      name: 'Water Point - Fénery Area',
+      price: 'Free',
+      stay: 'Service access only',
+      ground: 'Compacted gravel / Grass',
+      description: 'Drinking water refill terminal accessible at the Greenway stop in Fénery.'
+    },
+    es: {
+      name: 'Punto de agua - Área de Fénery',
+      price: 'Gratis',
+      stay: 'Solo acceso de servicio',
+      ground: 'Estabilizado / Hierba',
+      description: 'Borne de llenado de agua potable accesible en la parada de la Vía Verde en Fénery.'
+    },
+    de: {
+      name: 'Wasserstelle - Stellplatz Fénery',
+      price: 'Kostenlos',
+      stay: 'Nur Servicezugang',
+      ground: 'Schotter / Gras',
+      description: 'Trinkwassersäule am Haltepunkt des Radwegs Voie Verte in Fénery.'
+    }
+  },
+  'Borne d\'eau - Área de Astorga': {
+    en: {
+      name: 'Water Terminal - Astorga Area',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Drinking water point available at the Astorga municipal area.'
+    },
+    es: {
+      name: 'Borne de agua - Área de Astorga',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Punto de agua potable disponible en el área municipal de Astorga.'
+    },
+    de: {
+      name: 'Wassersäule - Stellplatz Astorga',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Trinkwasserstelle auf dem Gemeindeplatz in Astorga.'
+    }
+  },
+  'Point d\'eau - Plage de la Paracou': {
+    en: {
+      name: 'Water Point - Paracou Beach',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Drinking water point available at the Paracou site.'
+    },
+    es: {
+      name: 'Punto de agua - Playa de la Paracou',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Punto de agua potable disponible en el sitio de la Paracou.'
+    },
+    de: {
+      name: 'Wasserstelle - Strand von Paracou',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Trinkwasserstelle am Standort La Paracou.'
+    }
+  },
+  'Point d\'eau - Prinquiau': {
+    en: {
+      name: 'Water Point - Prinquiau',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Free drinking water point at the Prinquiau area.'
+    },
+    es: {
+      name: 'Punto de agua - Prinquiau',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Punto de agua potable gratuito en el área de Prinquiau.'
+    },
+    de: {
+      name: 'Wasserstelle - Prinquiau',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Kostenlose Trinkwasserstelle auf dem Stellplatz Prinquiau.'
+    }
+  },
+  'Point d\'eau - Olite': {
+    en: {
+      name: 'Water Point - Olite',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Drinking water point available at the Olite area.'
+    },
+    es: {
+      name: 'Punto de agua - Olite',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Punto de agua potable disponible en el área de Olite.'
+    },
+    de: {
+      name: 'Wasserstelle - Olite',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Trinkwasserstelle auf dem Stellplatz Olite.'
+    }
+  },
+  'Point d\'eau (Nord) - Olite': {
+    en: {
+      name: 'Water Point (North) - Olite',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Additional drinking water point available at the Olite area.'
+    },
+    es: {
+      name: 'Punto de agua (Norte) - Olite',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Punto de agua potable complementario disponible en el área de Olite.'
+    },
+    de: {
+      name: 'Wasserstelle (Nord) - Olite',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Zusätzliche Trinkwasserstelle auf dem Stellplatz Olite.'
+    }
+  },
+  'Borne d\'eau - Alcoutim': {
+    en: {
+      name: 'Water Terminal - Alcoutim',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Asphalt access / Compacted gravel',
+      description: 'Free drinking water point located at the Alcoutim municipal area for easy refilling.'
+    },
+    es: {
+      name: 'Borne de agua - Alcoutim',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Acceso asfaltado / Estabilizado',
+      description: 'Punto de agua potable gratuito situado en el área municipal de Alcoutim para llenar fácilmente.'
+    },
+    de: {
+      name: 'Wassersäule - Alcoutim',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphaltzufahrt / Schotter',
+      description: 'Kostenlose Trinkwasserstelle auf dem Gemeindeplatz Alcoutim zum einfachen Auffüllen.'
+    }
+  },
+  'Point d\'eau - Vallbona de les Monges': {
+    en: {
+      name: 'Water Point - Vallbona de les Monges',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Operational drinking water point at the Vallbona de les Monges area.'
+    },
+    es: {
+      name: 'Punto de agua - Vallbona de les Monges',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Punto de agua potable operativo en el área de Vallbona de les Monges.'
+    },
+    de: {
+      name: 'Wasserstelle - Vallbona de les Monges',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Betriebsbereite Trinkwasserstelle auf dem Stellplatz Vallbona de les Monges.'
+    }
+  },
+  'Aire municipale - Aulnay': {
+    en: {
+      name: 'Municipal Area - Aulnay',
+      price: 'Free',
+      stay: 'Overnight stay allowed',
+      ground: 'Compacted gravel / Grass',
+      description: 'Very pleasant and green municipal area. Parking, water, and waste disposal completely free. No height barrier, easy access.'
+    },
+    es: {
+      name: 'Área municipal - Aulnay',
+      price: 'Gratis',
+      stay: 'Pernocta autorizada',
+      ground: 'Estabilizado / Hierba',
+      description: 'Área municipal muy agradable y verde. Estacionamiento, agua y vaciados totalmente gratuitos. Sin barrera de altura, fácil acceso.'
+    },
+    de: {
+      name: 'Gemeinde-Stellplatz - Aulnay',
+      price: 'Kostenlos',
+      stay: 'Übernachtung erlaubt',
+      ground: 'Schotter / Gras',
+      description: 'Sehr angenehmer und grüner Gemeindeplatz. Parken, Wasser und Entsorgung komplett kostenlos. Keine Höhenbegrenzung, einfache Zufahrt.'
+    }
+  },
+  'Aire de Léhon - Point d\'eau potable': {
+    en: {
+      name: 'Léhon Area - Drinking Water Point',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Compacted gravel',
+      description: 'Free drinking water point located on the area. Warning: water currently shut off by municipal decree (drought). Check the valve on site.'
+    },
+    es: {
+      name: 'Área de Léhon - Punto de agua potable',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Estabilizado',
+      description: 'Punto de agua potable gratuito situado en el área. Atención: agua actualmente cortada por decreto municipal (sequía). Verificar la apertura de la llave in situ.'
+    },
+    de: {
+      name: 'Stellplatz Léhon - Trinkwasserstelle',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Kostenlose Trinkwasserstelle auf dem Stellplatz. Achtung: Wasser derzeit durch Gemeindeverordnung abgestellt (Dürre). Ventil vor Ort prüfen.'
+    }
+  },
+  'Aire de Saragosse - Point d\'eau potable': {
+    en: {
+      name: 'Zaragoza Area - Drinking Water Point',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Free drinking water tap available at the Zaragoza service area.'
+    },
+    es: {
+      name: 'Área de Zaragoza - Punto de agua potable',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Grifo de agua potable gratuito disponible en el área de servicios de Zaragoza.'
+    },
+    de: {
+      name: 'Stellplatz Saragossa - Trinkwasserstelle',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Kostenloser Trinkwasserhahn auf der Servicestation in Saragossa verfügbar.'
+    }
+  },
+  'Aire de Thoard (La Chaunasse) - Point d\'eau': {
+    en: {
+      name: 'Thoard Area (La Chaunasse) - Water Point',
+      price: 'Free (subject to availability)',
+      stay: 'Quick service',
+      ground: 'Compacted gravel',
+      description: 'Water point available on the area, with a potential restriction (possible shut-off or restricted access depending on seasons, check on site).'
+    },
+    es: {
+      name: 'Área de Thoard (La Chaunasse) - Punto de agua',
+      price: 'Gratis (bajo reserva)',
+      stay: 'Servicio rápido',
+      ground: 'Estabilizado',
+      description: 'Punto de agua disponible en el área, con posible restricción (corte posible o acceso restringido según temporadas, verificar in situ).'
+    },
+    de: {
+      name: 'Stellplatz Thoard (La Chaunasse) - Wasserstelle',
+      price: 'Kostenlos (unter Vorbehalt)',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Wasserstelle auf dem Stellplatz verfügbar, mit möglicher Einschränkung (Abschaltung oder eingeschränkter Zugang je nach Saison, vor Ort prüfen).'
+    }
+  },
+  'Aire de Matha - Point d\'Eau Potable': {
+    en: {
+      name: 'Matha Area - Drinking Water Point',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Compacted gravel',
+      description: 'Completely free drinking water access provided by the municipality on the area.'
+    },
+    es: {
+      name: 'Área de Matha - Punto de Agua Potable',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Estabilizado',
+      description: 'Acceso a agua potable totalmente gratuito puesto a disposición por el municipio en el área.'
+    },
+    de: {
+      name: 'Stellplatz Matha - Trinkwasserstelle',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Schotter',
+      description: 'Komplett kostenloser Zugang zu Trinkwasser, bereitgestellt von der Gemeinde auf dem Stellplatz.'
+    }
+  },
+  'Borne d\'eau & Dalle de vidange - Val-de-Cognac': {
+    en: {
+      name: 'Water Terminal & Disposal Slab - Val-de-Cognac',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Asphalt access / Disposal slab',
+      description: 'Free and easy-to-access drinking water point and disposal slab (grey and black water). Warning: drinking water is shut off for frost protection from November to mid-April. The disposal slab remains accessible year-round.'
+    },
+    es: {
+      name: 'Borne de agua y Plataforma de vaciado - Val-de-Cognac',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Acceso asfaltado / Plataforma de vaciado',
+      description: 'Punto de agua potable y plataforma de vaciado (aguas grises y negras) gratuitos y de fácil acceso. Atención: el agua potable está cortada por heladas de noviembre a mediados de abril. La plataforma de vaciado sigue accesible todo el año.'
+    },
+    de: {
+      name: 'Wassersäule & Entsorgungsplatte - Val-de-Cognac',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphaltzufahrt / Entsorgungsplatte',
+      description: 'Kostenlose und leicht zugängliche Trinkwasserstelle und Entsorgungsplatte (Grau- und Schwarzwasser). Achtung: Trinkwasser wegen Frostschutz von November bis Mitte April abgestellt. Die Entsorgungsplatte bleibt ganzjährig zugänglich.'
+    }
+  },
+  'Borne d\'eau - Astorga (Plaza de Toros)': {
+    en: {
+      name: 'Water Terminal - Astorga (Plaza de Toros)',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Free access / Compacted gravel',
+      description: 'Free drinking water point at the Astorga municipal area. Warning: the second tap (dedicated to rinsing toilet cassettes) is frequently broken or out of service.'
+    },
+    es: {
+      name: 'Borne de agua - Astorga (Plaza de Toros)',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Acceso libre / Estabilizado',
+      description: 'Punto de agua potable gratuito en el área municipal de Astorga. Atención: el segundo grifo (dedicado al aclarado de casetes WC) suele estar roto o fuera de servicio.'
+    },
+    de: {
+      name: 'Wassersäule - Astorga (Plaza de Toros)',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Freier Zugang / Schotter',
+      description: 'Kostenlose Trinkwasserstelle auf dem Gemeindeplatz Astorga. Achtung: Der zweite Wasserhahn (für die Spülung der WC-Kassetten) ist häufig defekt oder außer Betrieb.'
+    }
+  },
+  'Borne d\'eau - Palencia': {
+    en: {
+      name: 'Water Terminal - Palencia',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Asphalt access',
+      description: 'Free drinking water point located at the Palencia municipal area, convenient for refilling before visiting the city and its surroundings.'
+    },
+    es: {
+      name: 'Borne de agua - Palencia',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Acceso asfaltado',
+      description: 'Punto de agua potable gratuito situado en el área municipal de Palencia, práctico para llenar antes de visitar la ciudad y sus alrededores.'
+    },
+    de: {
+      name: 'Wassersäule - Palencia',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphaltzufahrt',
+      description: 'Kostenlose Trinkwasserstelle auf dem Gemeindeplatz Palencia, praktisch zum Auffüllen vor einem Besuch der Stadt und Umgebung.'
+    }
+  },
+  'Borne d\'eau - Trasmoz': {
+    en: {
+      name: 'Water Terminal - Trasmoz',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Free access / Compacted gravel',
+      description: 'Free drinking water point at the Trasmoz municipal area. Accessible without a barrier for easy refilling.'
+    },
+    es: {
+      name: 'Borne de agua - Trasmoz',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Acceso libre / Estabilizado',
+      description: 'Punto de agua potable gratuito en el área municipal de Trasmoz. Accesible sin barrera para llenar fácilmente.'
+    },
+    de: {
+      name: 'Wassersäule - Trasmoz',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Freier Zugang / Schotter',
+      description: 'Kostenlose Trinkwasserstelle auf dem Gemeindeplatz Trasmoz. Ohne Schranke zugänglich zum einfachen Auffüllen.'
+    }
+  },
+  'Borne d\'eau - Marmagne': {
+    en: {
+      name: 'Water Terminal - Marmagne',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Asphalt access',
+      description: 'Free drinking water point available at the Marmagne municipal area for refilling.'
+    },
+    es: {
+      name: 'Borne de agua - Marmagne',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Acceso asfaltado',
+      description: 'Punto de agua potable gratuito disponible en el área municipal de Marmagne para efectuar el llenado.'
+    },
+    de: {
+      name: 'Wassersäule - Marmagne',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphaltzufahrt',
+      description: 'Kostenlose Trinkwasserstelle auf dem Gemeindeplatz Marmagne zum Auffüllen.'
+    }
+  },
+  'Borne d\'eau - Châteauroux': {
+    en: {
+      name: 'Water Terminal - Châteauroux',
+      price: 'Free / Municipal',
+      stay: 'Service only',
+      ground: 'Asphalt access',
+      description: 'Drinking water point available at the Avenue Daniel Bernardet facility.'
+    },
+    es: {
+      name: 'Borne de agua - Châteauroux',
+      price: 'Gratis / Municipal',
+      stay: 'Solo servicio',
+      ground: 'Acceso asfaltado',
+      description: 'Punto de agua potable disponible en la instalación de la avenida Daniel Bernardet.'
+    },
+    de: {
+      name: 'Wassersäule - Châteauroux',
+      price: 'Kostenlos / Kommunal',
+      stay: 'Nur Service',
+      ground: 'Asphaltzufahrt',
+      description: 'Trinkwasserstelle an der Anlage an der Avenue Daniel Bernardet verfügbar.'
+    }
+  },
+  'Borne d\'eau - Monts de Guéret': {
+    en: {
+      name: 'Water Terminal - Monts de Guéret',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Asphalt access',
+      description: 'Drinking water point available at the Monts de Guéret service area.'
+    },
+    es: {
+      name: 'Borne de agua - Monts de Guéret',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Acceso asfaltado',
+      description: 'Punto de agua potable disponible en el área de servicios de Monts de Guéret.'
+    },
+    de: {
+      name: 'Wassersäule - Monts de Guéret',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphaltzufahrt',
+      description: 'Trinkwasserstelle auf der Servicestation Monts de Guéret verfügbar.'
+    }
+  },
+  'Borne d\'eau & Électricité - Aubusson': {
+    en: {
+      name: 'Water & Electricity Terminal - Aubusson',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Asphalt access',
+      description: 'Free-access drinking water point and electrical outlets on the same terminal.'
+    },
+    es: {
+      name: 'Borne de agua y Electricidad - Aubusson',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Acceso asfaltado',
+      description: 'Punto de agua potable y tomas eléctricas de acceso libre y gratuito en el mismo borne.'
+    },
+    de: {
+      name: 'Wasser- & Stromsäule - Aubusson',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphaltzufahrt',
+      description: 'Frei zugängliche und kostenlose Trinkwasserstelle und Steckdosen an derselben Säule.'
+    }
+  },
+  'Borne d\'eau - Romorantin-Lanthenay / Marmagne': {
+    en: {
+      name: 'Water Terminal - Romorantin-Lanthenay / Marmagne',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Asphalt access',
+      description: 'Free-access drinking water point located at the exit of the parking lot.'
+    },
+    es: {
+      name: 'Borne de agua - Romorantin-Lanthenay / Marmagne',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Acceso asfaltado',
+      description: 'Punto de agua potable de acceso libre y gratuito situado a la salida del parking.'
+    },
+    de: {
+      name: 'Wassersäule - Romorantin-Lanthenay / Marmagne',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphaltzufahrt',
+      description: 'Frei zugängliche und kostenlose Trinkwasserstelle am Ausgang des Parkplatzes.'
+    }
+  },
+  'Borne d\'eau - Issoudun (Rte de Reuilly)': {
+    en: {
+      name: 'Water Terminal - Issoudun (Rte de Reuilly)',
+      price: 'Free',
+      stay: 'Service only (overnight parking prohibited)',
+      ground: 'Asphalt access',
+      description: 'Free drinking water refill point. Reserved for services, parking not allowed on site.'
+    },
+    es: {
+      name: 'Borne de agua - Issoudun (Rte de Reuilly)',
+      price: 'Gratis',
+      stay: 'Solo servicio (pernocta prohibida)',
+      ground: 'Acceso asfaltado',
+      description: 'Punto de recarga de agua potable gratuito. Reservado para servicios, estacionamiento no autorizado en el lugar.'
+    },
+    de: {
+      name: 'Wassersäule - Issoudun (Rte de Reuilly)',
+      price: 'Kostenlos',
+      stay: 'Nur Service (Übernachtung verboten)',
+      ground: 'Asphaltzufahrt',
+      description: 'Kostenlose Trinkwasserstelle. Nur für Service, Parken vor Ort nicht gestattet.'
+    }
+  },
+  'Point d\'eau - Saint-Georges-du-Rosay': {
+    en: {
+      name: 'Water Point - Saint-Georges-du-Rosay',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Drinking water supply point provided free of charge by the municipality near the parking area.'
+    },
+    es: {
+      name: 'Punto de agua - Saint-Georges-du-Rosay',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Punto de suministro de agua potable puesto a disposición gratuitamente por el municipio cerca del área de estacionamiento.'
+    },
+    de: {
+      name: 'Wasserstelle - Saint-Georges-du-Rosay',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Kostenlose Trinkwasserversorgungsstelle der Gemeinde in der Nähe des Stellplatzes.'
+    }
+  },
+  'Point d\'eau - Acquasparta': {
+    en: {
+      name: 'Water Point - Acquasparta',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Asphalt',
+      description: 'Free drinking water point located at the Acquasparta municipal parking lot.'
+    },
+    es: {
+      name: 'Punto de agua - Acquasparta',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Asfalto',
+      description: 'Punto de agua potable gratuito situado en el parking municipal de Acquasparta.'
+    },
+    de: {
+      name: 'Wasserstelle - Acquasparta',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphalt',
+      description: 'Kostenlose Trinkwasserstelle auf dem Gemeindeparkplatz Acquasparta.'
+    }
+  },
+  'Point d\'eau - Castel Ritaldi': {
+    en: {
+      name: 'Water Point - Castel Ritaldi',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Free drinking water point provided by the owners of the olive oil mill.'
+    },
+    es: {
+      name: 'Punto de agua - Castel Ritaldi',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Punto de agua potable gratuito puesto a disposición por los propietarios de la almazara.'
+    },
+    de: {
+      name: 'Wasserstelle - Castel Ritaldi',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Kostenlose Trinkwasserstelle, bereitgestellt von den Eigentümern der Ölmühle.'
+    }
+  },
+  'Point d\'eau et Électricité - Fivizzano': {
+    en: {
+      name: 'Water and Electricity Point - Fivizzano',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Asphalt',
+      description: 'Free drinking water terminal and 220V electrical hookup located at the Fivizzano municipal area.'
+    },
+    es: {
+      name: 'Punto de agua y Electricidad - Fivizzano',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Asfalto',
+      description: 'Borne de agua potable y conexión eléctrica 220V gratuitos situados en el área municipal de Fivizzano.'
+    },
+    de: {
+      name: 'Wasser- und Stromstelle - Fivizzano',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphalt',
+      description: 'Kostenlose Trinkwassersäule und 220V-Stromanschluss auf dem Gemeindeplatz Fivizzano.'
+    }
+  },
+  'Point d\'eau - Collodi': {
+    en: {
+      name: 'Water Point - Collodi',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Asphalt',
+      description: 'Free drinking water point located at the Collodi municipal area.'
+    },
+    es: {
+      name: 'Punto de agua - Collodi',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Asfalto',
+      description: 'Punto de agua potable gratuito situado en el área municipal de Collodi.'
+    },
+    de: {
+      name: 'Wasserstelle - Collodi',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphalt',
+      description: 'Kostenlose Trinkwasserstelle auf dem Gemeindeplatz Collodi.'
+    }
+  },
+  'Point d\'eau potable - Livourne': {
+    en: {
+      name: 'Drinking Water Point - Livorno',
+      price: 'Free',
+      stay: 'Services only',
+      ground: 'Asphalt',
+      description: 'Free drinking water point provided by the municipality.'
+    },
+    es: {
+      name: 'Punto de agua potable - Livorno',
+      price: 'Gratis',
+      stay: 'Solo servicios',
+      ground: 'Asfalto',
+      description: 'Punto de agua potable gratuito puesto a disposición por el municipio.'
+    },
+    de: {
+      name: 'Trinkwasserstelle - Livorno',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphalt',
+      description: 'Kostenlose Trinkwasserstelle, bereitgestellt von der Gemeinde.'
+    }
+  },
+  'Point d\'eau potable - Bagni di Lucca': {
+    en: {
+      name: 'Drinking Water Point - Bagni di Lucca',
+      price: 'Free',
+      stay: 'Services only',
+      ground: 'Compacted gravel',
+      description: 'Drinking water point available at the Bagni di Lucca service area.'
+    },
+    es: {
+      name: 'Punto de agua potable - Bagni di Lucca',
+      price: 'Gratis',
+      stay: 'Solo servicios',
+      ground: 'Estabilizado',
+      description: 'Punto de agua potable disponible en el área de servicios de Bagni di Lucca.'
+    },
+    de: {
+      name: 'Trinkwasserstelle - Bagni di Lucca',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Trinkwasserstelle auf der Servicestation Bagni di Lucca verfügbar.'
+    }
+  },
+  'Borne eau et électricité - Løkken Verk': {
+    en: {
+      name: 'Water and Electricity Terminal - Løkken Verk',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Service terminal providing water and electricity, managed by volunteers from the residents\' association.'
+    },
+    es: {
+      name: 'Borne de agua y electricidad - Løkken Verk',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Borne de servicio que proporciona agua y electricidad, gestionado por voluntarios de la asociación de residentes.'
+    },
+    de: {
+      name: 'Wasser- und Stromsäule - Løkken Verk',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Servicesäule mit Wasser und Strom, verwaltet von Freiwilligen des Anwohnervereins.'
+    }
+  },
+  'Lignières-Sonneville - Eau & Électricité': {
+    en: {
+      name: 'Lignières-Sonneville - Water & Electricity',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Free access to clean water and electricity. Warning: only 2 electrical outlets available on the terminal.'
+    },
+    es: {
+      name: 'Lignières-Sonneville - Agua y Electricidad',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Acceso gratuito a agua limpia y electricidad. Atención: solo 2 tomas eléctricas disponibles en el borne.'
+    },
+    de: {
+      name: 'Lignières-Sonneville - Wasser & Strom',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Kostenloser Zugang zu Frischwasser und Strom. Achtung: nur 2 Steckdosen an der Säule verfügbar.'
+    }
+  },
+  'Lignières-Sonneville - Aire de Vidange': {
+    en: {
+      name: 'Lignières-Sonneville - Waste Disposal Area',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Municipal service area for grey and black water (toilet cassette) disposal. Trash bins and night lighting nearby.'
+    },
+    es: {
+      name: 'Lignières-Sonneville - Área de Vaciado',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Zona de servicios municipal para el vaciado de aguas grises y aguas negras (casete WC). Papeleras e iluminación nocturna cerca.'
+    },
+    de: {
+      name: 'Lignières-Sonneville - Entsorgungsstation',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Kommunale Servicestation zur Entsorgung von Grau- und Schwarzwasser (WC-Kassette). Mülleimer und Nachtbeleuchtung in der Nähe.'
+    }
+  },
+  'Guadix - Aire de services': {
+    en: {
+      name: 'Guadix - Service Area',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Roadside / Asphalt',
+      description: 'Water terminal and waste disposal area (grey and black water) located outside the main large parking lot, along the avenue.'
+    },
+    es: {
+      name: 'Guadix - Área de servicios',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Borde de carretera / Asfalto',
+      description: 'Borne de agua y zona de vaciado (aguas grises y negras) situados en el exterior del gran parking principal, a lo largo de la avenida.'
+    },
+    de: {
+      name: 'Guadix - Servicestation',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Straßenrand / Asphalt',
+      description: 'Wassersäule und Entsorgungsbereich (Grau- und Schwarzwasser) außerhalb des großen Hauptparkplatzes, entlang der Allee.'
+    }
+  },
+  'Cornas - Point Eau': {
+    en: {
+      name: 'Cornas - Water Point',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Asphalt / Compacted gravel',
+      description: 'Drinking water refill terminal located at the motorhome area. Free access (shut off in winter in case of frost).'
+    },
+    es: {
+      name: 'Cornas - Punto de Agua',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Asfalto / Estabilizado',
+      description: 'Borne de llenado de agua potable situado en el área de autocaravanas. Acceso libre y gratuito (cortada en invierno en caso de heladas).'
+    },
+    de: {
+      name: 'Cornas - Wasserstelle',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Asphalt / Schotter',
+      description: 'Trinkwassersäule auf dem Wohnmobilstellplatz. Freier und kostenloser Zugang (im Winter bei Frost abgestellt).'
+    }
+  },
+  'Montvendre - Point Eau': {
+    en: {
+      name: 'Montvendre - Water Point',
+      price: 'Free',
+      stay: 'Service only',
+      ground: 'Compacted gravel',
+      description: 'Free-access drinking water refill point at the Montvendre municipal area.'
+    },
+    es: {
+      name: 'Montvendre - Punto de Agua',
+      price: 'Gratis',
+      stay: 'Solo servicio',
+      ground: 'Estabilizado',
+      description: 'Punto de llenado de agua potable gratuito de acceso libre en el área municipal de Montvendre.'
+    },
+    de: {
+      name: 'Montvendre - Wasserstelle',
+      price: 'Kostenlos',
+      stay: 'Nur Service',
+      ground: 'Schotter',
+      description: 'Frei zugängliche und kostenlose Trinkwasserstelle auf dem Gemeindeplatz Montvendre.'
+    }
+  },
+  'Saint-Victor-sur-Loire - Borne Eau et Électricité': {
+    en: {
+      name: 'Saint-Victor-sur-Loire - Water and Electricity Terminal',
+      price: 'Free water / Paid electricity',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Flot Bleu terminal providing free clean water. Paid electricity on dedicated terminals.'
+    },
+    es: {
+      name: 'Saint-Victor-sur-Loire - Borne Agua y Electricidad',
+      price: 'Agua gratis / Electricidad de pago',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Borne Flot Bleu que proporciona agua limpia gratuita. Electricidad de pago en bornes dedicados.'
+    },
+    de: {
+      name: 'Saint-Victor-sur-Loire - Wasser- und Stromsäule',
+      price: 'Wasser kostenlos / Strom kostenpflichtig',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Flot-Bleu-Säule mit kostenlosem Frischwasser. Kostenpflichtiger Strom an separaten Säulen.'
+    }
+  },
+  'Ville-sous-Anjou - Point d\'eau': {
+    en: {
+      name: 'Ville-sous-Anjou - Water Point',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Free clean water terminal provided by the municipality at the municipal service area.'
+    },
+    es: {
+      name: 'Ville-sous-Anjou - Punto de agua',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Borne de agua limpia gratuito puesto a disposición por el municipio en el área de servicio municipal.'
+    },
+    de: {
+      name: 'Ville-sous-Anjou - Wasserstelle',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Kostenlose Frischwassersäule, bereitgestellt von der Gemeinde auf der kommunalen Servicestation.'
+    }
+  },
+  'Saint-Jean-en-Royans - Point d\'eau': {
+    en: {
+      name: 'Saint-Jean-en-Royans - Water Point',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Free drinking water terminal provided by the municipality at the municipal service area.'
+    },
+    es: {
+      name: 'Saint-Jean-en-Royans - Punto de agua',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Borne de agua potable gratuito puesto a disposición por el municipio en el área de servicio municipal.'
+    },
+    de: {
+      name: 'Saint-Jean-en-Royans - Wasserstelle',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Kostenlose Trinkwassersäule, bereitgestellt von der Gemeinde auf der kommunalen Servicestation.'
+    }
+  },
+  'Saint-Marcellin - Point d\'eau': {
+    en: {
+      name: 'Saint-Marcellin - Water Point',
+      price: 'Free',
+      stay: 'Quick service',
+      ground: 'Asphalt',
+      description: 'Free municipal drinking water terminal. Warning: water out of service during winter (frost protection).'
+    },
+    es: {
+      name: 'Saint-Marcellin - Punto de agua',
+      price: 'Gratis',
+      stay: 'Servicio rápido',
+      ground: 'Asfalto',
+      description: 'Borne municipal de agua potable gratuito. Atención: agua fuera de servicio durante el periodo invernal (protección contra heladas).'
+    },
+    de: {
+      name: 'Saint-Marcellin - Wasserstelle',
+      price: 'Kostenlos',
+      stay: 'Kurzservice',
+      ground: 'Asphalt',
+      description: 'Kostenlose kommunale Trinkwassersäule. Achtung: Wasser im Winter außer Betrieb (Frostschutz).'
+    }
+  },
+  'Borne d\'eau - Bernex': {
+    en: {
+      name: 'Water Terminal - Bernex',
+      price: 'Paid (Flot Bleu terminal)',
+      stay: 'Occasional access',
+      ground: 'Compacted gravel',
+      description: 'Drinking water point available on the station\'s Flot Bleu terminal.'
+    },
+    es: {
+      name: 'Borne de agua - Bernex',
+      price: 'De pago (Borne Flot Bleu)',
+      stay: 'Acceso puntual',
+      ground: 'Estabilizado',
+      description: 'Punto de agua potable disponible en el borne Flot Bleu de la estación.'
+    },
+    de: {
+      name: 'Wassersäule - Bernex',
+      price: 'Kostenpflichtig (Flot-Bleu-Säule)',
+      stay: 'Kurzzeitiger Zugang',
+      ground: 'Schotter',
+      description: 'Trinkwasserstelle an der Flot-Bleu-Säule der Station verfügbar.'
+    }
+  },
+  'Borne d\'eau - Bourg-en-Bresse': {
+    en: {
+      name: 'Water Terminal - Bourg-en-Bresse',
+      price: 'Free',
+      stay: 'Occasional access',
+      ground: 'Compacted gravel',
+      description: 'Water point available at the municipal area.'
+    },
+    es: {
+      name: 'Borne de agua - Bourg-en-Bresse',
+      price: 'Gratis',
+      stay: 'Acceso puntual',
+      ground: 'Estabilizado',
+      description: 'Punto de agua disponible en el área municipal.'
+    },
+    de: {
+      name: 'Wassersäule - Bourg-en-Bresse',
+      price: 'Kostenlos',
+      stay: 'Kurzzeitiger Zugang',
+      ground: 'Schotter',
+      description: 'Wasserstelle auf dem Gemeindeplatz verfügbar.'
+    }
+  },
+  'Borne d\'eau - La Chapelle-de-Guinchay': {
+    en: {
+      name: 'Water Terminal - La Chapelle-de-Guinchay',
+      price: 'Free',
+      stay: 'Occasional access',
+      ground: 'Compacted gravel',
+      description: 'Free water point available at the municipal area.'
+    },
+    es: {
+      name: 'Borne de agua - La Chapelle-de-Guinchay',
+      price: 'Gratis',
+      stay: 'Acceso puntual',
+      ground: 'Estabilizado',
+      description: 'Punto de agua gratuito disponible en el área municipal.'
+    },
+    de: {
+      name: 'Wassersäule - La Chapelle-de-Guinchay',
+      price: 'Kostenlos',
+      stay: 'Kurzzeitiger Zugang',
+      ground: 'Schotter',
+      description: 'Kostenlose Wasserstelle auf dem Gemeindeplatz verfügbar.'
+    }
+  },
+  'Ghisonaccia - Spot Nature Piste du Maquis': {
+    en: {
+      name: 'Ghisonaccia - Piste du Maquis Nature Spot',
+      price: 'Free',
+      stay: 'Daytime only',
+      ground: 'Dirt / Stones',
+      description: 'Quiet natural clearing in the heart of the maquis, accessible via a dirt track. ACCESS WARNING: Narrow, bumpy dirt track lined with branches. Reserved for vans and compact campervans. Not suitable for semi-integrated or integrated motorhomes. Daytime stop only.'
+    },
+    es: {
+      name: 'Ghisonaccia - Spot Natural Piste du Maquis',
+      price: 'Gratis',
+      stay: 'Solo de día',
+      ground: 'Tierra / Piedras',
+      description: 'Claro natural y tranquilo en plena maquia, accesible por una pista de tierra. ATENCIÓN ACCESO: Pista de tierra estrecha, bacheada y bordeada de ramas. Reservado a furgonetas y campers compactas. No apto para autocaravanas perfiladas o integrales. Parada diurna únicamente.'
+    },
+    de: {
+      name: 'Ghisonaccia - Naturplatz Piste du Maquis',
+      price: 'Kostenlos',
+      stay: 'Nur tagsüber',
+      ground: 'Erde / Steine',
+      description: 'Ruhige natürliche Lichtung mitten in der Macchia, erreichbar über eine Erdpiste. ZUFAHRTSWARNUNG: Schmale, holprige Erdpiste mit Ästen. Nur für Vans und kompakte Camper. Für teil- oder vollintegrierte Wohnmobile ungeeignet. Nur Tagesaufenthalt.'
+    }
+  },
+  'Plage des Cuisiniers - Stationnement camping-cars': {
+    en: {
+      name: 'Cuisiniers Beach - Motorhome Parking',
+      price: 'Free',
+      stay: 'Day and night',
+      ground: 'Sand / Dirt',
+      description: 'Beachfront parking reserved for or largely occupied by motorhomes, with no services on site.'
+    },
+    es: {
+      name: 'Playa des Cuisiniers - Estacionamiento de autocaravanas',
+      price: 'Gratis',
+      stay: 'Día y noche',
+      ground: 'Arena / Tierra',
+      description: 'Estacionamiento frente a la playa reservado o ampliamente ocupado por autocaravanas, sin ningún servicio en el lugar.'
+    },
+    de: {
+      name: 'Plage des Cuisiniers - Wohnmobilstellplatz',
+      price: 'Kostenlos',
+      stay: 'Tag und Nacht',
+      ground: 'Sand / Erde',
+      description: 'Strandparkplatz, der für Wohnmobile reserviert oder weitgehend von ihnen genutzt wird, ohne jeglichen Service vor Ort.'
+    }
+  },
+  'Plage du Riz - Stationnement camping-cars': {
+    en: {
+      name: 'Riz Beach - Motorhome Parking',
+      price: 'Free',
+      stay: 'Day and night',
+      ground: 'Sand / Compacted gravel',
+      description: 'Beachfront parking spot frequented by motorhomes. No services available.'
+    },
+    es: {
+      name: 'Playa du Riz - Estacionamiento de autocaravanas',
+      price: 'Gratis',
+      stay: 'Día y noche',
+      ground: 'Arena / Estabilizado',
+      description: 'Plaza de estacionamiento frente a la playa frecuentada por autocaravanas. Sin servicios disponibles.'
+    },
+    de: {
+      name: 'Plage du Riz - Wohnmobilstellplatz',
+      price: 'Kostenlos',
+      stay: 'Tag und Nacht',
+      ground: 'Sand / Schotter',
+      description: 'Von Wohnmobilen genutzter Parkplatz direkt am Strand. Keine Versorgung verfügbar.'
+    }
+  },
+  'Águilas - Playa de los Cocederos': {
+    en: {
+      name: 'Águilas - Playa de los Cocederos',
+      price: 'Free',
+      stay: 'Daytime / Bivouac',
+      ground: 'Dirt / Sand',
+      description: 'Superb natural spot offering magnificent coves and lovely walks. A traveling baker stops by for fresh bread. Dirt area easily accessible to vans and motorhomes. Strictly respect the site: do not put anything outside (no leveling blocks, awning, or outdoor furniture) to preserve access. Águilas is nearby (easy by e-bike).'
+    },
+    es: {
+      name: 'Águilas - Playa de los Cocederos',
+      price: 'Gratis',
+      stay: 'Día / Vivac',
+      ground: 'Tierra / Arena',
+      description: 'Magnífico rincón natural con calas preciosas y muy buenos paseos. Paso de un panadero ambulante con pan fresco. Zona de tierra bien accesible para furgonetas y autocaravanas. Respetar estrictamente el lugar: no sacar nada (ni calzos, ni toldo, ni mobiliario exterior) para preservar el acceso. Águilas está cerca (fácil en bici eléctrica).'
+    },
+    de: {
+      name: 'Águilas - Playa de los Cocederos',
+      price: 'Kostenlos',
+      stay: 'Tagsüber / Biwak',
+      ground: 'Erde / Sand',
+      description: 'Herrlicher Naturplatz mit wunderschönen Buchten und tollen Spazierwegen. Ein mobiler Bäcker bringt frisches Brot. Erdboden für Vans und Wohnmobile gut erreichbar. Platz unbedingt respektieren: nichts nach draußen stellen (keine Keile, Markise oder Campingmöbel), um den Zugang zu erhalten. Águilas ist nahe (mit dem E-Bike leicht erreichbar).'
+    }
+  },
+  'Águilas - Playa del Arroz': {
+    en: {
+      name: 'Águilas - Playa del Arroz',
+      price: 'Free',
+      stay: 'Daytime / Bivouac',
+      ground: 'Dirt / Sand',
+      description: 'Seaside parking spot. Less picturesque than Playa de los Cocederos. Extra caution required: area reported for theft risks (bicycles and two-wheelers). Do not put anything outside (no outdoor gear, strict parking) and secure your belongings.'
+    },
+    es: {
+      name: 'Águilas - Playa del Arroz',
+      price: 'Gratis',
+      stay: 'Día / Vivac',
+      ground: 'Tierra / Arena',
+      description: 'Lugar de estacionamiento junto al mar. Menos pintoresco que la Playa de los Cocederos. Se requiere especial atención: zona señalada por riesgos de robo (bicicletas y vehículos de dos ruedas). No sacar nada (sin material exterior, estacionamiento estricto) y asegurar sus pertenencias.'
+    },
+    de: {
+      name: 'Águilas - Playa del Arroz',
+      price: 'Kostenlos',
+      stay: 'Tagsüber / Biwak',
+      ground: 'Erde / Sand',
+      description: 'Parkplatz direkt am Meer. Weniger malerisch als die Playa de los Cocederos. Besondere Vorsicht geboten: Gebiet mit Diebstahlrisiko (Fahrräder und Zweiräder). Nichts nach draußen stellen (keine Campingausrüstung, reines Parken) und Wertsachen sichern.'
+    }
+  },
+  'Águilas - Plage autorisée aux chiens (Aparcamiento)': {
+    en: {
+      name: 'Águilas - Dog-Friendly Beach (Parking)',
+      price: 'Free',
+      stay: 'Daytime / Bivouac',
+      ground: 'Dirt / Sand',
+      description: 'Parking area right next to one of the few beaches in the municipality where dogs are officially allowed on the sand. Ideal for travelers with a pet. Respect the site and park without unpacking anything outside to preserve access.'
+    },
+    es: {
+      name: 'Águilas - Playa autorizada para perros (Aparcamiento)',
+      price: 'Gratis',
+      stay: 'Día / Vivac',
+      ground: 'Tierra / Arena',
+      description: 'Zona de estacionamiento junto a una de las pocas playas del municipio donde los perros están oficialmente permitidos en la arena. Ideal para viajeros con mascota. Respetar el lugar y aparcar sin sacar nada al exterior para preservar el acceso.'
+    },
+    de: {
+      name: 'Águilas - Hundestrand (Parkplatz)',
+      price: 'Kostenlos',
+      stay: 'Tagsüber / Biwak',
+      ground: 'Erde / Sand',
+      description: 'Parkplatz direkt neben einem der wenigen Strände der Gemeinde, an dem Hunde offiziell am Sand erlaubt sind. Ideal für Reisende mit Haustier. Platz respektieren und ohne Campingverhalten parken, um den Zugang zu erhalten.'
+    }
+  },
+  'Águilas - Cala Mijo': {
+    en: {
+      name: 'Águilas - Cala Mijo',
+      price: 'Free',
+      stay: 'Daytime (caution for overnight stays)',
+      ground: 'Dirt',
+      description: 'Superb small natural cove with clear, clean waters. Access via a short dirt track. Very quiet in the morning, slightly busier in the afternoon. No facilities on site. Vehicles have been seen here, but regulations on overnight stays in protected natural areas remain strict: caution and discretion advised, do not put anything outside.'
+    },
+    es: {
+      name: 'Águilas - Cala Mijo',
+      price: 'Gratis',
+      stay: 'Día (precaución para pernoctar)',
+      ground: 'Tierra',
+      description: 'Preciosa cala natural pequeña de aguas claras y limpias. Acceso por un corto camino de tierra. Muy tranquila por la mañana, algo más concurrida por la tarde. Sin equipamiento en el lugar. Se ven vehículos, pero la normativa sobre pernocta en zona natural protegida sigue siendo estricta: prudencia y discreción, no sacar nada.'
+    },
+    de: {
+      name: 'Águilas - Cala Mijo',
+      price: 'Kostenlos',
+      stay: 'Tagsüber (Vorsicht bei Übernachtung)',
+      ground: 'Erde',
+      description: 'Wunderschöne kleine Naturbucht mit klarem, sauberem Wasser. Zufahrt über einen kurzen Erdweg. Morgens sehr ruhig, nachmittags etwas belebter. Keine Ausstattung vor Ort. Fahrzeuge sind hier anzutreffen, aber die Vorschriften für Übernachtungen in Naturschutzgebieten bleiben streng: Vorsicht und Diskretion, nichts nach draußen stellen.'
+    }
+  },
+
 };
 
 const PHRASE_TRANSLATIONS = {
