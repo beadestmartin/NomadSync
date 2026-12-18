@@ -17180,6 +17180,21 @@ const PHRASE_TRANSLATIONS = {
         es: "Gratis (agua de pago en el borne)",
         de: "Kostenlos (Wasser an der Säule kostenpflichtig)"
     },
+    "Gratuit (eau payante par jeton)": {
+        en: "Free (paid water by token)",
+        es: "Gratis (agua de pago con ficha)",
+        de: "Kostenlos (Wasser gegen Jetons)"
+    },
+    "Gratuit-Payant (Borne Flot Bleu)": {
+        en: "Free / Paid (Flot Bleu terminal)",
+        es: "Gratis / De pago (Terminal Flot Bleu)",
+        de: "Kostenlos / Gebührenpflichtig (Flot Bleu-Station)"
+    },
+    "Gratuit / Payant": {
+        en: "Free / Paid",
+        es: "Gratis / De pago",
+        de: "Kostenlos / Gebührenpflichtig"
+    },
     "Service uniquement": {
         en: "Service only",
         es: "Solo servicios",
@@ -17194,8 +17209,20 @@ const PHRASE_TRANSLATIONS = {
 
 function traduireBoutDeTexte(texte, lang) {
     if (!texte || lang === "fr") return texte;
+    if (typeof PHRASE_TRANSLATIONS !== "object" || !PHRASE_TRANSLATIONS) return texte;
+
     const propre = String(texte).trim();
-    return (PHRASE_TRANSLATIONS[propre] && PHRASE_TRANSLATIONS[propre][lang]) || texte;
+    const direct = PHRASE_TRANSLATIONS[propre]?.[lang];
+    if (direct) return direct;
+
+    const cible = propre.toLowerCase();
+    for (const [cle, trads] of Object.entries(PHRASE_TRANSLATIONS)) {
+        if (cle.trim().toLowerCase() === cible && trads?.[lang]) {
+            return trads[lang];
+        }
+    }
+
+    return texte;
 }
 
 function getSpotTranslatedData(spot) {
