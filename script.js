@@ -7470,7 +7470,7 @@ const translations = {
         meteoCurrent: "Conditions Actuelles : ",
         meteoStatusVal: "🟢 Vent faible (15 km/h) - Lanterneaux autorisés",
         meteoBtn: "Rafraîchir Météo",
-        fuelBudgetTitle: "⛽ Suivi du Budget Carburant",
+        fuelBudgetTitle: "⛽ Suivi du Budget GPL",
         fuelBudgetDesc: "Enregistrez vos pleins pour garder le contrôle sur le budget kilométrique du voyage.",
         litresPlaceholder: "Litres (ex: 55)",
         costPlaceholder: "Coût total (€) (ex: 95.50)",
@@ -7712,7 +7712,7 @@ const translations = {
         meteoCurrent: "Condiciones Actuales: ",
         meteoStatusVal: "🟢 Viento flojo (15 km/h)",
         meteoBtn: "Actualizar Clima",
-        fuelBudgetTitle: "⛽ Control de Gasto en Carburante",
+        fuelBudgetTitle: "⛽ Control de Gasto en GLP",
         fuelBudgetDesc: "Registra tus repostajes para controlar el presupuesto.",
         litresPlaceholder: "Litros (ej: 55)",
         costPlaceholder: "Coste total (€) (ej: 95.50)",
@@ -17486,7 +17486,7 @@ async function calculateAndDrawRoute() {
 
       resultDiv.innerHTML = `<b>📊 Itinéraire réel tracé :</b><br>
         • Distance : <b>${distanceKm} km</b> | Durée estimée : <b>${timeStr}</b><br>
-        • Coût carburant estimé : <b>~${cost} €</b>${gabaritInfo}`;
+        • Coût GPL estimé : <b>~${cost} €</b>${gabaritInfo}`;
 
       if (typeof routeLine !== 'undefined' && routeLine && leafletMap) {
         leafletMap.removeLayer(routeLine);
