@@ -17207,8 +17207,7 @@ function getSpotTranslatedData(spot) {
 
     const spotKey = spot.id || spot.name;
     const entry = (typeof SPOT_TRANSLATIONS !== "undefined" && spotKey) ? SPOT_TRANSLATIONS[spotKey] : null;
-    const localized = entry ? (entry[lang] || entry.fr || Object.values(entry)[0]) : {};
-
+    const localized = (lang !== "fr" && entry) ? (entry[lang] || {}) : {};
     const tr = (val, fallback = "") => {
         const text = val ?? fallback;
         if (!text || lang === "fr" || typeof traduireBoutDeTexte !== "function") return text;
