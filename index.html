@@ -225,6 +225,7 @@
       <button id="offlineBtn" style="background: rgba(46, 125, 50, 0.9); color: white; border: 1px solid rgba(255,255,255,0.3); padding: 3px 8px; border-radius: 12px; font-size: 0.7rem; cursor: pointer;" onclick="toggleOffline()" title="Réseau">🟢</button>
     </div>
   </header>
+  
 </div>
 
 <!-- NAV TABS -->
@@ -302,12 +303,13 @@
         <option value="sauvage" data-i18n="filterWild">⛺ Sauvage</option>
         <option value="eau" data-i18n="filterWater">💧 Eau</option>
         <option value="vidange" data-i18n="filterDrain">🟣 Vidange</option>
-        <option value="carburant" data-i18n="filterFuel">⛽ Carburant</option>
+        <option value="carburant" data-i18n="filterFuel">⛽ GPL</option>
+
     </select>
   </div>
 
   <div style="display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 10px 0 10px; box-sizing: border-box;">
-    <button class="add-spot-btn" data-i18n="addSpotBtn" onclick="toggleAddSpotForm()">➕ Ajouter un bon plan (Gratuit / Carburant)</button>
+    <button class="add-spot-btn" data-i18n="addSpotBtn" onclick="toggleAddSpotForm()">➕ Ajouter un bon plan (Gratuit / GPL)</button>
   </div>
 </div>
       
@@ -315,28 +317,7 @@
 <div id="add-spot-form" style="max-width: 750px; margin: 10px auto; box-sizing: border-box; padding: 0 10px;">
   <h4 style="margin-top:0; color:#10b981;" data-i18n="formTitle">📍 Partager un nouveau bon plan nomade</h4>
   
-  <div style="background: #f0fdf4; border: 1px solid #10b981; padding: 10px; border-radius: 6px; margin-bottom: 12px; font-size: 13px; color: #065f46;">
-    <strong data-i18n="spiritTitle">💡 Esprit NomadSync :</strong><br>
-    <span data-i18n="spiritSubtitle">Ici, on ne partage que :</span>
-    <ul style="margin: 4px 0 4px 16px; padding: 0;">
-      <li data-i18n="spiritItem1">Des spots gratuits, sauvages et en pleine nature (hors campings et aires payantes).</li>
-      <li data-i18n="spiritItem2">Des stations-service low-cost ou économiques (type Leclerc, Intermarché, Total Access, etc.).</li>
-    </ul>
-  </div>
-
-  <form onsubmit="handleAddNewSpot(event)">
-    <div class="form-grid">
-      <input type="text" id="newSpotName" data-i18n-placeholder="spotNamePlaceholder" placeholder="Nom du Spot ou de la Station" required />
-      <input type="text" id="newSpotAddress" data-i18n-placeholder="spotAddressPlaceholder" placeholder="Adresse complète / Code Postal / Ville" required />
-      <select id="newSpotType">
-        <option value="parking" data-i18n="filterParking">Parking</option>
-        <option value="aire" data-i18n="filterAire">Aire</option>
-        <option value="ferme" data-i18n="filterFarm">Ferme</option>
-        <option value="nature" data-i18n="filterNature">Nature</option>
-        <option value="sauvage" data-i18n="filterWild">Sauvage</option>
-        <option value="eau" data-i18n="filterWater">Eau</option>
-        <option value="vidange" data-i18n="filterDrain">Vidange</option>
-        <option value="carburant" data-i18n="filterFuel">Carburant</option>
+        <option value="carburant" data-i18n="filterFuel">⛽ GPL</option>
       </select>
       <input type="file" id="newSpotPhoto" accept="image/*" />
     </div>
@@ -370,7 +351,7 @@
           <input type="number" step="0.1" id="specP" value="3.5" />
         </div>
         <div>
-          <label data-i18n="labelFuel">⛽ Carburant</label>
+          <label data-i18n="labelFuel">⛽ GPL</label>
           <select id="specFuelType" onchange="updateFuelPrice()">
             <option value="gazole">Gazole (Diesel)</option>
             <option value="sp95">Sans Plomb 95 (E10)</option>
@@ -482,9 +463,9 @@
       </div>
     </div>
 
-    <!-- SUIVI DU BUDGET CARBURANT -->
+    <!-- SUIVI DU BUDGET GPL -->
     <div class="security-card">
-      <h3 style="margin-top: 0; color: var(--accent-color);" data-i18n="fuelBudgetTitle">⛽ Suivi du Budget Carburant</h3>
+      <h3 style="margin-top: 0; color: var(--accent-color);" data-i18n="fuelBudgetTitle">⛽ Suivi du Budget GPL</h3>
       <p style="font-size: 0.9rem; margin-bottom: 10px;" data-i18n="fuelBudgetDesc">Enregistrez vos pleins pour garder le contrôle sur le budget kilométrique du voyage.</p>
       
       <form onsubmit="addFuelExpense(event)" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; margin-bottom: 12px;">
