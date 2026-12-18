@@ -17204,7 +17204,12 @@ const PHRASE_TRANSLATIONS = {
         en: "Service point located about 100 m from the motorhome area, on the other side of the municipal swimming pool. Grey water and cassette disposal free; drinking water refill paid at terminal (€3).",
         es: "Área de vaciado situada a unos 100 m del área de estacionamiento, al otro lado de la piscina intercomunal. Vaciado de aguas grises y cassettes gratuito; carga de agua potable de pago en el borne (3 €).",
         de: "Ver- und Entsorgungsstation etwa 100 m vom Stellplatz entfernt, auf der anderen Seite des Schwimmbads. Grauwasser- und Kassettenentsorgung kostenlos; Frischwasser an der Säule kostenpflichtig (3 €)."
-    }
+    },
+    "Gratuit": {
+        en: "Free",
+        es: "Gratis",
+        de: "Kostenlos"
+          }  
 };
 
 function traduireBoutDeTexte(texte, lang) {
