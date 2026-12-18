@@ -7900,6 +7900,7 @@ const translations = {
 
 function changeLanguage(lang) {
     currentLang = translations[lang] ? lang : 'fr';
+    current_lang = currentLang;
     const t = translations[currentLang];
     document.title = t.title;
 
@@ -7907,6 +7908,13 @@ function changeLanguage(lang) {
         const key = el.getAttribute('data-i18n');
         if (t[key]) {
             el.innerHTML = t[key];
+        }
+    });
+
+    document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (t[key]) {
+            el.placeholder = t[key];
         }
     });
 
@@ -17184,7 +17192,6 @@ const PHRASE_TRANSLATIONS = {
     }
 };
 
-
 function traduireBoutDeTexte(texte, lang) {
     if (!texte || lang === "fr") return texte;
     const propre = String(texte).trim();
@@ -17202,13 +17209,19 @@ function getSpotTranslatedData(spot) {
     const entry = (typeof SPOT_TRANSLATIONS !== "undefined" && spotKey) ? SPOT_TRANSLATIONS[spotKey] : null;
     const localized = entry ? (entry[lang] || entry.fr || Object.values(entry)[0]) : {};
 
+    const tr = (val, fallback = "") => {
+        const text = val ?? fallback;
+        if (!text || lang === "fr" || typeof traduireBoutDeTexte !== "function") return text;
+        return traduireBoutDeTexte(text, lang);
+    };
+
     return {
-        name: localized.name || localized.title || traduireBoutDeTexte(spot.name || spot.title || "Lieu", lang),
-        description: localized.description || localized.desc || traduireBoutDeTexte(spot.description || spot.desc || "", lang),
-        stay: localized.stay || traduireBoutDeTexte(spot.stay || "N/A", lang),
-        exchange: localized.exchange || traduireBoutDeTexte(spot.exchange || "", lang),
-        electricity: localized.electricity || traduireBoutDeTexte(spot.electricity || "", lang),
-        category: traduireBoutDeTexte(localized.category || spot.category || spot.type || "", lang)
+        name: localized.name || localized.title || tr(spot.name || spot.title, "Lieu"),
+        description: localized.description || localized.desc || tr(spot.description || spot.desc, ""),
+        stay: localized.stay || tr(spot.stay, "N/A"),
+        exchange: localized.exchange || tr(spot.exchange, ""),
+        electricity: localized.electricity || tr(spot.electricity, ""),
+        category: tr(localized.category || spot.category || spot.type, "")
     };
 }
 function getTranslatedSpot(spot, langue = 'fr') {
