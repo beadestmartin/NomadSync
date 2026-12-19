@@ -7187,23 +7187,7 @@ const rawWaterPoints = [
     description: 'Station-service Station U (Super U) avec GPL. Coordonnées de la capture à recaler sur la station (la carte affiche un Relais à proximité).',
     services: { water: false, electricity: false, waste: false },
     photo: ''
-  },
-    {
-    name: 'GPL - Centre Commercial des Templiers (Gisors)',
-    category: 'fuel',
-    address: 'Centre Commercial des Templiers, 27140 Gisors, France',
-    lat: 0,
-    lng: 0,
-    type: 'fuel',
-    icon: '⛽',
-    price: 'Élevé',
-    stay: '',
-    ground: '',
-    petsAllowed: true,
-    description: 'Station GPL. Tarif bien plus élevé que chez les autres fournisseurs. Paiement par carte au distributeur (info d\'il y a 3 ans ; aucun avis antérieur à 2 ans).',
-    services: { water: false, electricity: false, waste: false },
-    photo: ''
-  },
+  },    
   {
     name: 'Station GPL - Intermarché Verneuil-d\'Avre-et-d\'Iton',
     category: 'fuel',
@@ -7509,22 +7493,6 @@ const rawWaterPoints = [
     photo: ''
   },
   {
-    name: 'Station GPL - Intermarché Saint-Pair-sur-Mer',
-    category: 'fuel',
-    address: '189 Rue de Jersey, 50380 Saint-Pair-sur-Mer, France',
-    lat: null,
-    lng: null,
-    type: 'fuel',
-    icon: '⛽',
-    price: '1,129 €/L (dernier relevé 28/09/2026)',
-    stay: '',
-    ground: '',
-    petsAllowed: true,
-    description: 'Station-service Intermarché avec GPLc (automate CB 24h/24). Indisponibilités ponctuelles déjà signalées ; laverie et compatibilité remplissage à confirmer sur place.',
-    services: { water: false, electricity: false, waste: false },
-    photo: ''
-  },
-  {
     name: 'Station GPL - TotalEnergies JLJ Distribution (Romazy)',
     category: 'fuel',
     address: 'Route du Mont Saint-Michel, RN 175 D175, 35490 Romazy, France',
@@ -7637,22 +7605,6 @@ const rawWaterPoints = [
     photo: ''
   },
   {
-    name: 'Station GPL - Station U Puilboreau (Rue du 14 Juillet)',
-    category: 'fuel',
-    address: 'Rue du 14 Juillet, 17138 Puilboreau, France',
-    lat: null,
-    lng: null,
-    type: 'fuel',
-    icon: '⛽',
-    price: '1,093 €/L (indicatif)',
-    stay: '',
-    ground: '',
-    petsAllowed: true,
-    description: 'Station U avec GPL référencé, ouverte 24h/24. Piste poids lourds non confirmée ; coordonnées GPS à renseigner si besoin.',
-    services: { water: false, electricity: false, waste: false },
-    photo: ''
-  },
-  {
     name: 'Station GPL - Intermarché La Jarrie (D204E1)',
     category: 'fuel',
     address: '79 D204E1, 17220 La Jarrie, France',
@@ -7716,19 +7668,19 @@ const rawWaterPoints = [
     services: { water: false, electricity: false, waste: false },
     photo: ''
   },
-  {
+    {
     name: 'Station GPL - Super U Royan (Bd du Colonel Robert Baillet)',
     category: 'fuel',
     address: '36 Bd du Colonel Robert Baillet, 17200 Royan, France',
-    lat: null,
-    lng: null,
+    lat: 45.630184,
+    lng: -1.037868,
     type: 'fuel',
     icon: '⛽',
     price: 'GPL à vérifier',
     stay: '',
     ground: '',
     petsAllowed: true,
-    description: 'Station Super U avec GPL référencé et laverie automatique Laveco sur le parking (lave-linges 8/20 kg, sèche-linge 20 kg, espèces et CB). Piste poids lourds non confirmée ; coordonnées GPS à renseigner si besoin.',
+    description: 'Station Super U avec GPL référencé et laverie automatique Laveco sur le parking (lave-linges 8/20 kg, sèche-linge 20 kg, espèces et CB). Piste poids lourds non confirmée.',
     services: { water: false, electricity: false, waste: false },
     photo: ''
   },
@@ -7793,6 +7745,22 @@ const rawWaterPoints = [
     ground: '',
     petsAllowed: true,
     description: 'Station 24h/24 à Villeneuve-de-Marsan avec réservoirs GLP signalés ; piste poids lourds et laverie automatique non confirmées.',
+    services: { water: false, electricity: false, waste: false },
+    photo: ''
+  },
+    {
+    name: 'Station GPL - Intermarché Saint-Pair-sur-Mer',
+    category: 'fuel',
+    address: '189 Rue de Jersey, 50380 Saint-Pair-sur-Mer, France',
+    lat: 48.814395,
+    lng: -1.544548,
+    type: 'fuel',
+    icon: '⛽',
+    price: '1,129 €/L (indicatif)',
+    stay: '',
+    ground: '',
+    petsAllowed: true,
+    description: 'Station Intermarché à Saint-Pair-sur-Mer avec GPLc (indisponibilités ponctuelles signalées, hauteur max 3,7 m). Piste poids lourds et accès laverie camping-car non confirmés.',
     services: { water: false, electricity: false, waste: false },
     photo: ''
   },
@@ -7940,7 +7908,6 @@ const rawWaterPoints = [
     services: { water: false, electricity: false, waste: false },
     photo: ''
   },
-
 
   ];
   // --- AUTRES CATÉGORIES DE POINTS ---
