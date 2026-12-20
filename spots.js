@@ -8543,8 +8543,6 @@ const rawWaterPoints = [
     services: { water: false, electricity: false, waste: false },
     photo: ''
   },
-  // 1. Tes fiches de voyage validées
-const nomadSyncSpots = [
   {
     name: "Ghisonaccia - Spot Nature Piste du Maquis",
     category: "nature",
