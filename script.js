@@ -3,8 +3,7 @@ let currentLang = 'fr';
 let isOffline = false;
 let filters = { free: false, wild: false, farm: false, fuel: false, water: false, elec: false, drain: false };
 
-  ];
-  // --- AUTRES CATÉGORIES DE POINTS ---
+// --- AUTRES CATÉGORIES DE POINTS ---
 const rawNaturePoints = [
   { name: "Spot nature en forêt", category: "nature", icon: "🌙", lat: 48.1234, lng: -0.2345, address: "Lisière de forêt", price: "Gratuit", stay: "48h max", photo: "" }
 ];
@@ -12,6 +11,7 @@ const rawNaturePoints = [
 const rawFarmPoints = [
   { name: "Ferme du Bio-Logis", category: "farm", icon: "🚜", lat: 47.9876, lng: -0.1234, address: "Campagne", price: "Gratuit (achat conseillé)", stay: "24h", photo: "" }
 ];
+
 
 const rawFuelPoints = [
   { name: "Station GPL & Carburant", category: "fuel", icon: "⛽", lat: 48.0500, lng: -0.1500, address: "Zone artisanale", price: "Tarif station", stay: "Passage", photo: "" }
@@ -56,153 +56,6 @@ const typeIcons = {
   drain: '🚰' 
 };
 
-// 1. Tes fiches de voyage validées
-const nomadSyncSpots = [
-  {
-    name: "Ghisonaccia - Spot Nature Piste du Maquis",
-    category: "nature",
-    address: "Piste d'accès naturel, 20240 Ghisonaccia, Corse",
-    lat: 41.676200,
-    lng: 8.897300,
-    type: "nature",
-    icon: "🌙",
-    price: "Gratuit",
-    stay: "Journée uniquement",
-    ground: "Terre / Cailloux",
-    petsAllowed: true,
-    description: "Dégagement naturel et calme en plein maquis, accessible par une piste terreuse. ATTENTION ACCÈS : Piste en terre étroite, cabossée et bordée de branches. Réservé aux vans et fourgons compacts. À proscrire pour les camping-cars profilés ou intégraux. Halte diurne uniquement.",
-    services: { water: false, electricity: false, waste: false },
-    photo: ""
-  },
-  {
-    name: "Plage des Cuisiniers - Stationnement camping-cars",
-    category: "aire",
-    address: "Plage des Cuisiniers, France",
-    lat: 16.325000,
-    lng: -61.531000,
-    type: "aire_campingcar",
-    icon: "🚐",
-    price: "Gratuit",
-    stay: "Journée et nuit",
-    ground: "Sable / Terre",
-    petsAllowed: true,
-    description: "Stationnement en bord de plage réservé ou largement occupé par les camping-cars, sans aucun service sur place.",
-    services: { water: false, electricity: false, waste: false },
-    photo: ""
-  },
-  {
-    name: "Plage du Riz - Stationnement camping-cars",
-    category: "aire",
-    address: "Plage du Riz, France",
-    lat: 16.071000,
-    lng: -61.748000,
-    type: "aire_campingcar",
-    icon: "🚐",
-    price: "Gratuit",
-    stay: "Journée et nuit",
-    ground: "Sable / Stabilisé",
-    petsAllowed: true,
-    description: "Emplacement de stationnement en bord de plage fréquenté par les camping-cars. Aucun service disponible.",
-    services: { water: false, electricity: false, waste: false },
-    photo: ""
-  },
-  {
-    name: "Águilas - Playa de los Cocederos",
-    category: "nature",
-    address: "30890 Águilas, Murcie, Espagne",
-    lat: 37.376062,
-    lng: -1.630669,
-    type: "nature",
-    icon: "🌙",
-    price: "Gratuit",
-    stay: "Journée / Bivouac",
-    ground: "Terre / Sable",
-    petsAllowed: true,
-    description: "Superbe coin naturel offrant des criques magnifiques et de très belles balades. Passage d'un boulanger ambulant pour le pain frais. Zone en terre bien accessible aux vans et camping-cars. Respecter impérativement les lieux : ne rien sortir (ni cale, ni store, ni mobilier extérieur) pour préserver l'accès au spot. Águilas est proche (facile à vélo électrique).",
-    services: { water: false, electricity: false, waste: false },
-    photo: ""
-  },
-  {
-    name: "Águilas - Playa del Arroz",
-    category: "nature",
-    address: "30880 Águilas, Murcie, Espagne",
-    lat: 37.428998,
-    lng: -1.525732,
-    type: "nature",
-    icon: "🌙",
-    price: "Gratuit",
-    stay: "Journée / Bivouac",
-    ground: "Terre / Sable",
-    petsAllowed: true,
-    description: "Spot de stationnement en bord de mer. Moins pittoresque que la Playa de los Cocederos. Attention particulière requise : zone signalée pour des risques de vol (vélo et deux-roues). Ne rien sortir (pas de matériel extérieur, stationnement strict) et sécuriser ses biens.",
-    services: { water: false, electricity: false, waste: false },
-    photo: ""
-  },
-  {
-    name: "Águilas - Plage autorisée aux chiens (Aparcamiento)",
-    category: "nature",
-    address: "30889 Águilas, Murcie, Espagne",
-    lat: 37.428892,
-    lng: -1.525404,
-    type: "nature",
-    icon: "🌙",
-    price: "Gratuit",
-    stay: "Journée / Bivouac",
-    ground: "Terre / Sable",
-    petsAllowed: true,
-    description: "Zone de stationnement à proximité immédiate de l'une des rares plages de la commune où les chiens sont officiellement autorisés sur le sable. Idéal pour les voyageurs avec un animal. Respecter les lieux et stationner sans rien déballer à l'extérieur pour préserver l'accès au site.",
-    services: { water: false, electricity: false, waste: false },
-    photo: ""
-  },
-  {
-    name: "Águilas - Cala Mijo",
-    category: "nature",
-    address: "30890 Águilas, Murcie, Espagne",
-    lat: 37.384307,
-    lng: -1.614239,
-    type: "nature",
-    icon: "🌙",
-    price: "Gratuit",
-    stay: "Journée (vigilance pour la nuit)",
-    ground: "Terre",
-    petsAllowed: true,
-    description: "Superbe petite crique naturelle aux eaux claires et propres. Accès par un court chemin de terre. Très calme le matin, un peu plus fréquenté l'après-midi. Aucun équipement sur place. Présence constatée de véhicules, mais la réglementation sur la nuitée en zone naturelle protégée reste stricte : prudence et discrétion de mise, ne rien sortir.",
-    services: { water: false, electricity: false, waste: false },
-    photo: ""
-  },
-  {
-    name: "Parking du Musée des Maisons Comtoises",
-    category: "aire",
-    address: "Rue du Musée, 25360 Nancray",
-    lat: 47.239514,
-    lng: 6.184697,
-    type: "aire_campingcar",
-    icon: "🚐",
-    price: "Stationnement gratuit / Eau payante par jeton",
-    stay: "Stationnement jour et nuit autorisé",
-    ground: "Grande prairie / Terrain en pente",
-    petsAllowed: true,
-    description: "Grand parking en herbe sur terrain en pente près du musée. Borne de service avec eau payante par jeton disponible au musée (attention, ouverture saisonnière du musée).",
-    services: { water: true, electricity: false, waste: true },
-    photo: ""
-  },
-  {
-    name: "Aire de camping-car - Kelmis",
-    category: "aire",
-    address: "Galmeipl. / Schützenstraße, 4720 Kelmis, Belgique",
-    lat: 50.718036,
-    lng: 6.008453,
-    type: "aire_campingcar",
-    icon: "🚐",
-    price: "Stationnement gratuit / Services payants (1€ / 2 kWh, 1€ eau)",
-    stay: "24h max",
-    ground: "Stabilisé / Pavé",
-    petsAllowed: true,
-    description: "Aire gratuite de 7 emplacements située dans le village, autorisée pour 24h. À proximité immédiate d’un parc avec aire de jeux, terrain de basket et table de ping-pong. Toilettes publiques gratuites sur place. Petite poubelle et conteneurs à verre sur le parking adjacent. Services payants : 1 € pour 2 kWh d’électricité et 1 € pour l’eau potable. Station de vidange disponible uniquement pour les cassettes WC (pas de grille pour vidange des eaux grises).",
-    services: { water: true, electricity: true, waste: true },
-    photo: ""
-  }
-];
 
 
 // ==========================================
